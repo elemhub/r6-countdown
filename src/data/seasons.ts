@@ -37,8 +37,8 @@ export const SEASONS: Season[] = [
     { id: "y11s1", code: "Y11S1", name: "Silent Hunt", start: "2026-03-03T14:00:00Z" },
     { id: "y11s2", code: "Y11S2", name: "System Override", start: "2026-06-09T13:00:00Z", startApprox: true },
     { id: "y11s3", code: "Y11S3", name: "Split Fire", start: "2026-09-01T14:00:00Z" },
-    // Launch day confirmed by Ubisoft (Dec 1); exact time usually 14:00 UTC, confirmed shortly before.
-    { id: "y11s4", code: "Y11S4", name: "Vital Signal", start: "2026-12-01T14:00:00Z", startApprox: true },
+    // Launched Dec 1, 2026 at 14:00 UTC (maintenance time confirmed by Ubisoft).
+    { id: "y11s4", code: "Y11S4", name: "Vital Signal", start: "2026-12-01T14:00:00Z" },
 ];
 
 /** A season as used by the UI: known (from SEASONS) or projected (estimated). */

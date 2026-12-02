@@ -2,7 +2,7 @@
   "name": "r6-countdown",
   "version": "0.1.0",
   "private": true,
-  "description": "Live countdown and season tracker for Rainbow Six Siege. Features real-time updates for season end dates, new operators, and map reworks. Built with Next.js 15 and Tailwind CSS.",
+  "description": "Live countdown and season tracker for Rainbow Six Siege. Features real-time updates for season end dates, new operators, and map reworks. Built with Next.js 16 and Tailwind CSS.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -1,56 +1,56 @@
 # Rainbow Six Siege Season Countdown ⏲️
 
-[![Live Site](https://img.shields.io/badge/Live-r6countdown.com-orange?style=for-the-badge&logo=vercel)](https://r6countdown.com)
-[![Next.js](https://img.shields.io/badge/Next.js-15.1-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![Live Site](https://img.shields.io/badge/Live-r6countdown.com-orange?style=for-the-badge)](https://r6countdown.com)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-v4-blue?style=flat-square&logo=tailwindcss)](https://tailwindcss.com/)
 
-**R6 Countdown** is the ultimate live tracker for Rainbow Six Siege seasons. It provides a real-time countdown to the end of the **current operation** and details about the upcoming season.
+**R6 Countdown** is a live tracker for Rainbow Six Siege seasons: a big countdown to the next season, plus dates and details for every season.
 
-🔗 **Live Website:** [r6countdown.com](https://r6countdown.com)
+🔗 **Live website:** [r6countdown.com](https://r6countdown.com)
 
-## 🚀 Features
+## Features
 
-*   **Live Countdown Timer**: Accurate to the second, synced with Ubisoft's expected maintenance window.
-*   **Next Season Leaks**: Updates on the new Operator, Map Reworks, and Release Dates.
-*   **Advanced SEO**: JSON-LD Structured Data for FAQs and Events, Dynamic Open Graph Images.
-*   **Internationalization (i18n)**: Full support for English (`/en`) and Spanish (`/es`).
-*   **Legal & Compliance**: Privacy Policy, Terms of Service, and Cookie Consent banner.
+- **Live countdown** computed in the browser, accurate to the second.
+- **One page per season** (`/[locale]/seasons/<id>`, e.g. `/en/seasons/y11s4`) with dates, countdown, FAQ and structured data.
+- **Always a target date:** if the next season isn't announced yet, its start is projected from the ~91-day season cycle, so the countdown never hits zero.
+- **SEO:** canonical + hreflang on every page, live quick answer, season calendar table, JSON-LD, Open Graph image, `sitemap.xml`, `robots.txt` and `llms.txt`.
+- **5 languages:** English, Spanish, French, German and Portuguese (`messages/*.json`, routes under `/[locale]/`).
+- **Other pages:** `/updates`, `/history`, `/about`, `/contact`, `/legal`.
+- **Ads:** Google AdSense (`public/ads.txt`); empty ad slots collapse.
 
-## 🛠️ Tech Stack
+## Tech stack
 
-*   **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
-*   **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-*   **Localization**: `next-intl`
-*   **Deployment**: Vercel
+- [Next.js 16](https://nextjs.org/) (App Router) + React 19
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- `next-intl` for localization
+- **Static export** (`output: 'export'` in `next.config.ts`) hosted on **Cloudflare Pages**
 
-## 📦 Installation
+## Updating the season calendar
 
-To run this project locally:
+`src/data/seasons.ts` is the only file to edit when Ubisoft announces a season. Add an entry:
 
-1.  **Clone the repo:**
-    ```bash
-    git clone https://github.com/YOUR_USERNAME/r6-countdown.git
-    cd r6-countdown
-    ```
+```ts
+{ id: "y12s1", code: "Y12S1", name: "Season Name", start: "2027-03-02T14:00:00Z", startApprox: true },
+```
 
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    ```
+- `start` is in **UTC**.
+- `startApprox: true` means the exact launch time isn't confirmed yet. Remove it once Ubisoft confirms the maintenance time.
 
-3.  **Run development server:**
-    ```bash
-    npm run dev
-    ```
+## Scheduled rebuilds
 
-Open [http://localhost:3000](http://localhost:3000) to view the app.
+`.github/workflows/scheduled-rebuild.yml` triggers a Cloudflare Pages build twice a day (06:00 and 15:30 UTC) so server-rendered texts (titles, quick answer, calendar, JSON-LD, `llms.txt`) stay current when a season starts.
 
-## 📈 SEO Strategy
-    
-This project implements advanced SEO techniques to rank for queries like:
-*   "Rainbow Six Siege season end date"
-*   "R6 season countdown"
-*   "New season leaks operator"
+It needs the repository secret **`CLOUDFLARE_DEPLOY_HOOK`** (the Deploy Hook URL from Cloudflare Pages). Without it, the workflow does nothing.
+
+## Running locally
+
+```bash
+git clone https://github.com/elemhub/r6-countdown.git
+cd r6-countdown
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # static output in ./out
+```
 
 ---
 
