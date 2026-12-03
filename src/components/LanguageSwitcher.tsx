@@ -3,6 +3,7 @@
 import { useLocale } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/routing";
 import { ChangeEvent, useTransition } from "react";
+import { LOCALES } from "@/i18n/locales";
 
 export function LanguageSwitcher() {
     const locale = useLocale();
@@ -26,11 +27,9 @@ export function LanguageSwitcher() {
                     onChange={onSelectChange}
                     className="appearance-none bg-black/60 backdrop-blur-md text-white border border-white/20 hover:border-r6-orange rounded-sm px-4 py-2 pr-10 text-xs font-bold uppercase tracking-widest focus:outline-none focus:border-r6-orange focus:ring-1 focus:ring-r6-orange/50 cursor-pointer transition-all disabled:opacity-50"
                 >
-                    <option value="en" className="bg-zinc-900 text-gray-300">English</option>
-                    <option value="es" className="bg-zinc-900 text-gray-300">Español</option>
-                    <option value="fr" className="bg-zinc-900 text-gray-300">Français</option>
-                    <option value="de" className="bg-zinc-900 text-gray-300">Deutsch</option>
-                    <option value="pt" className="bg-zinc-900 text-gray-300">Português</option>
+                    {LOCALES.map((l) => (
+                        <option key={l.code} value={l.code} lang={l.code} className="bg-zinc-900 text-gray-300">{l.name}</option>
+                    ))}
                 </select>
 
                 {/* Custom Arrow Icon */}

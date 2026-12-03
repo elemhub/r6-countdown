@@ -5,7 +5,7 @@ import { AdPlaceholder } from "@/components/AdPlaceholder";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import NextImage from 'next/image';
-import { Link } from '@/i18n/routing';
+import { Link, routing } from '@/i18n/routing';
 import { SITE_URL, SITE_NAME, pageMetadata, plainText, formatSeasonDate } from '@/lib/seo';
 
 // Season dates live in src/data/seasons.ts (the only place to edit each season).
@@ -66,7 +66,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         "@id": `${SITE_URL}/#website`,
         "url": SITE_URL,
         "name": SITE_NAME,
-        "inLanguage": ["en", "es", "fr", "de", "pt"],
+        "inLanguage": routing.locales,
       },
       {
         "@type": "WebPage",

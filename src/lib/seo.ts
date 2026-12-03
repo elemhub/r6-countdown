@@ -1,9 +1,10 @@
 import { routing } from '@/i18n/routing';
+import { LOCALES } from '@/i18n/locales';
 
 export const SITE_URL = 'https://r6countdown.com';
 export const SITE_NAME = 'R6 Countdown';
 
-const OG_LOCALES: Record<string, string> = { en: 'en_US', es: 'es_ES', fr: 'fr_FR', de: 'de_DE', pt: 'pt_BR' };
+const OG_LOCALES: Record<string, string> = Object.fromEntries(LOCALES.map((l) => [l.code, l.og]));
 
 /** Canonical + hreflang alternates for one page in every locale. */
 export function pageAlternates(locale: string, path = '') {

@@ -1,12 +1,13 @@
 import { defineRouting } from 'next-intl/routing';
 import { createNavigation } from 'next-intl/navigation';
+import { LOCALE_CODES, DEFAULT_LOCALE } from './locales';
 
 export const routing = defineRouting({
     // A list of all locales that are supported
-    locales: ['en', 'es', 'fr', 'de', 'pt'],
+    locales: LOCALE_CODES,
 
     // Used when no locale matches
-    defaultLocale: 'en'
+    defaultLocale: DEFAULT_LOCALE
 });
 
 // Lightweight wrappers around Next.js' navigation APIs
