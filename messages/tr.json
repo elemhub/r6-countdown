@@ -1,7 +1,7 @@
 {
     "Metadata": {
         "title": "Rainbow Six Siege Sezonu Ne Zaman Bitiyor? | R6 Canlı Geri Sayım",
-        "description": "Rainbow Six Siege Operation Vital Signal (Y11S4) için canlı geri sayım; çıkış tarihi 1 Aralık 2026. Mevcut sezonun bitiş tarihini, yeni sezonun başlangıcını ve 12. Yıl 1. Sezon tahminini takip et.",
+        "description": "Rainbow Six Siege Operation Vital Signal (Y11S4) sezonunun sonuna canlı geri sayım; sezon 1 Aralık 2026'dan beri yayında. Mevcut sezonun bitiş tarihini, yeni sezonun başlangıcını ve 12. Yıl 1. Sezon tahminini takip et.",
         "title_live": "R6 Siege Sezonu Ne Zaman Bitiyor? {name} ({code}) Geri Sayım"
     },
     "Hero": {
@@ -28,11 +28,11 @@
     "Article": {
         "title": "Operation Vital Signal (Y11S4): Sezon Tarihleri ve Rehber",
         "completion_title": "Sezon Takvimi ve Bakım",
-        "completion_desc": "Rainbow Six Siege <strong>Operation Split Fire (11. Yıl 3. Sezon)</strong>, <strong>Operation Vital Signal (11. Yıl 4. Sezon)</strong> PC, PlayStation ve Xbox'ta yayına girdiğinde, <strong>1 Aralık 2026</strong> tarihinde sona erer. <br><br>Yeni sezonlar genellikle <strong>Türkiye saatiyle 17:00 civarında (14:00 UTC)</strong> başlayan bir bakımın ardından yayına girer; Ubisoft kesin saati çıkıştan kısa süre önce doğrular. Vital Signal, 11. Yılın son sezonudur ve <strong>Mart 2027 başına</strong> kadar sürmesi bekleniyor: Siege sezonları yaklaşık 91 gün sürer, bu da tahmini bitişi 2 Mart 2027 civarına getirir.",
+        "completion_desc": "Rainbow Six Siege <strong>Operation Vital Signal (11. Yıl 4. Sezon)</strong>, <strong>Operation Split Fire (11. Yıl 3. Sezon)</strong> yerine <strong>1 Aralık 2026</strong> tarihinde PC, PlayStation ve Xbox'ta yayına girdi. <br><br>Vital Signal, 11. Yılın son sezonudur ve <strong>Mart 2027 başına</strong> kadar sürmesi bekleniyor: Siege sezonları yaklaşık 91 gün sürer, bu da tahmini bitişi 12. Yıl 1. Sezonun başlaması beklenen 2 Mart 2027 civarına getirir. Yeni sezonlar genellikle <strong>Türkiye saatiyle 17:00 civarında (14:00 UTC)</strong> başlayan bir bakımın ardından yayına girer; Ubisoft kesin saati çıkıştan kısa süre önce doğrular.",
         "next_title": "Ranked 3.0 ve Sezon Sonu",
-        "next_desc": "Vital Signal, dereceli modu ayrı <strong>Solo/Duo</strong> ve <strong>Flex</strong> sıralarına bölen <strong>Ranked 3.0</strong>'ı getiriyor. <br><br>Sezon sonundaki rütben sezonluk ödüllerini belirler; bu yüzden son dereceli maçlarını bakım başlamadan önce oyna ve maçtan ayrılma cezası almamak için son 30 dakikada sıraya girme. Mevcut Battle Pass da yeni sezon başladığında sona erer, bu yüzden kalan ödüllerini önceden al.",
+        "next_desc": "Vital Signal, dereceli modu ayrı <strong>Solo/Duo</strong> ve <strong>Flex</strong> sıralarına bölen <strong>Ranked 3.0</strong>'ı getiriyor. <br><br>Vital Signal sonundaki rütben sezonluk ödüllerini belirler. Sezonun sonu yaklaştığında (tahminen Mart 2027 başı), son dereceli maçlarını bakım başlamadan önce oyna ve maçtan ayrılma cezası almamak için son 30 dakikada sıraya girme. Vital Signal Battle Pass'i 12. Yıl 1. Sezon çıktığında sona erer, bu yüzden kalan ödüllerini ondan önce al.",
         "checklist_title": "Sezon Sonu Kontrol Listesi",
-        "checklist_1": "Mevcut Battle Pass'i 1 Aralık'tan önce bitir",
+        "checklist_1": "Vital Signal Battle Pass'ini Mart 2027 başından önce bitir",
         "checklist_2": "Son dereceli maçlarını erkenden oyna",
         "checklist_3": "Kış ödülleri için her gün giriş yap (1 Aralık – 15 Ocak)"
     },
@@ -42,7 +42,7 @@
         "q2": "Operation Vital Signal'da neler yeni?",
         "a2": "Operation Vital Signal; <strong>Doc remaster</strong>'ı, ayrı Solo/Duo ve Flex sıralarıyla <strong>Ranked 3.0</strong>'ı, Jäger, Warden ve Thunderbird için yeni <strong>MBZ-19</strong> hafif makineli tüfeğini, <strong>Bank</strong> haritası için hedefli bir güncellemeyi, Yacht, Favela ve Tower'ın modernize edilmiş sürümlerini ve The Grand Larceny gibi sınırlı süreli etkinlikleri getiriyor.",
         "q3": "Battle Pass ödülleri sonraki sezona aktarılıyor mu?",
-        "a3": "Hayır. Mevcut Battle Pass yeni sezon başladığında sona erer, bu yüzden <strong>kalan ödüllerini Operation Vital Signal 1 Aralık'ta çıkmadan önce aç</strong>. Ubisoft, çıkış tarihinin aynı zamanda mevcut pass için son gün olduğunu hatırlatıyor.",
+        "a3": "Hayır. Battle Pass bir sonraki sezon başladığında sona erer, bu yüzden <strong>kalan Vital Signal ödüllerini 12. Yıl 1. Sezon çıkmadan önce aç (tahminen Mart 2027 başı)</strong>. Bir sonraki sezonun çıkış tarihi aynı zamanda mevcut pass için son gündür.",
         "q4": "Platformlar arası ilerleme aktif mi?",
         "a4": "Evet. Kozmetiklerin, ün puanın, kredilerin ve operatörlerin, hesapların aynı <strong>Ubisoft Connect</strong> kimliğine bağlı olduğu sürece tüm platformlarda (PC, Xbox, PlayStation) ortaktır. Ancak rütbe ilerlemesi PC ve konsol için ayrıdır.",
         "q5": "Rainbow Six Siege'in yeni sezonu ne zaman başlıyor?",
@@ -93,10 +93,10 @@
     },
     "Updates": {
         "meta_title": "Operation Vital Signal (Y11S4) Güncellemesi: Doc Remaster, Ranked 3.0 ve MBZ-19 | R6 Güncellemeleri",
-        "meta_description": "Rainbow Six Siege Operation Vital Signal (Y11S4) ile gelen her şey: Doc remaster, Solo/Duo ve Flex sıralarıyla Ranked 3.0, MBZ-19 hafif makineli tüfek, Bank güncellemesi, modernize haritalar ve etkinlikler.",
+        "meta_description": "1 Aralık 2026'dan beri yayında olan Rainbow Six Siege Operation Vital Signal (Y11S4) ile gelen tüm yenilikler: Doc remaster, Solo/Duo ve Flex sıralarıyla Ranked 3.0, MBZ-19 hafif makineli tüfek, Bank güncellemesi, modernize haritalar ve etkinlikler.",
         "title": "Operation Vital Signal (Y11S4): Tüm Değişiklikler",
         "section_1_title": "Y11S4 Operation Vital Signal: Tam Döküm",
-        "section_1_desc": "11. Yılın son sezonu Operation Vital Signal, 1 Aralık 2026'da çıkıyor (Test Sunucusu 16 Kasım'dan itibaren). Taktiksel oynanışa ve rekabetçi oyuna odaklanıyor. İşte Ubisoft'un duyurduğu her şey.",
+        "section_1_desc": "11. Yılın son sezonu Operation Vital Signal, 16 Kasım'da başlayan Test Sunucusu döneminin ardından 1 Aralık 2026'da yayına girdi. Taktiksel oynanışa ve rekabetçi oyuna odaklanıyor. İşte getirdiği her şey.",
         "change_1_title": "DOC (Remaster)",
         "change_1_point_1": "Uzaktan etkinleştirilebilen yeni iyileştirme aleti.",
         "change_1_point_2": "Kendini açığa çıkarmadan yere düşen takım arkadaşlarını iyileştirip ayağa kaldırabilir.",

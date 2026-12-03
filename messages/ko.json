@@ -1,7 +1,7 @@
 {
     "Metadata": {
         "title": "레인보우 식스 시즈 이번 시즌은 언제 끝날까? | R6 실시간 카운트다운",
-        "description": "레인보우 식스 시즈 Operation Vital Signal(Y11S4)까지 실시간 카운트다운. 출시일은 2026년 12월 1일입니다. 이번 시즌 종료일, 다음 시즌 시작일, 12년 차 시즌 1 예상일을 확인하세요.",
+        "description": "레인보우 식스 시즈 Operation Vital Signal(Y11S4) 종료까지 실시간 카운트다운. 2026년 12월 1일부터 진행 중입니다. 이번 시즌 종료일, 다음 시즌 시작일, 12년 차 시즌 1 예상일을 확인하세요.",
         "title_live": "R6 시즈 이번 시즌은 언제 끝날까? {name}({code}) 카운트다운"
     },
     "Hero": {
@@ -28,11 +28,11 @@
     "Article": {
         "title": "Operation Vital Signal(Y11S4): 시즌 일정과 가이드",
         "completion_title": "시즌 일정과 점검",
-        "completion_desc": "레인보우 식스 시즈 <strong>Operation Split Fire(11년 차 시즌 3)</strong>는 <strong>2026년 12월 1일</strong>에 종료되며, 같은 날 <strong>Operation Vital Signal(11년 차 시즌 4)</strong>이 PC, PlayStation, Xbox에 출시됩니다. <br><br>새 시즌은 점검 후에 적용되며, 점검은 보통 <strong>한국 시간 오후 11시경(14:00 UTC)</strong>에 시작됩니다. 정확한 시간은 Ubisoft가 출시 직전에 확정합니다. Vital Signal은 11년 차의 마지막 시즌으로 <strong>2027년 3월 초</strong>까지 이어질 예정입니다. 시즈 시즌은 약 91일이므로 예상 종료일은 2027년 3월 2일경입니다.",
+        "completion_desc": "레인보우 식스 시즈 <strong>Operation Vital Signal(11년 차 시즌 4)</strong>이 <strong>2026년 12월 1일</strong> PC, PlayStation, Xbox에 출시되어 <strong>Operation Split Fire(11년 차 시즌 3)</strong>의 뒤를 이었습니다. <br><br>Vital Signal은 11년 차의 마지막 시즌으로 <strong>2027년 3월 초</strong>까지 이어질 예정입니다. 시즈 시즌은 약 91일이므로 예상 종료일은 12년 차 시즌 1이 시작될 것으로 보이는 2027년 3월 2일경입니다. 새 시즌은 점검 후에 적용되며, 점검은 보통 <strong>한국 시간 오후 11시경(14:00 UTC)</strong>에 시작됩니다. 정확한 시간은 Ubisoft가 출시 직전에 확정합니다.",
         "next_title": "랭크 3.0과 시즌 종료",
-        "next_desc": "Vital Signal에서는 <strong>랭크 3.0</strong>이 도입되어 랭크 매치가 <strong>솔로/듀오</strong>와 <strong>플렉스</strong> 대기열로 나뉩니다. <br><br>시즌 최종 랭크에 따라 시즌 보상이 결정되므로, 마지막 랭크 매치는 점검 시작 전에 끝내고 탈주 페널티를 피하려면 마지막 30분에는 대기열에 들어가지 마세요. 현재 Battle Pass도 새 시즌이 시작되면 종료되니 남은 보상을 미리 받아 두세요.",
+        "next_desc": "Vital Signal에서는 <strong>랭크 3.0</strong>이 도입되어 랭크 매치가 <strong>솔로/듀오</strong>와 <strong>플렉스</strong> 대기열로 나뉘었습니다. <br><br>Vital Signal 종료 시점의 랭크에 따라 시즌 보상이 결정됩니다. 시즌이 끝나갈 무렵(2027년 3월 초 예상)에는 마지막 랭크 매치를 점검 시작 전에 끝내고, 탈주 페널티를 피하려면 마지막 30분에는 대기열에 들어가지 마세요. Vital Signal Battle Pass는 12년 차 시즌 1이 출시되면 종료되니 그 전에 남은 보상을 받아 두세요.",
         "checklist_title": "시즌 종료 전 체크리스트",
-        "checklist_1": "12월 1일 전에 현재 Battle Pass 완료하기",
+        "checklist_1": "2027년 3월 초 전에 Vital Signal Battle Pass 완료하기",
         "checklist_2": "마지막 랭크 매치는 미리 끝내기",
         "checklist_3": "겨울 출석 보상을 위해 매일 접속하기(12월 1일 – 1월 15일)"
     },
@@ -42,7 +42,7 @@
         "q2": "Operation Vital Signal의 새로운 점은?",
         "a2": "Operation Vital Signal에서는 <strong>Doc 리마스터</strong>, 솔로/듀오와 플렉스 대기열이 분리된 <strong>랭크 3.0</strong>, Jäger·Warden·Thunderbird용 신규 기관단총 <strong>MBZ-19</strong>, <strong>Bank</strong> 맵 업데이트, Yacht·Favela·Tower 현대화 버전, The Grand Larceny 같은 기간 한정 이벤트가 추가됩니다.",
         "q3": "Battle Pass 보상은 이월되나요?",
-        "a3": "아니요. 현재 Battle Pass는 새 시즌이 시작되면 종료되므로 <strong>12월 1일 Operation Vital Signal 출시 전에 남은 보상을 해금하세요</strong>. Ubisoft도 출시일이 현재 패스의 마감일이라고 안내하고 있습니다.",
+        "a3": "아니요. Battle Pass는 다음 시즌이 시작되면 종료되므로 <strong>12년 차 시즌 1 출시 전(2027년 3월 초 예상)에 Vital Signal의 남은 보상을 해금하세요</strong>. 다음 시즌 출시일이 현재 패스의 마감일입니다.",
         "q4": "크로스 프로그레션이 적용되나요?",
         "a4": "네. 계정이 같은 <strong>Ubisoft Connect</strong> ID에 연동되어 있다면 치장 아이템, 명성, 크레딧, 오퍼레이터가 모든 플랫폼(PC, Xbox, PlayStation)에서 공유됩니다. 단, 랭크 진행도는 PC와 콘솔이 따로 관리됩니다.",
         "q5": "레인보우 식스 시즈 다음 시즌은 언제 시작하나요?",
@@ -93,10 +93,10 @@
     },
     "Updates": {
         "meta_title": "Operation Vital Signal(Y11S4) 업데이트: Doc 리마스터, 랭크 3.0, MBZ-19 | R6 업데이트",
-        "meta_description": "레인보우 식스 시즈 Operation Vital Signal(Y11S4)의 모든 것: Doc 리마스터, 솔로/듀오와 플렉스로 나뉜 랭크 3.0, 기관단총 MBZ-19, Bank 업데이트, 현대화된 맵과 이벤트.",
+        "meta_description": "2026년 12월 1일부터 진행 중인 레인보우 식스 시즈 Operation Vital Signal(Y11S4)의 모든 새로운 점: Doc 리마스터, 솔로/듀오와 플렉스로 나뉜 랭크 3.0, 기관단총 MBZ-19, Bank 업데이트, 현대화된 맵과 이벤트.",
         "title": "Operation Vital Signal(Y11S4): 전체 변경 사항",
         "section_1_title": "Y11S4 Operation Vital Signal: 완전 분석",
-        "section_1_desc": "11년 차의 마지막 시즌인 Operation Vital Signal은 2026년 12월 1일에 출시됩니다(테스트 서버는 11월 16일부터). 전술적인 게임플레이와 경쟁 플레이에 초점을 맞춘 시즌입니다. Ubisoft가 발표한 내용을 모두 정리했습니다.",
+        "section_1_desc": "11년 차의 마지막 시즌인 Operation Vital Signal은 11월 16일부터 진행된 테스트 서버 기간을 거쳐 2026년 12월 1일에 출시되었습니다. 전술적인 게임플레이와 경쟁 플레이에 초점을 맞춘 시즌입니다. 추가된 내용을 모두 정리했습니다.",
         "change_1_title": "DOC(리마스터)",
         "change_1_point_1": "원격으로 작동할 수 있는 새로운 치료 장비.",
         "change_1_point_2": "몸을 노출하지 않고 쓰러진 아군을 치료하고 소생시킬 수 있음.",

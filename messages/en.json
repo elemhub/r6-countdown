@@ -1,7 +1,7 @@
 {
     "Metadata": {
         "title": "When Does Rainbow Six Siege Season End? | R6 Live Countdown",
-        "description": "Live countdown to Rainbow Six Siege Operation Vital Signal (Y11S4), launching December 1, 2026. Track the current season end date, the next season start and the Year 12 Season 1 estimate.",
+        "description": "Live countdown to the end of Rainbow Six Siege Operation Vital Signal (Y11S4), live since December 1, 2026. Track the current season end date, the next season start and the Year 12 Season 1 estimate.",
         "title_live": "When Does R6 Siege Season End? {name} ({code}) Countdown"
     },
     "Hero": {
@@ -28,11 +28,11 @@
     "Article": {
         "title": "Operation Vital Signal (Y11S4): Season Dates & Guide",
         "completion_title": "Season Timeline & Maintenance",
-        "completion_desc": "Rainbow Six Siege <strong>Operation Split Fire (Year 11 Season 3)</strong> ends on <strong>December 1, 2026</strong>, when <strong>Operation Vital Signal (Year 11 Season 4)</strong> goes live on PC, PlayStation and Xbox. <br><br>New seasons deploy after a maintenance window, usually starting around <strong>09:00 AM ET (14:00 UTC)</strong>; Ubisoft confirms the exact time shortly before launch. Vital Signal is the last season of Year 11 and is expected to run until <strong>early March 2027</strong> — Siege seasons last about 91 days, which puts the estimated end around March 2, 2027.",
+        "completion_desc": "Rainbow Six Siege <strong>Operation Vital Signal (Year 11 Season 4)</strong> went live on <strong>December 1, 2026</strong> on PC, PlayStation and Xbox, replacing <strong>Operation Split Fire (Year 11 Season 3)</strong>. <br><br>Vital Signal is the last season of Year 11 and is expected to run until <strong>early March 2027</strong>: Siege seasons last about 91 days, which puts the estimated end around March 2, 2027, when Year 12 Season 1 should begin. New seasons deploy after a maintenance window, usually starting around <strong>09:00 AM ET (14:00 UTC)</strong>; Ubisoft confirms the exact time shortly before launch.",
         "next_title": "Ranked 3.0 & End of Season",
-        "next_desc": "Vital Signal brings <strong>Ranked 3.0</strong>, splitting Ranked into separate <strong>Solo/Duo</strong> and <strong>Flex</strong> queues. <br><br>Your final rank of the season determines your seasonal rewards, so play your last Ranked matches before the maintenance starts and avoid queuing in the final 30 minutes to prevent abandon penalties. The current Battle Pass also ends when the new season launches, so claim your remaining rewards first.",
+        "next_desc": "Vital Signal brings <strong>Ranked 3.0</strong>, splitting Ranked into separate <strong>Solo/Duo</strong> and <strong>Flex</strong> queues. <br><br>Your final rank at the end of Vital Signal determines your seasonal rewards. When the season nears its end (estimated early March 2027), play your last Ranked matches before the maintenance starts and avoid queuing in the final 30 minutes to prevent abandon penalties. The Vital Signal Battle Pass ends when Year 12 Season 1 launches, so claim your remaining rewards before then.",
         "checklist_title": "End-of-Season Checklist",
-        "checklist_1": "Finish the current Battle Pass before Dec 1",
+        "checklist_1": "Finish the Vital Signal Battle Pass before early March 2027",
         "checklist_2": "Play your last Ranked matches early",
         "checklist_3": "Log in daily for Winter Rewards (Dec 1 – Jan 15)"
     },
@@ -42,7 +42,7 @@
         "q2": "What's new in Operation Vital Signal?",
         "a2": "Operation Vital Signal brings a <strong>Doc remaster</strong>, <strong>Ranked 3.0</strong> with separate Solo/Duo and Flex queues, the new <strong>MBZ-19</strong> SMG for Jäger, Warden and Thunderbird, a targeted update for <strong>Bank</strong>, modernized versions of Yacht, Favela and Tower, and limited-time events such as The Grand Larceny.",
         "q3": "Do Battle Pass rewards carry over?",
-        "a3": "No. The current Battle Pass ends when the new season starts, so <strong>unlock your remaining rewards before Operation Vital Signal launches on December 1</strong>. Ubisoft reminds players that the launch date is also the deadline for the current pass.",
+        "a3": "No. The Battle Pass ends when the next season starts, so <strong>unlock your remaining Vital Signal rewards before Year 12 Season 1 launches (estimated early March 2027)</strong>. The launch date of the next season is also the deadline for the current pass.",
         "q4": "Is Cross-Progression active?",
         "a4": "Yes. Your cosmetics, renown, credits, and operators are shared across all platforms (PC, Xbox, PlayStation) as long as your accounts are linked to the same <strong>Ubisoft Connect</strong> ID. However, rank progression is separate between PC and Console pools.",
         "q5": "When does the next Rainbow Six Siege season start?",
@@ -93,10 +93,10 @@
     },
     "Updates": {
         "meta_title": "Operation Vital Signal (Y11S4) Update: Doc Remaster, Ranked 3.0 & MBZ-19 | R6 Updates",
-        "meta_description": "Everything coming in Rainbow Six Siege Operation Vital Signal (Y11S4): Doc remaster, Ranked 3.0 Solo/Duo and Flex queues, MBZ-19 SMG, Bank update, modernized maps and events.",
+        "meta_description": "Everything new in Rainbow Six Siege Operation Vital Signal (Y11S4), live since December 1, 2026: Doc remaster, Ranked 3.0 Solo/Duo and Flex queues, MBZ-19 SMG, Bank update, modernized maps and events.",
         "title": "Operation Vital Signal (Y11S4): All Changes",
         "section_1_title": "Y11S4 Operation Vital Signal: Full Breakdown",
-        "section_1_desc": "Operation Vital Signal, the final season of Year 11, launches on December 1, 2026 (Test Server from November 16). It focuses on core tactical gameplay and competitive play. Here is everything Ubisoft has announced.",
+        "section_1_desc": "Operation Vital Signal, the final season of Year 11, launched on December 1, 2026, after a Test Server phase that began on November 16. It focuses on core tactical gameplay and competitive play. Here is everything it adds.",
         "change_1_title": "DOC (Remaster)",
         "change_1_point_1": "New healing gadget that can be activated remotely.",
         "change_1_point_2": "Can heal and revive downed teammates without exposing himself.",

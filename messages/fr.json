@@ -1,7 +1,7 @@
 {
     "Metadata": {
         "title": "Quand se termine la saison Rainbow Six Siege ? | Compte à rebours en direct",
-        "description": "Compte à rebours en direct pour Rainbow Six Siege Operation Vital Signal (Y11S4), qui sort le 1er décembre 2026. Suivez la fin de la saison en cours, le début de la prochaine et l'estimation de l'Année 12 Saison 1.",
+        "description": "Compte à rebours en direct jusqu'à la fin de Rainbow Six Siege Operation Vital Signal (Y11S4), disponible depuis le 1er décembre 2026. Suivez la fin de la saison en cours, le début de la prochaine et l'estimation de l'Année 12 Saison 1.",
         "title_live": "Quand se termine la saison de R6 Siege ? Compte à rebours {name} ({code})"
     },
     "Hero": {
@@ -28,11 +28,11 @@
     "Article": {
         "title": "Operation Vital Signal (Y11S4) : dates et guide de la saison",
         "completion_title": "Calendrier et maintenance",
-        "completion_desc": "<strong>Operation Split Fire (Année 11 Saison 3)</strong> de Rainbow Six Siege se termine le <strong>1er décembre 2026</strong>, quand <strong>Operation Vital Signal (Année 11 Saison 4)</strong> arrive sur PC, PlayStation et Xbox. <br><br>Les nouvelles saisons sont déployées après une maintenance qui commence généralement vers <strong>9h00 ET (14h00 UTC)</strong> ; Ubisoft confirme l'heure exacte peu avant. Vital Signal est la dernière saison de l'Année 11 et devrait durer jusqu'à <strong>début mars 2027</strong> : les saisons de Siege durent environ 91 jours, ce qui place la fin estimée vers le 2 mars 2027.",
+        "completion_desc": "<strong>Operation Vital Signal (Année 11 Saison 4)</strong> de Rainbow Six Siege est sortie le <strong>1er décembre 2026</strong> sur PC, PlayStation et Xbox, à la place d'<strong>Operation Split Fire (Année 11 Saison 3)</strong>. <br><br>Vital Signal est la dernière saison de l'Année 11 et devrait durer jusqu'à <strong>début mars 2027</strong> : les saisons de Siege durent environ 91 jours, ce qui place la fin estimée vers le 2 mars 2027, date à laquelle l'Année 12 Saison 1 devrait commencer. Les nouvelles saisons sont déployées après une maintenance qui commence généralement vers <strong>9h00 ET (14h00 UTC)</strong> ; Ubisoft confirme l'heure exacte peu avant.",
         "next_title": "Ranked 3.0 et fin de saison",
-        "next_desc": "Vital Signal introduit le <strong>Ranked 3.0</strong>, qui sépare le classé en deux files : <strong>Solo/Duo</strong> et <strong>Flex</strong>. <br><br>Votre rang final détermine vos récompenses de saison : jouez vos derniers matchs classés avant la maintenance et évitez de lancer une partie dans les 30 dernières minutes pour éviter les pénalités d'abandon. Le Battle Pass actuel se termine aussi au début de la nouvelle saison, alors récupérez vos récompenses avant.",
+        "next_desc": "Vital Signal introduit le <strong>Ranked 3.0</strong>, qui sépare le classé en deux files : <strong>Solo/Duo</strong> et <strong>Flex</strong>. <br><br>Votre rang final à la fin de Vital Signal détermine vos récompenses de saison. À l'approche de la fin (prévue début mars 2027), jouez vos derniers matchs classés avant la maintenance et évitez de lancer une partie dans les 30 dernières minutes pour éviter les pénalités d'abandon. Le Battle Pass de Vital Signal se termine à la sortie de l'Année 12 Saison 1, alors récupérez vos récompenses avant.",
         "checklist_title": "Checklist de fin de saison",
-        "checklist_1": "Terminez le Battle Pass avant le 1er décembre",
+        "checklist_1": "Terminez le Battle Pass de Vital Signal avant début mars 2027",
         "checklist_2": "Jouez vos derniers matchs classés tôt",
         "checklist_3": "Connectez-vous chaque jour pour les récompenses d'hiver (1er déc. – 15 janv.)"
     },
@@ -42,7 +42,7 @@
         "q2": "Quoi de neuf dans Operation Vital Signal ?",
         "a2": "Operation Vital Signal apporte un <strong>remaster de Doc</strong>, le <strong>Ranked 3.0</strong> avec des files Solo/Duo et Flex séparées, le nouveau pistolet-mitrailleur <strong>MBZ-19</strong> pour Jäger, Warden et Thunderbird, une mise à jour de <strong>Bank</strong>, des versions modernisées de Yacht, Favela et Tower, et des événements temporaires comme The Grand Larceny.",
         "q3": "Les récompenses du Battle Pass sont-elles conservées ?",
-        "a3": "Non. Le Battle Pass actuel se termine au début de la nouvelle saison, alors <strong>débloquez vos récompenses restantes avant la sortie d'Operation Vital Signal le 1er décembre</strong>. Ubisoft rappelle que la date de sortie est aussi la date limite du pass actuel.",
+        "a3": "Non. Le Battle Pass se termine au début de la saison suivante, alors <strong>débloquez vos récompenses restantes de Vital Signal avant la sortie de l'Année 12 Saison 1 (prévue début mars 2027)</strong>. La date de sortie de la saison suivante est aussi la date limite du pass actuel.",
         "q4": "Y a-t-il une Cross-Progression ?",
         "a4": "Oui. Vos skins, renommée et agents sont partagés entre PC, Xbox et PlayStation si vous utilisez le même compte <strong>Ubisoft Connect</strong>. Cependant, le rang est séparé entre PC et Console.",
         "q5": "Quand commence la prochaine saison de Rainbow Six Siege ?",
@@ -93,10 +93,10 @@
     },
     "Updates": {
         "meta_title": "Operation Vital Signal (Y11S4) : remaster de Doc, Ranked 3.0 et MBZ-19 | R6 Updates",
-        "meta_description": "Tout ce qui arrive avec Operation Vital Signal (Y11S4) : remaster de Doc, Ranked 3.0 avec files Solo/Duo et Flex, MBZ-19, mise à jour de Bank, cartes modernisées et événements.",
+        "meta_description": "Toutes les nouveautés de Rainbow Six Siege Operation Vital Signal (Y11S4), disponible depuis le 1er décembre 2026 : remaster de Doc, Ranked 3.0 avec files Solo/Duo et Flex, MBZ-19, mise à jour de Bank, cartes modernisées et événements.",
         "title": "Operation Vital Signal (Y11S4) : tous les changements",
         "section_1_title": "Y11S4 Operation Vital Signal : tous les changements",
-        "section_1_desc": "Operation Vital Signal, dernière saison de l'Année 11, sort le 1er décembre 2026 (serveur de test dès le 16 novembre). Elle se concentre sur le gameplay tactique et le compétitif. Voici tout ce qu'Ubisoft a annoncé.",
+        "section_1_desc": "Operation Vital Signal, dernière saison de l'Année 11, est sortie le 1er décembre 2026, après une phase sur le serveur de test commencée le 16 novembre. Elle se concentre sur le gameplay tactique et le compétitif. Voici tout ce qu'elle apporte.",
         "change_1_title": "DOC (Remaster)",
         "change_1_point_1": "Nouveau gadget de soin activable à distance.",
         "change_1_point_2": "Peut soigner et réanimer ses coéquipiers à terre sans s'exposer.",

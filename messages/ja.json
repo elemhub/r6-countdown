@@ -1,7 +1,7 @@
 {
     "Metadata": {
         "title": "レインボーシックス シージの今シーズンはいつ終わる？ | R6 ライブカウントダウン",
-        "description": "レインボーシックス シージ Operation Vital Signal（Y11S4）までのライブカウントダウン。配信開始は2026年12月1日。今シーズンの終了日、次シーズンの開始日、Year 12 シーズン1の予想日をチェックしよう。",
+        "description": "レインボーシックス シージ Operation Vital Signal（Y11S4）終了までのライブカウントダウン。2026年12月1日から配信中です。今シーズンの終了日、次シーズンの開始日、Year 12 シーズン1の予想日をチェックしよう。",
         "title_live": "R6 シージの今シーズンはいつ終わる？ {name}（{code}）カウントダウン"
     },
     "Hero": {
@@ -28,11 +28,11 @@
     "Article": {
         "title": "Operation Vital Signal（Y11S4）：シーズン日程とガイド",
         "completion_title": "シーズンのスケジュールとメンテナンス",
-        "completion_desc": "レインボーシックス シージの <strong>Operation Split Fire（Year 11 シーズン3）</strong>は <strong>2026年12月1日</strong>に終了し、同日に <strong>Operation Vital Signal（Year 11 シーズン4）</strong>が PC、PlayStation、Xbox で配信開始となります。<br><br>新シーズンはメンテナンス後に配信され、メンテナンスは通常 <strong>日本時間23時ごろ（14:00 UTC）</strong>に始まります。正確な時間は Ubisoft が配信直前に発表します。Vital Signal は Year 11 最後のシーズンで、<strong>2027年3月上旬</strong>まで続く見込みです。シージのシーズンは約91日なので、終了予想日は2027年3月2日ごろです。",
+        "completion_desc": "レインボーシックス シージの <strong>Operation Vital Signal（Year 11 シーズン4）</strong>は <strong>2026年12月1日</strong>に PC、PlayStation、Xbox で配信開始となり、<strong>Operation Split Fire（Year 11 シーズン3）</strong>に代わる新シーズンになりました。<br><br>Vital Signal は Year 11 最後のシーズンで、<strong>2027年3月上旬</strong>まで続く見込みです。シージのシーズンは約91日なので、終了予想日は Year 12 シーズン1 が始まるとみられる2027年3月2日ごろです。新シーズンはメンテナンス後に配信され、メンテナンスは通常 <strong>日本時間23時ごろ（14:00 UTC）</strong>に始まります。正確な時間は Ubisoft が配信直前に発表します。",
         "next_title": "ランク 3.0 とシーズン終了",
-        "next_desc": "Vital Signal では <strong>ランク 3.0</strong> が導入され、ランクマッチが <strong>ソロ/デュオ</strong>と <strong>フレックス</strong>の別々のキューに分かれます。<br><br>シーズン終了時のランクでシーズン報酬が決まるので、最後のランクマッチはメンテナンス開始前に済ませ、途中離脱ペナルティを避けるため最後の30分はキューに入らないようにしましょう。現在の Battle Pass も新シーズン開始と同時に終了するので、残りの報酬は先に受け取っておきましょう。",
+        "next_desc": "Vital Signal では <strong>ランク 3.0</strong> が導入され、ランクマッチが <strong>ソロ/デュオ</strong>と <strong>フレックス</strong>の別々のキューに分かれました。<br><br>Vital Signal 終了時のランクでシーズン報酬が決まります。シーズン終盤（2027年3月上旬の予想）になったら、最後のランクマッチはメンテナンス開始前に済ませ、途中離脱ペナルティを避けるため最後の30分はキューに入らないようにしましょう。Vital Signal の Battle Pass は Year 12 シーズン1 の開始と同時に終了するので、それまでに残りの報酬を受け取っておきましょう。",
         "checklist_title": "シーズン終了前のチェックリスト",
-        "checklist_1": "12月1日までに現在の Battle Pass を完了する",
+        "checklist_1": "2027年3月上旬までに Vital Signal の Battle Pass を完了する",
         "checklist_2": "最後のランクマッチは早めに済ませる",
         "checklist_3": "冬のログイン報酬のため毎日ログインする（12月1日〜1月15日）"
     },
@@ -42,7 +42,7 @@
         "q2": "Operation Vital Signal の新要素は？",
         "a2": "Operation Vital Signal では、<strong>Doc のリマスター</strong>、ソロ/デュオとフレックスのキューが分かれた<strong>ランク 3.0</strong>、Jäger・Warden・Thunderbird 用の新SMG <strong>MBZ-19</strong>、<strong>Bank</strong> のマップアップデート、Yacht・Favela・Tower のモダナイズ版、そして The Grand Larceny などの期間限定イベントが登場します。",
         "q3": "Battle Pass の報酬は持ち越せますか？",
-        "a3": "いいえ。現在の Battle Pass は新シーズン開始時に終了するので、<strong>12月1日に Operation Vital Signal が始まる前に残りの報酬を解除しておきましょう</strong>。Ubisoft も、配信日が現在のパスの期限だと案内しています。",
+        "a3": "いいえ。Battle Pass は次のシーズン開始時に終了するので、<strong>Year 12 シーズン1 が始まる前（2027年3月上旬の予想）に Vital Signal の残りの報酬を解除しておきましょう</strong>。次のシーズンの配信日が、現在のパスの期限になります。",
         "q4": "クロスプログレッションは有効ですか？",
         "a4": "はい。アカウントが同じ <strong>Ubisoft Connect</strong> ID に連携されていれば、コスメティック、名声、クレジット、オペレーターはすべてのプラットフォーム（PC、Xbox、PlayStation）で共有されます。ただし、ランクの進行は PC とコンソールで別々です。",
         "q5": "レインボーシックス シージの次のシーズンはいつ始まりますか？",
@@ -93,10 +93,10 @@
     },
     "Updates": {
         "meta_title": "Operation Vital Signal（Y11S4）アップデート：Doc リマスター、ランク 3.0、MBZ-19 | R6 アップデート",
-        "meta_description": "レインボーシックス シージ Operation Vital Signal（Y11S4）の全内容：Doc リマスター、ソロ/デュオとフレックスに分かれたランク 3.0、新SMG MBZ-19、Bank のアップデート、モダナイズされたマップ、イベント。",
+        "meta_description": "2026年12月1日から配信中のレインボーシックス シージ Operation Vital Signal（Y11S4）の新要素まとめ：Doc リマスター、ソロ/デュオとフレックスに分かれたランク 3.0、新SMG MBZ-19、Bank のアップデート、モダナイズされたマップ、イベント。",
         "title": "Operation Vital Signal（Y11S4）：変更点まとめ",
         "section_1_title": "Y11S4 Operation Vital Signal：完全解説",
-        "section_1_desc": "Year 11 最後のシーズン Operation Vital Signal は2026年12月1日に配信開始（テストサーバーは11月16日から）。戦術的なゲームプレイと競技シーンに焦点を当てたシーズンです。Ubisoft が発表した内容をまとめました。",
+        "section_1_desc": "Year 11 最後のシーズン Operation Vital Signal は、11月16日からのテストサーバー期間を経て、2026年12月1日に配信開始されました。戦術的なゲームプレイと競技シーンに焦点を当てたシーズンです。追加された内容をまとめました。",
         "change_1_title": "DOC（リマスター）",
         "change_1_point_1": "遠隔で起動できる新しい回復ガジェット。",
         "change_1_point_2": "身をさらさずにダウンした味方を回復・蘇生できる。",
