@@ -1,7 +1,6 @@
 import { pageMetadata } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { Analytics } from '@vercel/analytics/react';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -163,8 +162,6 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
                     </div>
                 </section>
             </div>
-
-            <Analytics />
         </main>
     );
 }

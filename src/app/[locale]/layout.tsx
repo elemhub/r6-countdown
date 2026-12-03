@@ -1,7 +1,6 @@
 import { NextIntlClientProvider } from 'next-intl';
 import GoogleAdSense from "@/components/GoogleAdSense";
 import { GoogleTagManager } from '@next/third-parties/google';
-import { Analytics } from "@vercel/analytics/react";
 
 import Header from "@/components/Header";
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
@@ -64,7 +63,6 @@ export default async function LocaleLayout({
   return (
     <html lang={locale}>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}>
-        <Analytics />
         <GoogleTagManager gtmId="GTM-P6XC5D6L" />
         <NextIntlClientProvider messages={messages}>
           <GoogleAdSense pId={process.env.NEXT_PUBLIC_ADSENSE_ID || ""} />

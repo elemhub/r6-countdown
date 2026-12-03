@@ -1,0 +1,5 @@
+# Cloudflare Pages headers.
+# Next's static export writes the Open Graph images without an extension,
+# so Pages would serve them as application/octet-stream. Social networks need image/png.
+/:locale/opengraph-image
+  Content-Type: image/png
