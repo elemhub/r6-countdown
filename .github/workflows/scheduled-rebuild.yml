@@ -18,5 +18,11 @@ jobs:
         env:
           HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
         run: |
+          # Strip whitespace, newlines and quotes that can sneak in when pasting the secret.
+          HOOK="$(printf '%s' "$HOOK" | tr -d '[:space:]"'"'")"
           if [ -z "$HOOK" ]; then echo "CLOUDFLARE_DEPLOY_HOOK secret not set; skipping."; exit 0; fi
+          case "$HOOK" in
+            https://api.cloudflare.com/*) ;;
+            *) echo "::error::CLOUDFLARE_DEPLOY_HOOK must be only the Deploy Hook URL (https://api.cloudflare.com/...)"; exit 1 ;;
+          esac
           curl -fsS -X POST "$HOOK"
