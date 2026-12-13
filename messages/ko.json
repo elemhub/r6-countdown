@@ -83,7 +83,8 @@
         "home": "홈",
         "updates": "업데이트 및 유출",
         "history": "시즌 기록",
-        "about": "소개"
+        "about": "소개",
+        "guides": "가이드"
     },
     "Footer": {
         "about": "소개",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Doc 리마스터. 랭크 3.0(솔로/듀오와 플렉스). 신규 기관단총: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "신규 오퍼레이터: Noor. Villa 개편. Legend Division.",
+        "y11s3_desc": "신규 방어 오퍼레이터: Noor. Villa 맵 업데이트. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Dokkaebi 개편.",
+        "y11s2_desc": "Dokkaebi 리마스터. 랭크 3.0. 신규 맵: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "신규 오퍼레이터: Solid Snake(메탈기어 콜라보).",
         "year_10_title": "10년 차(2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Ace, Mute, Thatcher 개편. 신규 DMR: PMR90A2.",
+        "y10s4_desc": "Thatcher 리마스터. 신규 DMR: PMR90A2. Fortress 개편.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Siege X의 세 번째 시즌.",
+        "y10s3_desc": "신규 방어 오퍼레이터: Denari. 현대화된 맵 추가.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Siege X 출시: Dual Front, PC–콘솔 크로스플레이, 멤버십.",
+        "y10s2_desc": "Siege X 출시: 무료 이용, Dual Front 모드, 맵 현대화. Clash 리마스터.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "신규 오퍼레이터: Rauora.",
         "view_season": "시즌 보기"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "신규 방어 오퍼레이터 Noor · Villa 개편"
+            "highlight": "신규 방어 오퍼레이터 Noor · Villa 업데이트"
         },
         "y11s4": {
             "highlight": "Doc 리마스터 · 랭크 3.0(솔로/듀오와 플렉스)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft는 아직 {title}의 콘텐츠를 자세히 공개하지 않았습니다.",
         "faq_announced_q": "Ubisoft가 {code}를 발표했나요?",
         "faq_announced_a_s1": "아직입니다. Ubisoft는 보통 매년 첫 시즌을 연간 로드맵과 함께 2월 Six Invitational에서 공개하며, 시즌은 몇 주 뒤에 출시됩니다.",
-        "faq_announced_a": "아직입니다. Ubisoft는 보통 테스트 서버가 열리는 출시 약 2주 전에 각 시즌을 공개합니다."
+        "faq_announced_a": "아직입니다. Ubisoft는 보통 테스트 서버가 열리는 출시 약 2주 전에 각 시즌을 공개합니다.",
+        "in_depth_title": "{title} 자세히 보기"
+    },
+    "Guides": {
+        "meta_title": "레인보우 식스 시즈 가이드: 시즌, 랭크 3.0, Battle Pass | R6 Countdown",
+        "meta_description": "레인보우 식스 시즈 상세 가이드: 시즌과 출시일이 돌아가는 방식, 랭크 3.0 솔로/듀오와 플렉스, Battle Pass, 12년 차 전망.",
+        "title": "레인보우 식스 시즈 가이드",
+        "subtitle": "카운트다운을 둘러싼 모든 것: 시즌 일정이 정해지는 방식, 랭크와 Battle Pass의 작동 방식, 앞으로 나올 콘텐츠.",
+        "read_guide": "가이드 읽기",
+        "reading_time": "{minutes}분 분량",
+        "updated": "{date} 업데이트",
+        "related_title": "다른 가이드",
+        "back": "전체 가이드",
+        "back_countdown": "실시간 카운트다운",
+        "all_guides": "전체 가이드"
     }
 }

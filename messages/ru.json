@@ -83,7 +83,8 @@
         "home": "Главная",
         "updates": "Обновления и утечки",
         "history": "История сезонов",
-        "about": "О нас"
+        "about": "О нас",
+        "guides": "Гайды"
     },
     "Footer": {
         "about": "О нас",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Ремастер Doc. Ranked 3.0 (Solo/Duo и Flex). Новый пистолет-пулемёт: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "Новый оперативник: Noor. Переработка Villa. Legend Division.",
+        "y11s3_desc": "Новый защитник: Noor. Точечное обновление Villa. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Переработка Dokkaebi.",
+        "y11s2_desc": "Ремастер Dokkaebi. Ranked 3.0. Новая карта: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "Новый оперативник: Solid Snake (кроссовер с Metal Gear).",
         "year_10_title": "10-й год (2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Переработка Ace, Mute и Thatcher. Новая марксманская винтовка: PMR90A2.",
+        "y10s4_desc": "Ремастер Thatcher. Новая марксманская винтовка: PMR90A2. Переработка Fortress.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Третий сезон Siege X.",
+        "y10s3_desc": "Новый защитник: Denari. Ещё несколько обновлённых карт.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Запуск Siege X: Dual Front, кроссплей PC и консолей, Membership.",
+        "y10s2_desc": "Запуск Siege X: бесплатный доступ, режим Dual Front, обновлённые карты. Ремастер Clash.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "Новый оперативник: Rauora.",
         "view_season": "Открыть сезон"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "Новый защитник Noor · Переработка Villa"
+            "highlight": "Новый защитник Noor · Обновление Villa"
         },
         "y11s4": {
             "highlight": "Ремастер Doc · Ranked 3.0 (Solo/Duo и Flex)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft ещё не раскрыла содержимое {title}.",
         "faq_announced_q": "Анонсировала ли Ubisoft {code}?",
         "faq_announced_a_s1": "Пока нет. Обычно Ubisoft раскрывает первый сезон каждого года вместе с дорожной картой на Six Invitational в феврале; сам сезон выходит через несколько недель.",
-        "faq_announced_a": "Пока нет. Обычно Ubisoft раскрывает каждый сезон примерно за две недели до выхода, когда открывается тестовый сервер."
+        "faq_announced_a": "Пока нет. Обычно Ubisoft раскрывает каждый сезон примерно за две недели до выхода, когда открывается тестовый сервер.",
+        "in_depth_title": "{title}: подробно"
+    },
+    "Guides": {
+        "meta_title": "Гайды по Rainbow Six Siege: сезоны, Ranked 3.0, Battle Pass | R6 Countdown",
+        "meta_description": "Подробные гайды по Rainbow Six Siege: как устроены сезоны и дни запуска, Ranked 3.0 Solo/Duo и Flex, Battle Pass и чего ждать от 12-го года.",
+        "title": "Гайды по Rainbow Six Siege",
+        "subtitle": "Всё, что связано с обратным отсчётом: как планируются сезоны, как работают рейтинговые игры и Battle Pass и что будет дальше.",
+        "read_guide": "Читать гайд",
+        "reading_time": "{minutes} мин чтения",
+        "updated": "Обновлено: {date}",
+        "related_title": "Другие гайды",
+        "back": "Все гайды",
+        "back_countdown": "Обратный отсчёт",
+        "all_guides": "Все гайды"
     }
 }

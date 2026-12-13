@@ -1,6 +1,7 @@
 import { pageMetadata } from '@/lib/seo';
 import { getTranslations } from 'next-intl/server';
 import { setRequestLocale } from 'next-intl/server';
+import { getPageContent } from '@/lib/content';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -13,9 +14,10 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     const { locale } = await params;
     setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: 'Contact' });
+    const content = getPageContent('contact', locale);
 
     return (
-        <main className="flex-grow flex flex-col items-center justify-center min-h-[60vh] p-4 text-white">
+        <main className="flex-grow flex flex-col items-center min-h-[60vh] p-4 md:p-8 text-white">
             <div className="max-w-3xl w-full bg-black/40 backdrop-blur-sm border border-white/5 rounded-2xl p-8 md:p-12">
                 <h1 className="text-4xl font-bold mb-6 text-r6-orange">{t('title')}</h1>
                 <div className="prose prose-invert prose-lg max-w-none space-y-6">
@@ -31,6 +33,8 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                             ✉️ contact@r6countdown.com
                         </a>
                     </div>
+
+                    {content && <div className="article mt-8" dangerouslySetInnerHTML={{ __html: content.html }} />}
 
                     <p className="text-sm text-gray-400 mt-8">
                         {t('disclaimer')}

@@ -83,7 +83,8 @@
         "home": "Home",
         "updates": "Updates & Leaks",
         "history": "Season History",
-        "about": "About"
+        "about": "About",
+        "guides": "Guides"
     },
     "Footer": {
         "about": "About",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Doc Remaster. Ranked 3.0 (Solo/Duo & Flex). New SMG: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "New Operator: Noor. Villa rework. Legend Division.",
+        "y11s3_desc": "New Defender: Noor. Villa targeted map update. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Dokkaebi rework.",
+        "y11s2_desc": "Dokkaebi remaster. Ranked 3.0. New map: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "New Operator: Solid Snake (Metal Gear crossover).",
         "year_10_title": "Year 10 (2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Ace, Mute & Thatcher reworks. New DMR: PMR90A2.",
+        "y10s4_desc": "Thatcher remaster. New DMR: PMR90A2. Fortress rework.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Third season of Siege X.",
+        "y10s3_desc": "New Defender: Denari. More modernized maps.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Siege X launch: Dual Front, PC–console crossplay, Membership.",
+        "y10s2_desc": "Siege X launch: Free Access, Dual Front mode, modernized maps. Clash remaster.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "New Operator: Rauora.",
         "view_season": "View season"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "New Defender Noor · Villa rework"
+            "highlight": "New Defender Noor · Villa map update"
         },
         "y11s4": {
             "highlight": "Doc remaster · Ranked 3.0 (Solo/Duo & Flex)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft has not detailed the content of {title} yet.",
         "faq_announced_q": "Has Ubisoft announced {code}?",
         "faq_announced_a_s1": "Not yet. Ubisoft usually reveals the first season of each year, together with the yearly roadmap, at the Six Invitational in February; the season launches a few weeks later.",
-        "faq_announced_a": "Not yet. Ubisoft usually reveals each season about two weeks before launch, when the Test Server opens."
+        "faq_announced_a": "Not yet. Ubisoft usually reveals each season about two weeks before launch, when the Test Server opens.",
+        "in_depth_title": "{title} in depth"
+    },
+    "Guides": {
+        "meta_title": "Rainbow Six Siege Guides: Seasons, Ranked 3.0, Battle Pass | R6 Countdown",
+        "meta_description": "In-depth Rainbow Six Siege guides: how seasons and launch days work, Ranked 3.0 Solo/Duo and Flex, the Battle Pass and what to expect in Year 12.",
+        "title": "Rainbow Six Siege Guides",
+        "subtitle": "Everything around the countdown: how seasons are scheduled, how Ranked and the Battle Pass work, and what is coming next.",
+        "read_guide": "Read the guide",
+        "reading_time": "{minutes} min read",
+        "updated": "Updated {date}",
+        "related_title": "More guides",
+        "back": "All guides",
+        "back_countdown": "Live countdown",
+        "all_guides": "All guides"
     }
 }

@@ -83,7 +83,8 @@
         "home": "Start",
         "updates": "Aktualizacje i przecieki",
         "history": "Historia sezonów",
-        "about": "O nas"
+        "about": "O nas",
+        "guides": "Poradniki"
     },
     "Footer": {
         "about": "O nas",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Remaster Doca. Ranked 3.0 (Solo/Duo i Flex). Nowy pistolet maszynowy: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "Nowa agentka: Noor. Przebudowa Villi. Legend Division.",
+        "y11s3_desc": "Nowy obrońca: Noor. Aktualizacja mapy Villa. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Przebudowa Dokkaebi.",
+        "y11s2_desc": "Remaster Dokkaebi. Ranked 3.0. Nowa mapa: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "Nowy agent: Solid Snake (crossover z Metal Gear).",
         "year_10_title": "Rok 10 (2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Przebudowa Ace’a, Mute’a i Thatchera. Nowy DMR: PMR90A2.",
+        "y10s4_desc": "Remaster Thatchera. Nowy DMR: PMR90A2. Przebudowa Fortress.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Trzeci sezon Siege X.",
+        "y10s3_desc": "Nowy obrońca: Denari. Kolejne odświeżone mapy.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Premiera Siege X: Dual Front, crossplay PC–konsole, Membership.",
+        "y10s2_desc": "Premiera Siege X: darmowy dostęp, tryb Dual Front, odświeżone mapy. Remaster Clash.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "Nowa agentka: Rauora.",
         "view_season": "Zobacz sezon"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "Nowa obrończyni Noor · Przebudowa Villi"
+            "highlight": "Nowy obrońca Noor · Aktualizacja Villi"
         },
         "y11s4": {
             "highlight": "Remaster Doca · Ranked 3.0 (Solo/Duo i Flex)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft nie podał jeszcze szczegółów zawartości {title}.",
         "faq_announced_q": "Czy Ubisoft ogłosił {code}?",
         "faq_announced_a_s1": "Jeszcze nie. Ubisoft zwykle ujawnia pierwszy sezon każdego roku, razem z roczną mapą drogową, na Six Invitational w lutym; sezon startuje kilka tygodni później.",
-        "faq_announced_a": "Jeszcze nie. Ubisoft zwykle ujawnia każdy sezon około dwóch tygodni przed premierą, gdy otwiera się serwer testowy."
+        "faq_announced_a": "Jeszcze nie. Ubisoft zwykle ujawnia każdy sezon około dwóch tygodni przed premierą, gdy otwiera się serwer testowy.",
+        "in_depth_title": "{title} — szczegóły"
+    },
+    "Guides": {
+        "meta_title": "Poradniki Rainbow Six Siege: sezony, Ranked 3.0, Battle Pass | R6 Countdown",
+        "meta_description": "Szczegółowe poradniki do Rainbow Six Siege: jak działają sezony i dni premiery, Ranked 3.0 Solo/Duo i Flex, Battle Pass i czego spodziewać się w Roku 12.",
+        "title": "Poradniki Rainbow Six Siege",
+        "subtitle": "Wszystko wokół odliczania: jak planowane są sezony, jak działają rankingi i Battle Pass oraz co nadchodzi.",
+        "read_guide": "Czytaj poradnik",
+        "reading_time": "{minutes} min czytania",
+        "updated": "Aktualizacja: {date}",
+        "related_title": "Więcej poradników",
+        "back": "Wszystkie poradniki",
+        "back_countdown": "Odliczanie na żywo",
+        "all_guides": "Wszystkie poradniki"
     }
 }

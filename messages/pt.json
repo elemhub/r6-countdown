@@ -89,7 +89,8 @@
         "home": "Início",
         "updates": "Atualizações",
         "history": "Histórico de Temporadas",
-        "about": "Sobre"
+        "about": "Sobre",
+        "guides": "Guias"
     },
     "Updates": {
         "meta_title": "Operation Vital Signal (Y11S4): remaster do Doc, Ranked 3.0 e MBZ-19 | R6 Updates",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Remaster do Doc. Ranked 3.0 (Solo/Duo e Flex). Nova submetralhadora: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "Nova agente: Noor. Reformulação de Villa. Legend Division.",
+        "y11s3_desc": "Novo defensor: Noor. Atualização do mapa Villa. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Reformulação da Dokkaebi.",
+        "y11s2_desc": "Remaster da Dokkaebi. Ranked 3.0. Novo mapa: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "Novo agente: Solid Snake (crossover com Metal Gear).",
         "year_10_title": "Ano 10 (2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Mudanças em Ace, Mute e Thatcher. Novo DMR: PMR90A2.",
+        "y10s4_desc": "Remaster do Thatcher. Novo DMR: PMR90A2. Reformulação de Fortress.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Terceira temporada de Siege X.",
+        "y10s3_desc": "Novo defensor: Denari. Mais mapas modernizados.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Lançamento de Siege X: Dual Front, crossplay PC–console, Membership.",
+        "y10s2_desc": "Lançamento de Siege X: acesso gratuito, modo Dual Front e mapas modernizados. Remaster da Clash.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "Novo agente: Rauora.",
         "view_season": "Ver temporada"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "Nova defensora Noor · reformulação de Villa"
+            "highlight": "Novo defensor Noor · atualização de Villa"
         },
         "y11s4": {
             "highlight": "Remaster do Doc · Ranked 3.0 (Solo/Duo e Flex)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "A Ubisoft ainda não detalhou o conteúdo de {title}.",
         "faq_announced_q": "A Ubisoft já anunciou a {code}?",
         "faq_announced_a_s1": "Ainda não. A Ubisoft costuma revelar a primeira temporada de cada ano, junto com o roadmap anual, no Six Invitational em fevereiro; a temporada chega algumas semanas depois.",
-        "faq_announced_a": "Ainda não. A Ubisoft costuma revelar cada temporada cerca de duas semanas antes do lançamento, quando abre o servidor de testes."
+        "faq_announced_a": "Ainda não. A Ubisoft costuma revelar cada temporada cerca de duas semanas antes do lançamento, quando abre o servidor de testes.",
+        "in_depth_title": "{title} em detalhes"
+    },
+    "Guides": {
+        "meta_title": "Guias de Rainbow Six Siege: temporadas, Ranked 3.0, passe de batalha | R6 Countdown",
+        "meta_description": "Guias completos de Rainbow Six Siege: como funcionam as temporadas e os dias de lançamento, Ranked 3.0 Solo/Duo e Flex, o passe de batalha e o que esperar do Ano 12.",
+        "title": "Guias de Rainbow Six Siege",
+        "subtitle": "Tudo o que gira em torno da contagem regressiva: como as temporadas são programadas, como funcionam o ranqueado e o passe de batalha e o que vem a seguir.",
+        "read_guide": "Ler o guia",
+        "reading_time": "{minutes} min de leitura",
+        "updated": "Atualizado em {date}",
+        "related_title": "Mais guias",
+        "back": "Todos os guias",
+        "back_countdown": "Contagem regressiva ao vivo",
+        "all_guides": "Ver todos os guias"
     }
 }

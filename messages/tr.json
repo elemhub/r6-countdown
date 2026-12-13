@@ -83,7 +83,8 @@
         "home": "Ana sayfa",
         "updates": "Güncellemeler ve Sızıntılar",
         "history": "Sezon Geçmişi",
-        "about": "Hakkında"
+        "about": "Hakkında",
+        "guides": "Rehberler"
     },
     "Footer": {
         "about": "Hakkında",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Doc Remaster. Ranked 3.0 (Solo/Duo ve Flex). Yeni hafif makineli tüfek: MBZ-19.",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "Yeni operatör: Noor. Villa yenilendi. Legend Division.",
+        "y11s3_desc": "Yeni savunmacı: Noor. Villa harita güncellemesi. Legend Division.",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Dokkaebi yenilendi.",
+        "y11s2_desc": "Dokkaebi remaster. Ranked 3.0. Yeni harita: Calypso Casino.",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "Yeni operatör: Solid Snake (Metal Gear crossover'ı).",
         "year_10_title": "10. Yıl (2025)",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Ace, Mute ve Thatcher yenilendi. Yeni DMR: PMR90A2.",
+        "y10s4_desc": "Thatcher remaster. Yeni DMR: PMR90A2. Fortress yenilendi.",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Siege X'in üçüncü sezonu.",
+        "y10s3_desc": "Yeni savunmacı: Denari. Daha fazla modernize harita.",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Siege X çıkışı: Dual Front, PC–konsol crossplay, Membership.",
+        "y10s2_desc": "Siege X çıkışı: ücretsiz erişim, Dual Front modu, modernize haritalar. Clash remaster.",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "Yeni operatör: Rauora.",
         "view_season": "Sezonu gör"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "Yeni savunmacı Noor · Villa yenilendi"
+            "highlight": "Yeni savunmacı Noor · Villa güncellemesi"
         },
         "y11s4": {
             "highlight": "Doc remaster · Ranked 3.0 (Solo/Duo ve Flex)"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft, {title} içeriğinin ayrıntılarını henüz açıklamadı.",
         "faq_announced_q": "Ubisoft {code} sezonunu duyurdu mu?",
         "faq_announced_a_s1": "Henüz değil. Ubisoft genellikle her yılın ilk sezonunu, yıllık yol haritasıyla birlikte şubat ayındaki Six Invitational'da açıklar; sezon birkaç hafta sonra çıkar.",
-        "faq_announced_a": "Henüz değil. Ubisoft genellikle her sezonu, Test Sunucusu açıldığında, çıkıştan yaklaşık iki hafta önce açıklar."
+        "faq_announced_a": "Henüz değil. Ubisoft genellikle her sezonu, Test Sunucusu açıldığında, çıkıştan yaklaşık iki hafta önce açıklar.",
+        "in_depth_title": "{title}: ayrıntılı bakış"
+    },
+    "Guides": {
+        "meta_title": "Rainbow Six Siege Rehberleri: Sezonlar, Ranked 3.0, Battle Pass | R6 Countdown",
+        "meta_description": "Kapsamlı Rainbow Six Siege rehberleri: sezonlar ve çıkış günleri nasıl işler, Ranked 3.0 Solo/Duo ve Flex, Battle Pass ve 12. Yılda neler bekleniyor.",
+        "title": "Rainbow Six Siege Rehberleri",
+        "subtitle": "Geri sayımın etrafındaki her şey: sezonlar nasıl planlanır, dereceli mod ve Battle Pass nasıl çalışır, sırada ne var.",
+        "read_guide": "Rehberi oku",
+        "reading_time": "{minutes} dk okuma",
+        "updated": "Güncelleme: {date}",
+        "related_title": "Diğer rehberler",
+        "back": "Tüm rehberler",
+        "back_countdown": "Canlı geri sayım",
+        "all_guides": "Tüm rehberler"
     }
 }

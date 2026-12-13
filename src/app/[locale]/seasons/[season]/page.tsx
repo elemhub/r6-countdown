@@ -5,6 +5,7 @@ import { getSeasonPages, seasonSlug, type ScheduledSeason } from '@/data/seasons
 import { SITE_URL, formatSeasonDate, pageMetadata, plainText } from '@/lib/seo';
 import { SeasonCountdown } from '@/components/SeasonCountdown';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
+import { getSeasonArticle, getGuides } from '@/lib/content';
 
 export const dynamicParams = false;
 
@@ -128,6 +129,9 @@ export default async function SeasonPage({ params }: { params: Promise<{ locale:
     };
 
     const target = s.status === 'live' ? s.end : s.status === 'upcoming' ? s.start : null;
+    const article = s.id ? getSeasonArticle(s.id, locale) : null;
+    const guides = getGuides(locale);
+    const tGuides = await getTranslations({ locale, namespace: 'Guides' });
 
     return (
         <main className="flex-grow flex flex-col items-center p-6 md:p-12 max-w-4xl mx-auto w-full">
@@ -193,6 +197,13 @@ export default async function SeasonPage({ params }: { params: Promise<{ locale:
                 </section>
             )}
 
+            {article && (
+                <section className="w-full mt-8 bg-black/40 border border-white/10 rounded-2xl p-6 md:p-8">
+                    <h2 className="text-2xl font-bold text-white mb-2 border-l-4 border-r6-orange pl-4">{t('in_depth_title', { title: x.title })}</h2>
+                    <div className="article" dangerouslySetInnerHTML={{ __html: article.html }} />
+                </section>
+            )}
+
             <div className="w-full flex justify-center py-6">
                 <AdPlaceholder slot="season-page" className="w-full" format="auto" />
             </div>
@@ -205,6 +216,17 @@ export default async function SeasonPage({ params }: { params: Promise<{ locale:
                             <h3 className="text-white font-semibold">{f.q}</h3>
                             <p className="text-gray-400 mt-1">{f.a}</p>
                         </div>
+                    ))}
+                </div>
+            </section>
+
+            <section className="w-full mt-8">
+                <h2 className="text-xl font-bold text-white mb-4 border-l-4 border-r6-orange pl-4">{tGuides('related_title')}</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    {guides.map((g) => (
+                        <Link key={g.slug} href={`/guides/${g.slug}`} className="block bg-white/5 border border-white/10 rounded-lg p-4 text-white hover:border-r6-orange/50">
+                            {g.doc.title}
+                        </Link>
                     ))}
                 </div>
             </section>

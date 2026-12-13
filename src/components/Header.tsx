@@ -53,6 +53,15 @@ export default function Header() {
                         {t('history')}
                     </Link>
                     <Link
+                        href="/guides"
+                        className={clsx(
+                            "shrink-0 py-1 text-sm font-medium transition-colors hover:text-white",
+                            isActive('/guides') ? "text-white" : "text-gray-400"
+                        )}
+                    >
+                        {t('guides')}
+                    </Link>
+                    <Link
                         href="/about"
                         className={clsx(
                             "shrink-0 py-1 text-sm font-medium transition-colors hover:text-white",

@@ -83,7 +83,8 @@
         "home": "ホーム",
         "updates": "アップデートとリーク",
         "history": "シーズン履歴",
-        "about": "運営について"
+        "about": "運営について",
+        "guides": "ガイド"
     },
     "Footer": {
         "about": "運営について",
@@ -219,18 +220,18 @@
         "y11s4_name": "Vital Signal",
         "y11s4_desc": "Doc リマスター。ランク 3.0（ソロ/デュオとフレックス）。新SMG：MBZ-19。",
         "y11s3_name": "Split Fire",
-        "y11s3_desc": "新オペレーター：Noor。Villa を改修。Legend Division。",
+        "y11s3_desc": "新防衛オペレーター：Noor。Villa のマップアップデート。Legend Division。",
         "y11s2_name": "System Override",
-        "y11s2_desc": "Dokkaebi を刷新。",
+        "y11s2_desc": "Dokkaebi リマスター。ランク 3.0。新マップ：Calypso Casino。",
         "y11s1_name": "Silent Hunt",
         "y11s1_desc": "新オペレーター：Solid Snake（メタルギアとのコラボ）。",
         "year_10_title": "Year 10（2025）",
         "y10s4_name": "Tenfold Pursuit",
-        "y10s4_desc": "Ace、Mute、Thatcher を刷新。新DMR：PMR90A2。",
+        "y10s4_desc": "Thatcher リマスター。新DMR：PMR90A2。Fortress を改修。",
         "y10s3_name": "High Stakes",
-        "y10s3_desc": "Siege X の3シーズン目。",
+        "y10s3_desc": "新防衛オペレーター：Denari。モダナイズされたマップを追加。",
         "y10s2_name": "Daybreak",
-        "y10s2_desc": "Siege X 配信開始：Dual Front、PC とコンソールのクロスプレイ、メンバーシップ。",
+        "y10s2_desc": "Siege X 配信開始：無料アクセス、Dual Front モード、マップのモダナイズ。Clash リマスター。",
         "y10s1_name": "Prep Phase",
         "y10s1_desc": "新オペレーター：Rauora。",
         "view_season": "シーズンを見る"
@@ -259,7 +260,7 @@
     },
     "Seasons": {
         "y11s3": {
-            "highlight": "新防衛オペレーター Noor · Villa を改修"
+            "highlight": "新防衛オペレーター Noor · Villa アップデート"
         },
         "y11s4": {
             "highlight": "Doc リマスター · ランク 3.0（ソロ/デュオとフレックス）"
@@ -325,6 +326,20 @@
         "faq_new_a_pending": "Ubisoft は {title} の内容をまだ詳しく発表していません。",
         "faq_announced_q": "Ubisoft は {code} を発表しましたか？",
         "faq_announced_a_s1": "まだです。Ubisoft は例年、各年の最初のシーズンを年間ロードマップとともに2月の Six Invitational で発表し、その数週間後に配信します。",
-        "faq_announced_a": "まだです。Ubisoft は通常、テストサーバーが開く配信の約2週間前に各シーズンを発表します。"
+        "faq_announced_a": "まだです。Ubisoft は通常、テストサーバーが開く配信の約2週間前に各シーズンを発表します。",
+        "in_depth_title": "{title} を詳しく"
+    },
+    "Guides": {
+        "meta_title": "レインボーシックス シージ ガイド：シーズン、ランク 3.0、Battle Pass | R6 Countdown",
+        "meta_description": "レインボーシックス シージの詳しいガイド：シーズンと配信日の仕組み、ランク 3.0 のソロ/デュオとフレックス、Battle Pass、Year 12 の見通し。",
+        "title": "レインボーシックス シージ ガイド",
+        "subtitle": "カウントダウンのまわりのすべて：シーズンの日程の決まり方、ランクと Battle Pass の仕組み、そしてこれから来るもの。",
+        "read_guide": "ガイドを読む",
+        "reading_time": "約{minutes}分で読めます",
+        "updated": "{date}更新",
+        "related_title": "ほかのガイド",
+        "back": "すべてのガイド",
+        "back_countdown": "ライブカウントダウン",
+        "all_guides": "すべてのガイド"
     }
 }

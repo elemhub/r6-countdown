@@ -6,6 +6,7 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import NextImage from 'next/image';
 import { Link, routing } from '@/i18n/routing';
+import { getGuides } from '@/lib/content';
 import { SITE_URL, SITE_NAME, pageMetadata, plainText, formatSeasonDate } from '@/lib/seo';
 
 // Season dates live in src/data/seasons.ts (the only place to edit each season).
@@ -35,6 +36,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
   const tArticle = await getTranslations({ locale, namespace: 'Article' });
   const tFAQ = await getTranslations({ locale, namespace: 'FAQ' });
   const tLatestIntel = await getTranslations({ locale, namespace: 'LatestIntel' });
+  const tGuides = await getTranslations({ locale, namespace: 'Guides' });
+  const guides = getGuides(locale);
 
   // Server snapshot (refreshed hourly); the hero recomputes it live in the browser.
   const now = Date.now();
@@ -162,7 +165,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 </Link>
 
                 {/* Card 2: Leaks */}
-                <Link href="/updates#year-12" className="group block bg-black/40 border border-white/10 rounded-xl p-6 hover:bg-white/5 hover:border-r6-orange/50 transition-all text-left">
+                <Link href="/guides/year-12" className="group block bg-black/40 border border-white/10 rounded-xl p-6 hover:bg-white/5 hover:border-r6-orange/50 transition-all text-left">
                   <div className="text-r6-orange/80 text-xs font-bold uppercase tracking-widest mb-2">YEAR 12</div>
                   <h3 className="text-lg font-bold text-white mb-2 group-hover:text-r6-orange transition-colors">{tLatestIntel('card_2_title')}</h3>
                   <p className="text-gray-400 text-sm mb-4">{tLatestIntel('card_2_desc')}</p>
@@ -180,6 +183,22 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                     {tLatestIntel('read_more')} &rarr;
                   </div>
                 </Link>
+              </div>
+            </div>
+
+            {/* Guides */}
+            <div className="w-full max-w-5xl mt-10 text-left">
+              <div className="flex items-baseline justify-between gap-4 mb-6">
+                <h2 className="text-2xl font-bold text-white border-l-4 border-r6-orange pl-4">{tGuides('title')}</h2>
+                <Link href="/guides" className="text-r6-orange text-sm font-bold hover:underline shrink-0">{tGuides('all_guides')} &rarr;</Link>
+              </div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {guides.map((g) => (
+                  <Link key={g.slug} href={`/guides/${g.slug}`} className="group block bg-black/40 border border-white/10 rounded-xl p-5 hover:bg-white/5 hover:border-r6-orange/50 transition-all">
+                    <h3 className="text-base font-bold text-white group-hover:text-r6-orange transition-colors">{g.doc.title}</h3>
+                    <p className="text-gray-400 text-sm mt-2 line-clamp-3">{g.doc.description}</p>
+                  </Link>
+                ))}
               </div>
             </div>
 
