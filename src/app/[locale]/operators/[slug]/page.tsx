@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { SITE_NAME, SITE_URL, pageMetadata } from '@/lib/seo';
 import { DEFAULT_LOCALE, LOCALE_CODES } from '@/i18n/locales';
-import { getOperator, getOperatorSlugs, inline, operatorLocales, type Weapon } from '@/lib/operators';
+import { getOperator, getOperatorSlugs, iconSrc, inline, operatorLocales, type Weapon } from '@/lib/operators';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { GearList } from '@/components/siege/GearList';
 
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Params) {
 const Html = ({ text, className }: { text: string; className?: string }) => <p className={className} dangerouslySetInnerHTML={{ __html: inline(text) }} />;
 const Icon = ({ name, alt = '', size }: { name: string; alt?: string; size: number }) => (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={`/operators/${name}.svg`} alt={alt} width={size} height={size} />
+    <img src={iconSrc(name)} alt={alt} width={size} height={size} />
 );
 /** Official icon, or the initials while there is no icon file. */
 const Badge = ({ icon, name, size, alt }: { icon?: string; name: string; size: number; alt?: string }) => (icon

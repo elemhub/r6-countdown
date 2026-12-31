@@ -61,6 +61,9 @@ export function getOperators(locale: string) {
         .sort((a, b) => a.data.name.localeCompare(b.data.name, locale));
 }
 
+/** Icon file: `ace` is ace.svg; the ones from Ubisoft's creator kits are PNG and carry their extension. */
+export const iconSrc = (icon: string) => `/operators/${icon.includes('.') ? icon : `${icon}.svg`}`;
+
 /** Inline Markdown to HTML; external links open in a new tab. */
 export function inline(text: string) {
     return (marked.parseInline(text, { async: false }) as string)

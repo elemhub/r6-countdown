@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { NEW_DESIGN_LOCALES, hasNewDesign } from '@/i18n/locales';
 import { SITE_NAME, SITE_URL, pageMetadata } from '@/lib/seo';
-import { getOperators } from '@/lib/operators';
+import { getOperators, iconSrc } from '@/lib/operators';
 import { PageHead } from '@/components/siege/PageHead';
 
 type Params = { params: Promise<{ locale: string }> };
@@ -44,7 +44,7 @@ export default async function OperatorsIndex({ params }: Params) {
                             <Link className="ag" key={slug} href={`/operators/${slug}`}>
                                 <span className={`ag-m display ${side}-bg`} aria-hidden="true">
                                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                                    {data.icon ? <img src={`/operators/${data.icon}.svg`} alt="" width={84} height={84} /> : data.name.split(' ').pop()!.slice(0, 2)}
+                                    {data.icon ? <img src={iconSrc(data.icon)} alt="" width={84} height={84} /> : data.name.split(' ').pop()!.slice(0, 2)}
                                 </span>
                                 <span className="ag-t"><b className="display">{data.name}</b><span>{text.device.name}</span><small>{text.role}</small></span>
                             </Link>

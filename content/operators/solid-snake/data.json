@@ -35,5 +35,7 @@
   "compare": [
     "f2",
     "pmr90a2"
-  ]
+  ],
+  "image": "/operators/img/solid-snake.webp",
+  "icon": "solid-snake.png"
 }
