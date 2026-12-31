@@ -2,6 +2,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/routing';
 import { pageMetadata, SITE_URL } from '@/lib/seo';
 import { getGuides } from '@/lib/content';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -27,6 +29,33 @@ export default async function GuidesIndex({ params }: { params: Promise<{ locale
             "name": g.doc.title,
         })),
     };
+
+    if (hasNewDesign(locale)) {
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        const time = (words: number) => t('reading_time', { minutes: Math.max(1, Math.round(words / 220)) });
+        const [first, ...rest] = guides;
+        return (
+            <main className="siege flex-grow">
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: tHeader('home'), href: '/' }, { name: tHeader('guides') }]} title={t('title')} intro={t('subtitle')} />
+                <section className="wrap guides">
+                    <Link className="lead-guide season-bg" href={`/guides/${first.slug}`}>
+                        <h2>{first.doc.title}</h2>
+                        <p>{first.doc.description}</p>
+                        <span className="btn dark">{t('read_guide')}</span>
+                    </Link>
+                    <div className="guide-rows">
+                        {rest.map((g) => (
+                            <Link key={g.slug} href={`/guides/${g.slug}`}>
+                                <h2>{g.doc.title}</h2>
+                                <div><p>{g.doc.description}</p><small>{time(g.doc.words)}</small></div>
+                            </Link>
+                        ))}
+                    </div>
+                </section>
+            </main>
+        );
+    }
 
     return (
         <main className="flex-grow flex flex-col items-center p-6 md:p-12 max-w-4xl mx-auto w-full">

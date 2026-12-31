@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { hasNewDesign } from '@/i18n/locales';
 import { useTranslations } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
@@ -13,7 +14,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
     setRequestLocale(locale);
 
     return (
-        <div className="container mx-auto px-4 py-12 max-w-4xl">
+        <div className={hasNewDesign(locale) ? 'siege legal flex-grow' : 'container mx-auto px-4 py-12 max-w-4xl'}>
             <h1 className="text-3xl font-bold mb-8 text-r6-orange">
                 {locale === 'es' ? 'Política de Privacidad' : 'Privacy Policy'}
             </h1>

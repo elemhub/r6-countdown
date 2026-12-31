@@ -1,4 +1,5 @@
 import { pageMetadata } from '@/lib/seo';
+import { hasNewDesign } from '@/i18n/locales';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -11,7 +12,7 @@ export default async function TermsPage({ params }: { params: Promise<{ locale: 
     setRequestLocale(locale);
 
     return (
-        <div className="container mx-auto px-4 py-12 max-w-4xl">
+        <div className={hasNewDesign(locale) ? 'siege legal flex-grow' : 'container mx-auto px-4 py-12 max-w-4xl'}>
             <h1 className="text-3xl font-bold mb-8 text-r6-orange">
                 {locale === 'es' ? 'Términos de Servicio' : 'Terms of Service'}
             </h1>

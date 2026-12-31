@@ -16,7 +16,7 @@ La clasificatoria se divide en **Solo/Dúo** y **Flex**, cada una con su propio 
 
 ### Mapas, eventos y Testing Grounds
 
-**Bank** recibe una actualización puntual en la zona de Back Alley, por donde entran los atacantes, que cambia cómo defienden los objetivos del primer piso. **Yacht, Favela y Tower** se modernizan. Testing Grounds permite probar los **semirrefuerzos** como dispositivo secundario, y entre los eventos de la temporada están *The Grand Larceny*, *Freeze For All: Permafrost*, recompensas diarias de invierno por iniciar sesión del 1 de diciembre al 15 de enero y un **crossover con DOOM** con un conjunto de élite del DOOM Slayer.
+**Bank** recibe una actualización puntual en la zona de Back Alley, por donde entran los atacantes, que cambia cómo defienden los objetivos de la planta superior. **Yacht, Favela y Tower** se modernizan. Testing Grounds permite probar los **semirrefuerzos** como dispositivo secundario, y entre los eventos de la temporada están *The Grand Larceny*, *Freeze For All: Permafrost*, recompensas diarias de invierno por iniciar sesión del 1 de diciembre al 15 de enero y un **crossover con DOOM** con un conjunto de élite del DOOM Slayer.
 
 ### ¿Cuándo termina?
 

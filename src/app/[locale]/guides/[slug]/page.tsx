@@ -4,6 +4,9 @@ import { Link } from '@/i18n/routing';
 import { pageMetadata, SITE_URL, SITE_NAME } from '@/lib/seo';
 import { GUIDE_SLUGS, getGuide, getGuides } from '@/lib/content';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
+import { Prose } from '@/components/siege/Prose';
 
 export const dynamicParams = false;
 
@@ -56,6 +59,27 @@ export default async function GuidePage({ params }: { params: Promise<{ locale: 
             },
         ],
     };
+
+    if (hasNewDesign(locale)) {
+        const p = await getTranslations({ locale, namespace: 'SiegePages' });
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        return (
+            <main className="siege flex-grow">
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: tHeader('home'), href: '/' }, { name: tHeader('guides'), href: '/guides' }]} title={doc.title} intro={doc.description}>
+                    <p className="meta">{updated ? `${t('updated', { date: updated })}, ` : ''}{t('reading_time', { minutes: Math.max(1, Math.round(doc.words / 220)) })}</p>
+                </PageHead>
+                <article className="zone"><div className="wrap">
+                    <Prose html={doc.html} tocTitle={p('toc')} />
+                    <div className="ad-after"><AdPlaceholder slot="guide-page" className="w-full" format="auto" /></div>
+                </div></article>
+                <section className="zone alt"><div className="wrap">
+                    <h2>{t('related_title')}</h2>
+                    <div className="rows titles">{others.map((g) => <Link key={g.slug} href={`/guides/${g.slug}`}>{g.doc.title}</Link>)}</div>
+                </div></section>
+            </main>
+        );
+    }
 
     return (
         <main className="flex-grow flex flex-col items-center p-6 md:p-12 max-w-3xl mx-auto w-full">

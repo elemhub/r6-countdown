@@ -2,6 +2,9 @@ import { pageMetadata } from '@/lib/seo';
 import { useTranslations } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
+import { Link } from '@/i18n/routing';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -28,6 +31,44 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
         "publisher": { "@type": "Organization", "name": "R6 Countdown", "url": "https://r6countdown.com" },
         "about": { "@type": "VideoGame", "name": "Tom Clancy's Rainbow Six Siege" },
     };
+
+    if (hasNewDesign(locale)) {
+        const p = await getTranslations({ locale, namespace: 'SiegePages' });
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        const change = (n: number) => ({ title: t(`change_${n}_title`), points: [t(`change_${n}_point_1`), t(`change_${n}_point_2`)] });
+        const [first, second, ...rest] = [1, 2, 3, 4, 5, 6, 7, 8, 9].map(change);
+        const Points = ({ list }: { list: string[] }) => <>{list.map((x) => <p key={x}>{x}</p>)}</>;
+        return (
+            <main className="siege flex-grow">
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: o('home'), href: '/' }, { name: 'Vital Signal' }]} title={t('title')} intro={t('section_1_desc')} />
+                <section className="wrap big-two">
+                    <div className="defence-bg">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src="/operators/doc.svg" alt="" width={96} height={96} />
+                        <h2>{first.title}</h2>
+                        <Points list={first.points} />
+                        <Link className="btn dark" href="/operators/doc">{p('see_operator', { name: 'Doc' })}</Link>
+                    </div>
+                    <div className="season-bg">
+                        <h2>{second.title}</h2>
+                        <Points list={second.points} />
+                        <Link className="btn dark" href="/guides/ranked">{p('read')}</Link>
+                    </div>
+                </section>
+                <section className="zone alt"><div className="wrap">
+                    <h2>{p('more_changes')}</h2>
+                    <div className="notes">{rest.map((c) => <div key={c.title}><h3 className="display">{c.title}</h3><div><Points list={c.points} /></div></div>)}</div>
+                </div></section>
+                <section id="year-12" className="zone"><div className="wrap">
+                    <h2>{t('section_2_title')}</h2>
+                    <div className="copy"><p>{t('section_2_desc')}</p><p className="soft">{t('rumor_alert_desc')}</p></div>
+                    <Link className="link" href="/guides/year-12">{p('year12')}</Link>
+                    <div className="ad-after"><AdPlaceholder slot="in-content" className="w-full" format="auto" /></div>
+                </div></section>
+            </main>
+        );
+    }
 
     return (
         <main className="flex-grow flex flex-col items-center justify-start p-6 md:p-12 max-w-4xl mx-auto w-full">

@@ -6,6 +6,10 @@ import { SITE_URL, formatSeasonDate, pageMetadata, plainText } from '@/lib/seo';
 import { SeasonCountdown } from '@/components/SeasonCountdown';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { getSeasonArticle, getGuides } from '@/lib/content';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
+import { Prose } from '@/components/siege/Prose';
+import { SeasonClock } from '@/components/siege/SeasonClock';
 
 export const dynamicParams = false;
 
@@ -132,6 +136,55 @@ export default async function SeasonPage({ params }: { params: Promise<{ locale:
     const article = s.id ? getSeasonArticle(s.id, locale) : null;
     const guides = getGuides(locale);
     const tGuides = await getTranslations({ locale, namespace: 'Guides' });
+
+    if (hasNewDesign(locale)) {
+        const p = await getTranslations({ locale, namespace: 'SiegePages' });
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        const est = ` (${tSchedule('estimated')})`;
+        const past = s.status === 'past';
+        const zone = (() => { let n = 0; return () => `zone${n++ % 2 ? '' : ' alt'}`; })();
+        return (
+            <main className="siege flex-grow">
+                <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: tHeader('home'), href: '/' }, { name: p('all_seasons'), href: '/history' }, { name: s.code }]} title={x.h1} intro={x.summary}>
+                    <p className={`tag ${s.status}`}>{s.code}, {tSchedule(s.status).toLowerCase()}</p>
+                </PageHead>
+                <div className="wrap season-top">
+                    {target && <SeasonClock target={target} label={s.status === 'live' ? t('countdown_end') : t('countdown_start')} initialNow={Date.now()} wall={s.status === 'live' ? { start: s.start, end: s.end } : undefined} />}
+                    <dl className="dates">
+                        <div><dt>{p(s.status === 'upcoming' ? 'start' : 'started')}</dt><dd>{x.start.date}{s.estimated ? est : ''}</dd></div>
+                        <div><dt>{p(past ? 'ended' : 'end')}</dt><dd>{x.end.date}{s.endEstimated ? est : ''}</dd></div>
+                        <div><dt>{t('duration')}</dt><dd>{t('days', { days: durationDays(s) })}</dd></div>
+                    </dl>
+                    {!s.name && <p className="soft">{t('projected_note')}</p>}
+                </div>
+                {x.highlights.length > 0 && (
+                    <section className={zone()}><div className="wrap">
+                        <h2>{p('season_new')}</h2>
+                        <ul className="news">{x.highlights.map((h) => <li key={h}>{h}</li>)}</ul>
+                        {s.id === 'y11s4' && <Link className="link" href="/updates">{t('all_changes')}</Link>}
+                    </div></section>
+                )}
+                {article && (
+                    <section className={zone()}><div className="wrap">
+                        <Prose html={article.html} tocTitle={p('toc_season')} tag="h3" />
+                    </div></section>
+                )}
+                <section className={zone()}><div className="wrap">
+                    <h2>{t('faq_title')}</h2>
+                    <div className="rows faq">{x.faqs.map((f, i) => <details key={f.q} open={i === 0}><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
+                    <div className="ad-after"><AdPlaceholder slot="season-page" className="w-full" format="auto" /></div>
+                </div></section>
+                <section className={zone()}><div className="wrap">
+                    <nav className="next flush" aria-label={t('nav_label')}>
+                        {prev && <Link href={`/seasons/${seasonSlug(prev.code)}`}><span className="soft">{t('prev')}</span><span className="display">{prev.name ?? prev.code}</span></Link>}
+                        {next && <Link href={`/seasons/${seasonSlug(next.code)}`}><span className="soft">{t('next')}</span><span className="display">{next.name ?? next.code}</span></Link>}
+                        <Link href="/" className="attack-bg"><span>R6 Countdown</span><span className="display">{t('back_countdown')}</span></Link>
+                    </nav>
+                </div></section>
+            </main>
+        );
+    }
 
     return (
         <main className="flex-grow flex flex-col items-center p-6 md:p-12 max-w-4xl mx-auto w-full">

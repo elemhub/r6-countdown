@@ -2,6 +2,8 @@ import { pageMetadata } from '@/lib/seo';
 import { getTranslations } from 'next-intl/server';
 import { setRequestLocale } from 'next-intl/server';
 import { getPageContent } from '@/lib/content';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -15,6 +17,21 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
     setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: 'Contact' });
     const content = getPageContent('contact', locale);
+
+    if (hasNewDesign(locale)) {
+        const p = await getTranslations({ locale, namespace: 'SiegePages' });
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        return (
+            <main className="siege flex-grow">
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: o('home'), href: '/' }, { name: t('title') }]} title={t('title')} intro={t('subtitle')} />
+                <div className="wrap plain-page">
+                    <a className="mail season-bg" href="mailto:contact@r6countdown.com"><span>{p('write')}</span><b>contact@r6countdown.com</b></a>
+                    {content && <div className="prose-s" dangerouslySetInnerHTML={{ __html: content.html }} />}
+                    <p className="soft">{t('disclaimer')}</p>
+                </div>
+            </main>
+        );
+    }
 
     return (
         <main className="flex-grow flex flex-col items-center min-h-[60vh] p-4 md:p-8 text-white">

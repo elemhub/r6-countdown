@@ -3,7 +3,9 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Metadata } from 'next';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
 import { Link } from '@/i18n/routing';
-import { getSeasonPages, seasonSlug } from '@/data/seasons';
+import { getSeasonPages, getSeasonState, seasonSlug } from '@/data/seasons';
+import { hasNewDesign } from '@/i18n/locales';
+import { PageHead } from '@/components/siege/PageHead';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
     const { locale } = await params;
@@ -16,6 +18,43 @@ export default async function HistoryPage({ params }: { params: Promise<{ locale
     const { locale } = await params;
     setRequestLocale(locale);
     const t = await getTranslations({ locale, namespace: 'History' });
+
+    if (hasNewDesign(locale)) {
+        const p = await getTranslations({ locale, namespace: 'SiegePages' });
+        const o = await getTranslations({ locale, namespace: 'SiegeOperator' });
+        const live = getSeasonState(Date.now()).current.code;
+        const years = Array.from({ length: 30 }, (_, i) => 30 - i).filter((y) => t.has(`year_${y}_title`));
+        return (
+            <main className="siege op flex-grow">
+                <PageHead label={o('breadcrumb')} crumbs={[{ name: o('home'), href: '/' }, { name: t('title') }]} title={t('title')} intro={t('subtitle')} />
+                <div className="wrap idx-bar years">
+                    <nav className="idx" aria-label={p('years')}>
+                        {years.map((y) => <a key={y} href={`#y${y}`}>{t(`year_${y}_title`).replace(/\s*\(.*/, '')}</a>)}
+                    </nav>
+                </div>
+                {years.map((y, i) => (
+                    <section key={y} className={`zone slim${i % 2 ? ' alt' : ''}`}><div className="wrap year-row">
+                        <h2 id={`y${y}`}>{t(`year_${y}_title`).replace(/\s*\(.*/, '')}<small>{/\((.*)\)/.exec(t(`year_${y}_title`))?.[1]}</small></h2>
+                        <div className="ops-list">
+                            {[4, 3, 2, 1].filter((n) => t.has(`y${y}s${n}_name`)).map((n) => {
+                                const code = `Y${y}S${n}`;
+                                const body = (
+                                    <>
+                                        <span className="code">{code}</span>
+                                        <span><b className="display">{t(`y${y}s${n}_name`)}</b>{code === live && <em>{p('current')}</em>}<span className="desc">{t(`y${y}s${n}_desc`)}</span></span>
+                                    </>
+                                );
+                                return SEASONS_WITH_PAGE.has(code)
+                                    ? <Link key={code} href={`/seasons/${seasonSlug(code)}`} className={code === live ? 'live' : ''}>{body}</Link>
+                                    : <div key={code}>{body}</div>;
+                            })}
+                        </div>
+                        {y === 6 && <div className="ad-after full"><AdPlaceholder slot="in-history" className="w-full" format="auto" /></div>}
+                    </div></section>
+                ))}
+            </main>
+        );
+    }
 
     return (
         <div className="flex flex-col items-center justify-center min-h-[60vh] p-4 lg:p-12">
