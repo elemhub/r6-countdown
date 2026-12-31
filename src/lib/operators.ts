@@ -16,7 +16,7 @@ const DIR = path.join(process.cwd(), 'content', 'operators');
 
 export type Weapon = { id: string; name: string; kind: 'smg' | 'shotgun' | 'pistol' | 'revolver' | 'handshotgun' | 'ar' | 'lmg' | 'dmr' | 'mpistol' | 'slug' | 'handcannon'; damage?: number; rpm?: number; mag?: number };
 export type OperatorData = {
-    name: string; side: Side; icon?: string; /** Grammatical gender for the headings; masculine if missing. */ gender?: 'f'; season: string; image?: string;
+    name: string; side: Side; icon?: string; /** Grammatical gender for the headings; masculine if missing. */ gender?: 'f'; season?: string; image?: string;
     health: number; speed: number; difficulty: number;
     primary: Weapon[]; secondary: Weapon[]; compare?: [string, string];
     timings?: { id: string; seconds: number }[];
@@ -33,7 +33,7 @@ export type OperatorText = {
     play: string[]; allies: Ally[]; alliesNote?: string;
     counter: string[]; counters: Ally[]; countersNote?: string;
     get: Titled[];
-    skins?: { name: string; text: string; tag: string; image?: string; placeholder: string }[]; skinsNote?: string;
+    skins?: { name: string; text: string; tag: string; image?: string; placeholder?: string }[]; skinsNote?: string;
     changes: { when: string; text: string }[];
     facts: { k: string; v: string }[];
     next: { name: string; text: string; href?: string; highlight?: boolean }[];
@@ -53,6 +53,12 @@ export function getOperator(slug: string, locale: string) {
     const data = read<OperatorData>(path.join(DIR, slug, 'data.json'));
     const text = read<OperatorText>(path.join(DIR, slug, `${locale}.json`));
     return data && text ? { data, text } : null;
+}
+
+/** Operators with a page in this language, by name. */
+export function getOperators(locale: string) {
+    return getOperatorSlugs().flatMap((slug) => { const op = getOperator(slug, locale); return op ? [{ slug, ...op }] : []; })
+        .sort((a, b) => a.data.name.localeCompare(b.data.name, locale));
 }
 
 /** Inline Markdown to HTML; external links open in a new tab. */

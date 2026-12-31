@@ -3,6 +3,7 @@ import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/seo';
 import { getSeasonPages, seasonSlug } from '@/data/seasons';
 import { GUIDE_SLUGS } from '@/lib/content';
+import { NEW_DESIGN_LOCALES } from '@/i18n/locales';
 import { getOperatorSlugs, operatorLocales } from '@/lib/operators';
 
 export const dynamic = 'force-static';
@@ -37,6 +38,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
             alternates: { languages: Object.fromEntries(locales.map((l) => [l, url(l)])) },
         }));
     });
+
+    operators.push(...NEW_DESIGN_LOCALES.map((l) => ({ url: `${SITE_URL}/${l}/operators`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.8 })));
 
     return operators.concat(routes.flatMap(({ path, priority, changeFrequency }) =>
         routing.locales.map((locale) => ({

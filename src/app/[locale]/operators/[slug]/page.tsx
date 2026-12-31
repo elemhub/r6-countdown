@@ -73,7 +73,8 @@ export default async function OperatorPage({ params }: Params) {
                 '@type': 'BreadcrumbList',
                 itemListElement: [
                     { '@type': 'ListItem', position: 1, name: t('home'), item: `${SITE_URL}/${locale}` },
-                    { '@type': 'ListItem', position: 2, name: data.name, item: url },
+                    { '@type': 'ListItem', position: 2, name: t('operators'), item: `${SITE_URL}/${locale}/operators` },
+                    { '@type': 'ListItem', position: 3, name: data.name, item: url },
                 ],
             },
             {
@@ -97,19 +98,21 @@ export default async function OperatorPage({ params }: Params) {
 
             <div className="wrap">
                 <nav className="crumbs" aria-label={t('breadcrumb')}>
-                    <a href={home}>{t('home')}</a><span aria-hidden="true">/</span><a href={`${home}#agentes`}>{t('operators')}</a><span aria-hidden="true">/</span><span>{data.name}</span>
+                    <a href={home}>{t('home')}</a><span aria-hidden="true">/</span><a href={`${home}/operators`}>{t('operators')}</a><span aria-hidden="true">/</span><span>{data.name}</span>
                 </nav>
                 <div className="op-hero">
-                    <div className={`op-title${data.name.length > 3 ? ' long' : ''}`}>
+                    <div className={`op-title${data.name.length > 3 ? ' long' : ''}${Math.max(...data.name.split(' ').map((x) => x.length)) > 9 ? ' xl' : ''}`}>
                         <h1>{data.name}</h1>
                         <p>{text.intro}</p>
-                        <a className="badge" href={`${home}/seasons/${data.season}`}>{text.badge}</a>
+                        {data.season ? <a className="badge" href={`${home}/seasons/${data.season}`}>{text.badge}</a> : <span className="badge">{text.badge}</span>}
                     </div>
                     <div className={`op-panel ${data.side}-bg`}>
-                        <Picture src={data.image} text={t('image', { name: data.name })} />
+                        {data.image
+                            ? <Picture src={data.image} text={t('image', { name: data.name })} />
+                            : <div className="pic art" aria-hidden="true"><Badge icon={data.icon} name={data.name} size={300} /></div>}
                         <div className="op-side">
                             <div className="op-id">
-                                <Badge icon={data.icon} name={data.name} size={112} alt={t('icon', { name: data.name })} />
+                                {data.image && <Badge icon={data.icon} name={data.name} size={112} alt={t('icon', { name: data.name })} />}
                                 <div className="display">{t(data.side)}<br />{text.role}</div>
                             </div>
                             {stats.map(([k, n]) => (
@@ -226,7 +229,7 @@ export default async function OperatorPage({ params }: Params) {
                 <div className="skins">
                     {skins.map((s) => (
                         <div key={s.name}>
-                            <Picture src={s.image} text={s.image ? s.name : s.placeholder} />
+                            {s.image && <Picture src={s.image} text={s.name} />}
                             <div className="t"><h3 className="display">{s.name}</h3><p>{s.text}</p><small>{s.tag}</small></div>
                         </div>
                     ))}

@@ -1,0 +1,42 @@
+{
+  "name": "Kaid",
+  "side": "defence",
+  "icon": "kaid",
+  "health": 3,
+  "speed": 1,
+  "difficulty": 2,
+  "season": "y11s4",
+  "primary": [
+    {
+      "id": "auga3",
+      "name": "AUG A3",
+      "kind": "smg",
+      "damage": 36,
+      "rpm": 700,
+      "mag": 31
+    },
+    {
+      "id": "tcsg12",
+      "name": "TCSG12",
+      "kind": "slug",
+      "damage": 50,
+      "mag": 10
+    }
+  ],
+  "secondary": [
+    {
+      "id": "44mag",
+      "name": ".44 Mag Semi-Auto",
+      "kind": "pistol",
+      "damage": 54,
+      "mag": 7
+    },
+    {
+      "id": "lfp586",
+      "name": "LFP586",
+      "kind": "revolver",
+      "damage": 78,
+      "mag": 6
+    }
+  ]
+}

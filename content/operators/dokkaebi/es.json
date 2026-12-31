@@ -174,8 +174,8 @@
     },
     {
       "name": "Más agentes",
-      "text": "Los últimos en llegar o en cambiar.",
-      "href": "/#agentes"
+      "text": "Todas las fichas.",
+      "href": "/operators"
     }
   ],
   "sources": "Fuentes: [página de Dokkaebi](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/dokkaebi) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/dokkaebi) y valores de la carga de [Alviran](https://alviran.net/blog/r6-dokkaebi-guide-2026/). Revisado el 31 de diciembre de 2026."

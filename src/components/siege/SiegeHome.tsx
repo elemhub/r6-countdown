@@ -39,7 +39,7 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
             </div></section>
 
             <section id="agentes" className="zone alt">
-                <div className="wrap"><FeaturedAgents pages={pages} /></div>
+                <div className="wrap"><FeaturedAgents pages={pages} /><Link className="btn dark all" href="/operators">{t('agents_all')}</Link></div>
             </section>
 
             <section id="jugar" className="zone"><div className="wrap">
@@ -70,8 +70,8 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
                     <h2 className="sm">{t('bans_title')}</h2>
                     <p className="soft" style={{ marginTop: 10 }}>{t('bans_text')}</p>
                     <div className="bans">
-                        <div className="attack-bg"><b>{t('attack')}</b><div className="display">1. Solid Snake</div><div className="display">2. Ace</div></div>
-                        <div className="defence-bg"><b>{t('defence')}</b><div className="display">1. Mira</div><div className="display">2. Kaid</div></div>
+                        <div className="attack-bg"><b>{t('attack')}</b><Link className="display" href="/operators/solid-snake">1. Solid Snake</Link><Link className="display" href="/operators/ace">2. Ace</Link></div>
+                        <div className="defence-bg"><b>{t('defence')}</b><Link className="display" href="/operators/mira">1. Mira</Link><Link className="display" href="/operators/kaid">2. Kaid</Link></div>
                     </div>
                 </div>
                 <div id="parches">

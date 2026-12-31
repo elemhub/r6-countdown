@@ -1,0 +1,35 @@
+{
+  "name": "Ace",
+  "side": "attack",
+  "icon": "ace",
+  "season": "y10s4",
+  "health": 3,
+  "speed": 1,
+  "difficulty": 1,
+  "primary": [
+    {
+      "id": "ak12",
+      "name": "AK-12",
+      "kind": "ar",
+      "damage": 40,
+      "rpm": 850,
+      "mag": 30
+    },
+    {
+      "id": "m1014",
+      "name": "M1014",
+      "kind": "shotgun",
+      "damage": 30,
+      "mag": 8
+    }
+  ],
+  "secondary": [
+    {
+      "id": "p9",
+      "name": "P9",
+      "kind": "pistol",
+      "damage": 45,
+      "mag": 16
+    }
+  ]
+}

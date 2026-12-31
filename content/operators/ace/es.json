@@ -1,0 +1,169 @@
+{
+  "metaTitle": "Ace en Rainbow Six Siege: SELMA, equipamiento, consejos y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Ace: cómo lanzar las SELMA, AK-12 y equipamiento recomendado, con quién combina, quién le para las cargas y qué ha cambiado.",
+  "updated": "2026-12-31",
+  "intro": "Atacante de demolición. Lanza cargas de agua que abren paredes reforzadas sin acercarse a ellas.",
+  "role": "Demolición",
+  "badge": "Cambió en la Y10S4 Tenfold Pursuit",
+  "verdict": {
+    "yes": "**Sí,** si quieres abrir paredes sin complicarte. Es de dificultad 1 y además lleva uno de los mejores fusiles del ataque.",
+    "no": "**No tanto,** si eres de entrar el primero. Desde la Y10S4 tiene velocidad 1: deja que otro abra camino. Y te lo van a banear a menudo."
+  },
+  "device": {
+    "name": "Demoledor explosivo de agua SELMA",
+    "text": [
+      "Un cilindro que se lanza y se pega. **En una pared baja rodando y explota hasta tres veces,** abriendo un hueco más grande con cada una.",
+      "En suelos, techos y trampillas explota una sola vez. Se lanza desde lejos y desde cobertura, así que no hace falta pegarse a la pared."
+    ],
+    "numbers": [
+      {
+        "k": "Explosiones en una pared, hasta",
+        "v": "3"
+      },
+      {
+        "k": "Explosiones en suelo o trampilla",
+        "v": "1"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "AK-12",
+      "text": "Con mira de aumento, apagallamas y empuñadura vertical. Tres balas bastan contra defensores de 100 y 110 PS."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "P9",
+      "text": "La única que tiene."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Claymore",
+      "text": "Te cubre la espalda mientras abres. La alternativa son las granadas aturdidoras."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "M1014",
+      "text": "Escopeta, si tu equipo necesita abrir suelos y paredes blandas."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "gadgets": [
+    {
+      "title": "Granada aturdidora",
+      "text": "Ciega y ensordece"
+    },
+    {
+      "title": "Claymore",
+      "text": "Mina con láseres para cubrirte la espalda"
+    }
+  ],
+  "play": [
+    "**Lánzala alta y centrada.** Así tiene pared de sobra para rodar y soltar las tres explosiones.",
+    "**Primero, sin electricidad.** Si la pared está electrificada pierdes la carga.",
+    "**Guarda una para el final.** Una segunda pared a última hora obliga a la defensa a repartirse.",
+    "**Lanza a cubierto y espera.** El hueco no se va a ninguna parte: asómate cuando tu equipo esté listo."
+  ],
+  "allies": [
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Apaga la electricidad y los aparatos que se comerían tu carga."
+    },
+    {
+      "name": "Kali",
+      "icon": "kali",
+      "text": "Su lanza rompe lo que hay detrás de la pared, y desde lejos."
+    },
+    {
+      "name": "Twitch",
+      "icon": "twitch",
+      "text": "Su dron destruye las electrogarras de Kaid sin arriesgar a nadie."
+    }
+  ],
+  "counter": [
+    "**Electrifica pronto.** Una pared con corriente destruye la carga antes de que abra.",
+    "**Escucha el golpe.** Al pegarse suena: es el momento de disparar a través o de cambiar de sitio.",
+    "**Vigila la segunda pared.** Le gusta guardar una carga para el final.",
+    "**Búscalo fuera.** Con velocidad 1 no puede escapar rápido."
+  ],
+  "counters": [
+    {
+      "name": "Bandit",
+      "icon": "bandit",
+      "text": "Pone y quita sus baterías para cazarle la carga."
+    },
+    {
+      "name": "Kaid",
+      "icon": "kaid",
+      "text": "Electrifica la pared desde lejos y sin exponerse."
+    },
+    {
+      "name": "Jäger",
+      "icon": "jager",
+      "text": "Su defensa activa puede destruir la carga en el aire."
+    }
+  ],
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Está en el juego desde 2020. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y5S2",
+      "text": "Llega con Steel Wave en junio de 2020."
+    },
+    {
+      "when": "Y10S4",
+      "text": "Pasa a velocidad 1 y salud 3. Gana las granadas aturdidoras y pierde la carga de demolición."
+    },
+    {
+      "when": "Y11S3",
+      "text": "La M1014 sube de 28 a 30 de daño por perdigón."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Håvard Haugland"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Lærdalsøyri (Noruega), 15 de marzo"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Nighthaven"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Junio de 2020"
+    },
+    {
+      "k": "Baneos en la Y11S3",
+      "v": "Segundo atacante más baneado en PC"
+    }
+  ],
+  "next": [
+    {
+      "name": "Tenfold Pursuit",
+      "text": "La temporada en la que cambió.",
+      "href": "/seasons/y10s4",
+      "highlight": true
+    },
+    {
+      "name": "Thatcher",
+      "text": "Su mejor compañero.",
+      "href": "/operators/thatcher"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Ace](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/ace) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/ace) y guía de [Siege Tactics](https://siegetactics.io/operators/ace). Revisado el 31 de diciembre de 2026."
+}

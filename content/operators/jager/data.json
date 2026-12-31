@@ -1,0 +1,54 @@
+{
+  "name": "Jäger",
+  "side": "defence",
+  "icon": "jager",
+  "health": 2,
+  "speed": 2,
+  "difficulty": 2,
+  "season": "y11s4",
+  "primary": [
+    {
+      "id": "416c",
+      "name": "416-C Carbine",
+      "kind": "ar",
+      "damage": 38,
+      "rpm": 740,
+      "mag": 25
+    },
+    {
+      "id": "mbz19",
+      "name": "MBZ-19",
+      "kind": "smg",
+      "damage": 33,
+      "rpm": 750,
+      "mag": 64
+    },
+    {
+      "id": "m870",
+      "name": "M870",
+      "kind": "shotgun",
+      "damage": 42,
+      "mag": 7
+    }
+  ],
+  "secondary": [
+    {
+      "id": "p12",
+      "name": "P12",
+      "kind": "pistol",
+      "damage": 44,
+      "mag": 15
+    },
+    {
+      "id": "p10c",
+      "name": "P-10C",
+      "kind": "pistol",
+      "damage": 40,
+      "mag": 15
+    }
+  ],
+  "compare": [
+    "416c",
+    "mbz19"
+  ]
+}

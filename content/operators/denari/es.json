@@ -171,8 +171,8 @@
     },
     {
       "name": "Más agentes",
-      "text": "Los últimos en llegar o en cambiar.",
-      "href": "/#agentes"
+      "text": "Todas las fichas.",
+      "href": "/operators"
     }
   ],
   "sources": "Fuentes: [página de Denari](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/denari) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/denari) y valores del conector de [Strafe](https://www.strafe.com/news/read/denari-operator-guide-tips-and-tricks-for-siege-xs-latest-defender/) y [Xbox Wire](https://news.xbox.com/en-us/2025/09/02/rainbow-six-siege-new-operator-denari/). Revisado el 31 de diciembre de 2026."

@@ -1,0 +1,186 @@
+{
+  "metaTitle": "Thunderbird en Rainbow Six Siege: estación Kóna, MBZ-19 y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Thunderbird tras las mejoras de Vital Signal: 4 estaciones Kóna, MBZ-19 o Spear .308, con quién combina y quién le quita las curas.",
+  "updated": "2026-12-31",
+  "intro": "Defensora de apoyo. Reparte estaciones que curan solas a quien se acerca y levantan a los abatidos.",
+  "role": "Apoyo",
+  "badge": "Mejorada en la Y11S4 Vital Signal",
+  "verdict": {
+    "yes": "**Sí,** si quieres ayudar sin estar pendiente de nadie. Colocas las estaciones y el resto del tiempo juegas a lo tuyo.",
+    "no": "**No tanto,** si tu equipo juega repartido por el mapa. Sus curas están en un sitio fijo: para eso, mejor Doc."
+  },
+  "device": {
+    "name": "Estación Kóna",
+    "text": [
+      "Se coloca en el suelo y **cura sola al aliado que entra en su alcance.** Un compañero abatido puede arrastrarse hasta ella y levantarse.",
+      "Desde la Y11S4 también quita los efectos de las granadas aturdidoras y de conmoción, y protege de ellos durante 1,5 segundos."
+    ],
+    "numbers": [
+      {
+        "k": "Estaciones por ronda",
+        "v": "4"
+      },
+      {
+        "k": "Espera entre curas",
+        "v": "10 s"
+      },
+      {
+        "k": "Curación",
+        "v": "3 PS por segundo"
+      },
+      {
+        "k": "Alcance aproximado",
+        "v": "3 m"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "MBZ-19",
+      "text": "Nueva esta temporada. 64 balas dan para fallar, recuperarse en la estación y seguir."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "Bearing 9",
+      "text": "Pistola automática para distancias cortas."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Alambre de espino",
+      "text": "Frena a quien viene a por la estación. El escudo desplegable la tapa."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "Spear .308",
+      "text": "Con apagallamas y empuñadura vertical, si tienes buena puntería."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-thunderbird-guide) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "compare": {
+    "title": "¿MBZ-19 o Spear .308?",
+    "text": "La Spear hace más daño por segundo, 490 frente a 413. La MBZ-19 lleva más del doble de balas y perdona más. Si dudas, empieza por la MBZ-19."
+  },
+  "gadgets": [
+    {
+      "title": "Alambre de espino",
+      "text": "Frena y hace ruido al pisarlo"
+    },
+    {
+      "title": "Cámara a prueba de balas",
+      "text": "Vigila sin que la rompan de frente"
+    },
+    {
+      "title": "Escudo desplegable",
+      "text": "Cubre una puerta o un rincón"
+    }
+  ],
+  "play": [
+    "**Una por sala y a cubierto.** Que no se vea desde una puerta ni desde una ventana.",
+    "**Evita los suelos blandos.** Si pueden abrir el techo, la romperán desde arriba.",
+    "**Deja una en la retirada.** Es donde acaba tu equipo cuando la cosa va mal.",
+    "**Muévelas.** Si un dron la ha visto en la preparación, recógela y cámbiala de sitio."
+  ],
+  "allies": [
+    {
+      "name": "Doc",
+      "icon": "doc",
+      "text": "Tú curas a los que están en la sala y él a los que se quedaron lejos."
+    },
+    {
+      "name": "Rook",
+      "icon": "rook",
+      "text": "Con sus placas caen abatidos en vez de morir, y pueden llegar a tu estación."
+    },
+    {
+      "name": "Jäger",
+      "icon": "jager",
+      "text": "Su defensa activa para las granadas que irían a por ellas."
+    }
+  ],
+  "counter": [
+    "**Rómpelas primero.** Caen con balas, golpes o explosivos.",
+    "**Márcalas en la fase de drones.** Casi siempre están donde se va a decidir la ronda.",
+    "**No dejes a nadie a medias.** Un abatido cerca de una estación vuelve a levantarse.",
+    "**No te fíes de tus aturdidoras.** Al lado de una estación casi no hacen efecto."
+  ],
+  "counters": [
+    {
+      "name": "Brava",
+      "icon": "brava",
+      "text": "Hackea la estación y pasa a curar al ataque."
+    },
+    {
+      "name": "Twitch",
+      "icon": "twitch",
+      "text": "Las destruye con su dron."
+    },
+    {
+      "name": "Kali",
+      "icon": "kali",
+      "text": "Las rompe a través de la pared con su lanza."
+    }
+  ],
+  "countersNote": "Thatcher las apaga un rato, pero no las destruye.",
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Está en el juego desde 2021. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y6S2",
+      "text": "Llega con North Star en junio de 2021."
+    },
+    {
+      "when": "Y10S2",
+      "text": "Las estaciones dejan de curar a los atacantes."
+    },
+    {
+      "when": "Y11S1.2",
+      "text": "La curación sube de 2 a 3 PS por segundo."
+    },
+    {
+      "when": "Y11S4",
+      "text": "Pasa de 3 a 4 estaciones, la espera baja de 15 a 10 segundos, quitan aturdimiento y gana la MBZ-19."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Mina Sky"
+    },
+    {
+      "k": "Nacida en",
+      "v": "Territorios de los nakoda (Canadá), 1 de abril"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Wolfguard"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Junio de 2021"
+    }
+  ],
+  "next": [
+    {
+      "name": "Vital Signal",
+      "text": "Todo lo que trae la Y11S4.",
+      "href": "/seasons/y11s4",
+      "highlight": true
+    },
+    {
+      "name": "Doc",
+      "text": "El otro médico de la defensa.",
+      "href": "/operators/doc"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Thunderbird](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/thunderbird) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/thunderbird) y guía de [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-thunderbird-guide). Revisado el 31 de diciembre de 2026."
+}

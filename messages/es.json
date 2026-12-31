@@ -450,7 +450,8 @@
         "est": "est.",
         "year_all": "Historial de temporadas",
         "guides_title": "Guías",
-        "guides_all": "Todas las guías"
+        "guides_all": "Todas las guías",
+        "agents_all": "Ver todos los agentes"
     },
     "SiegeOperator": {
         "home": "Inicio",
@@ -527,5 +528,11 @@
         "ended": "Terminó",
         "all_seasons": "Todas las temporadas",
         "write": "Escríbenos"
+    },
+    "SiegeOperators": {
+        "meta_title": "Agentes de Rainbow Six Siege: equipamiento, consejos y rivales",
+        "meta_description": "Fichas de los agentes de Rainbow Six Siege: habilidad, equipamiento recomendado, con quién combinan, cómo pararlos y qué ha cambiado en cada temporada.",
+        "title": "Agentes",
+        "intro": "Qué hace cada uno, qué llevar, con quién combina y cómo pararlo. Hay {count} fichas y seguimos añadiendo."
     }
 }

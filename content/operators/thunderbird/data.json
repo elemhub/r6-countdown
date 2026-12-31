@@ -1,0 +1,63 @@
+{
+  "name": "Thunderbird",
+  "side": "defence",
+  "icon": "thunderbird",
+  "gender": "f",
+  "health": 2,
+  "speed": 2,
+  "difficulty": 1,
+  "season": "y11s4",
+  "primary": [
+    {
+      "id": "mbz19",
+      "name": "MBZ-19",
+      "kind": "smg",
+      "damage": 33,
+      "rpm": 750,
+      "mag": 64
+    },
+    {
+      "id": "spear",
+      "name": "Spear .308",
+      "kind": "ar",
+      "damage": 42,
+      "rpm": 700,
+      "mag": 30
+    },
+    {
+      "id": "spas15",
+      "name": "SPAS-15",
+      "kind": "shotgun",
+      "damage": 26,
+      "mag": 6
+    }
+  ],
+  "secondary": [
+    {
+      "id": "bearing9",
+      "name": "Bearing 9",
+      "kind": "mpistol",
+      "damage": 33,
+      "rpm": 1100,
+      "mag": 25
+    },
+    {
+      "id": "q929",
+      "name": "Q-929",
+      "kind": "pistol",
+      "damage": 60,
+      "mag": 10
+    },
+    {
+      "id": "ita12s",
+      "name": "ITA12S",
+      "kind": "shotgun",
+      "damage": 29,
+      "mag": 5
+    }
+  ],
+  "compare": [
+    "mbz19",
+    "spear"
+  ]
+}

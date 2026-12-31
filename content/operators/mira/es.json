@@ -1,0 +1,157 @@
+{
+  "metaTitle": "Mira en Rainbow Six Siege: dónde usar sus espejos, equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Mira: cómo funciona el Espejo negro, equipamiento recomendado con la Vector, con quién combina, cómo romper sus espejos y sus datos.",
+  "updated": "2026-12-31",
+  "intro": "Defensora de inteligencia. Pone ventanas blindadas en las paredes por las que ella ve y los atacantes no.",
+  "role": "Inteligencia",
+  "badge": "En el juego desde 2017",
+  "verdict": {
+    "yes": "**Sí,** si te gusta defender un sitio fijo y conoces los mapas. Un espejo bien puesto hace que nadie quiera cruzar una sala.",
+    "no": "**No tanto,** si estás empezando. Es de dificultad 3: un espejo mal colocado ayuda más al ataque que a ti."
+  },
+  "device": {
+    "name": "Espejo negro",
+    "text": [
+      "Una ventana de un solo sentido que se coloca en paredes normales o reforzadas. **Desde tu lado ves; desde el otro solo hay un cristal negro.**",
+      "Si rompes su cilindro, el cristal sale disparado y queda un hueco abierto por el que puede disparar todo el mundo, también el ataque. No tiene vuelta atrás."
+    ],
+    "numbers": [
+      {
+        "k": "Espejos por ronda",
+        "v": "2"
+      },
+      {
+        "k": "Se puede poner en",
+        "v": "Cualquier pared"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "Vector .45 ACP",
+      "text": "Con cañón extendido ahorra una bala contra atacantes de 100 y de 125 PS. También vale el apagallamas."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "ITA12S",
+      "text": "Abre un agujero al lado del espejo para disparar mientras miras."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Explosivo remoto",
+      "text": "Lo lanzas donde ves que están y lo detonas mirando."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "ITA12L",
+      "text": "Escopeta principal, si vas a preparar mucho el sitio."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "gadgets": [
+    {
+      "title": "Alarma de proximidad",
+      "text": "Pita cuando pasa un atacante"
+    },
+    {
+      "title": "Explosivo remoto",
+      "text": "Se lanza y se detona cuando quieras"
+    }
+  ],
+  "play": [
+    "**Habla antes de reforzar.** Decidid dónde va el espejo y qué paredes se dejan sin reforzar.",
+    "**Haz un agujero al lado.** Ver sin poder disparar sirve de poco.",
+    "**Canta antes de disparar.** Lo que ves vale para todo el equipo.",
+    "**Cambia de sitio si se rompe.** Un espejo roto o abierto deja de protegerte."
+  ],
+  "allies": [
+    {
+      "name": "Bandit",
+      "icon": "bandit",
+      "text": "Electrifica la pared del espejo para que no la abran."
+    },
+    {
+      "name": "Kaid",
+      "icon": "kaid",
+      "text": "Hace lo mismo desde lejos, y también cubre trampillas."
+    },
+    {
+      "name": "Valkyrie",
+      "icon": "valkyrie",
+      "text": "Sus cámaras vigilan lo que el espejo no alcanza a ver."
+    }
+  ],
+  "counter": [
+    "**Abre la pared entera.** Si cae la pared reforzada, el espejo cae con ella.",
+    "**No te pares delante.** Si ves un cristal negro, da por hecho que te están mirando.",
+    "**Entra por el otro lado.** El espejo solo mira en una dirección, y ella tiene velocidad 1.",
+    "**Tapa la vista con humo.** Mientras dura, el espejo no le dice nada."
+  ],
+  "counters": [
+    {
+      "name": "Thermite",
+      "icon": "thermite",
+      "text": "Abre la pared reforzada con el espejo incluido."
+    },
+    {
+      "name": "Hibana",
+      "icon": "hibana",
+      "text": "Hace lo mismo desde lejos."
+    },
+    {
+      "name": "Ace",
+      "icon": "ace",
+      "text": "Le basta con lanzar una SELMA sobre esa pared."
+    }
+  ],
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Está en el juego desde 2017. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y2S1",
+      "text": "Llega con Velvet Shell en febrero de 2017."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Elena María Álvarez del Manzano"
+    },
+    {
+      "k": "Nacida en",
+      "v": "Madrid, 18 de noviembre"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Viperstrike"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Febrero de 2017"
+    }
+  ],
+  "next": [
+    {
+      "name": "Kaid",
+      "text": "El que mejor protege sus espejos.",
+      "href": "/operators/kaid",
+      "highlight": true
+    },
+    {
+      "name": "Ace",
+      "text": "El que mejor se los quita.",
+      "href": "/operators/ace"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Mira](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/mira) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/mira) y guía de [Siege Tactics](https://siegetactics.io/operators/mira). Revisado el 31 de diciembre de 2026."
+}

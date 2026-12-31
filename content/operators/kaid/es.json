@@ -1,0 +1,174 @@
+{
+  "metaTitle": "Kaid en Rainbow Six Siege: electrogarras, equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Kaid: dónde poner las electrogarras Rtila, AUG A3 o TCSG12 tras el cambio de la Y11S4, con quién combina y quién le quita la electricidad.",
+  "updated": "2026-12-31",
+  "intro": "Defensor de bloqueo. Lanza garras que electrifican paredes, trampillas y todo lo metálico que tengan cerca.",
+  "role": "Bloqueo de entrada",
+  "badge": "Su escopeta cambia en la Y11S4",
+  "verdict": {
+    "yes": "**Sí,** si quieres cerrar paredes y trampillas sin jugártela junto a ellas. Una garra bien puesta cubre dos paredes a la vez.",
+    "no": "**No tanto,** si elegías a Kaid por la TCSG12: en la Y11S4 ha perdido un tercio de su daño."
+  },
+  "device": {
+    "name": "Electrogarra Rtila",
+    "text": [
+      "Se lanza, se clava y **electrifica lo metálico que tenga alrededor:** paredes reforzadas, trampillas, alambre de espino y escudos desplegables.",
+      "La corriente destruye las cargas para abrir paredes y frena a quien la toca. Cuidado: también destruye los aparatos de tu propio equipo."
+    ],
+    "numbers": [
+      {
+        "k": "Electrogarras por ronda",
+        "v": "2"
+      },
+      {
+        "k": "Radio",
+        "v": "0,75 m"
+      },
+      {
+        "k": "Tarda en activarse",
+        "v": "3,5 s"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "AUG A3",
+      "text": "Con cañón extendido: tres balas bastan contra un atacante de 110 PS."
+    },
+    {
+      "slot": "Secundaria",
+      "name": ".44 Mag Semi-Auto",
+      "text": "Pocas balas, pero pegan fuerte."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Explosivo remoto",
+      "text": "Para cuando se junten al otro lado. El alambre también vale: lo puedes electrificar."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "TCSG12",
+      "text": "Escopeta de postas con mira de aumento. Pierde mucho tras la Y11S4."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "gadgets": [
+    {
+      "title": "Alambre de espino",
+      "text": "Frena y hace ruido al pisarlo"
+    },
+    {
+      "title": "Explosivo remoto",
+      "text": "Se lanza y se detona cuando quieras"
+    },
+    {
+      "title": "Bloqueador de observación",
+      "text": "Tapa una zona a drones y cámaras"
+    }
+  ],
+  "play": [
+    "**Clávala en la junta.** Entre dos paredes, o entre pared y trampilla, una sola garra cubre las dos.",
+    "**Avisa de dónde está.** La corriente destruye también los aparatos de tus compañeros.",
+    "**Guárdate una.** Lanzarla cuando el atacante ya está colocando la carga funciona muy bien.",
+    "**Escóndela de los drones.** Arriba, abajo o en una esquina que no se vea desde la ventana."
+  ],
+  "allies": [
+    {
+      "name": "Jäger",
+      "icon": "jager",
+      "text": "Para las granadas PEM que apagarían tus garras."
+    },
+    {
+      "name": "Wamai",
+      "icon": "wamai",
+      "text": "Atrae esas mismas granadas a otro sitio."
+    },
+    {
+      "name": "Mira",
+      "icon": "mira",
+      "text": "Tu electricidad protege la pared donde ella pone el espejo."
+    }
+  ],
+  "counter": [
+    "**Busca la garra con el dron.** Tiene que estar a menos de un metro de la pared.",
+    "**Quita la corriente antes de abrir.** Si no, pierdes la carga.",
+    "**Reparte las cargas.** Solo tiene 2 garras para todo el mapa.",
+    "**Mira la trampilla.** Suele cerrar también la de encima del objetivo."
+  ],
+  "counters": [
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Apaga las garras a través de la pared."
+    },
+    {
+      "name": "Maverick",
+      "icon": "maverick",
+      "text": "Su soplete corta la pared aunque esté electrificada."
+    },
+    {
+      "name": "Kali",
+      "icon": "kali",
+      "text": "Su lanza destruye la garra desde el otro lado."
+    }
+  ],
+  "countersNote": "El dron de Twitch también puede romperlas si las encuentra.",
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Está en el juego desde 2018. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y3S4",
+      "text": "Llega con Wind Bastion en diciembre de 2018."
+    },
+    {
+      "when": "Siege X",
+      "text": "Su electricidad deja de hacer daño a los agentes y pasa a destruir aparatos de los dos bandos."
+    },
+    {
+      "when": "Y11S4",
+      "text": "La TCSG12 baja de 75 a 50 de daño."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Jalal El Fassi"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Aroumd (Marruecos), 26 de junio"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Redhammer"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Diciembre de 2018"
+    }
+  ],
+  "next": [
+    {
+      "name": "Vital Signal",
+      "text": "Todo lo que trae la Y11S4.",
+      "href": "/seasons/y11s4",
+      "highlight": true
+    },
+    {
+      "name": "Mira",
+      "text": "La que más agradece su electricidad.",
+      "href": "/operators/mira"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Kaid](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/kaid) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/kaid), [notas de la Y11S4](https://igamemag.com/rainbow-six-siege-y11s4-designers-notes/) y guía de [Siege Tactics](https://siegetactics.io/operators/kaid). Revisado el 31 de diciembre de 2026."
+}

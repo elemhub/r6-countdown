@@ -1,0 +1,42 @@
+{
+  "name": "Mira",
+  "side": "defence",
+  "icon": "mira",
+  "gender": "f",
+  "health": 3,
+  "speed": 1,
+  "difficulty": 3,
+  "primary": [
+    {
+      "id": "vector",
+      "name": "Vector .45 ACP",
+      "kind": "smg",
+      "damage": 23,
+      "rpm": 1200,
+      "mag": 25
+    },
+    {
+      "id": "ita12l",
+      "name": "ITA12L",
+      "kind": "shotgun",
+      "damage": 41,
+      "mag": 8
+    }
+  ],
+  "secondary": [
+    {
+      "id": "usp40",
+      "name": "USP40",
+      "kind": "pistol",
+      "damage": 48,
+      "mag": 12
+    },
+    {
+      "id": "ita12s",
+      "name": "ITA12S",
+      "kind": "shotgun",
+      "damage": 29,
+      "mag": 5
+    }
+  ]
+}

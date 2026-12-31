@@ -192,8 +192,8 @@
     },
     {
       "name": "Más agentes",
-      "text": "Los últimos en llegar o en cambiar.",
-      "href": "/#agentes"
+      "text": "Todas las fichas.",
+      "href": "/operators"
     },
     {
       "name": "Guías",

@@ -27,7 +27,7 @@ export default function SiegeHeader() {
     const base = `/${locale}`;
     const links = [
         { href: `${base}#fechas`, label: t('calendar') },
-        { href: `${base}#agentes`, label: t('operators') },
+        { href: `${base}/operators`, label: t('operators') },
         { href: `${base}#meta`, label: t('meta') },
         { href: `${base}/updates`, label: t('patches') },
         { href: `${base}#jugar`, label: t('random') },

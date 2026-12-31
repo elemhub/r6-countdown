@@ -1,0 +1,173 @@
+{
+  "metaTitle": "Jäger en Rainbow Six Siege: defensa activa, 416-C o MBZ-19 y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Jäger: qué para su defensa activa y qué no, 416-C o la nueva MBZ-19, equipamiento recomendado, con quién combina y cómo pararlo.",
+  "updated": "2026-12-31",
+  "intro": "Defensor de apoyo. Sus aparatos destruyen en el aire las granadas que lanza el ataque.",
+  "role": "Apoyo",
+  "badge": "Estrena la MBZ-19 en la Y11S4",
+  "verdict": {
+    "yes": "**Sí,** si quieres ser útil desde el primer minuto. Colocas tres aparatos y puedes irte a jugar por el mapa con un buen fusil.",
+    "no": "**No tanto,** si prefieres cerrar paredes o dar información. Lo suyo es quitarle granadas al rival, y a veces no se nota."
+  },
+  "device": {
+    "name": "Defensa activa",
+    "text": [
+      "Un aparato que se pega y **destruye el proyectil que entra en su alcance.** Después se apaga unos segundos y vuelve a funcionar, sin límite de usos.",
+      "Para granadas de fragmentación, humo, aturdidoras y de impacto, lo que lanzan Zofia y Nomad, las flechas de Capitão y las púas de Gridlock. **No para los perdigones X-KAIROS de Hibana ni los drones.**"
+    ],
+    "numbers": [
+      {
+        "k": "Aparatos por ronda",
+        "v": "3"
+      },
+      {
+        "k": "Descanso tras cada uso, unos",
+        "v": "10 s"
+      },
+      {
+        "k": "Usos",
+        "v": "Sin límite"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "416-C Carbine",
+      "text": "Con apagallamas o compensador y empuñadura vertical."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "P-10C",
+      "text": "Pistola con 15 balas para rematar."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Cámara a prueba de balas",
+      "text": "Información sin tener que asomarse."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "MBZ-19",
+      "text": "Si las 25 balas de la 416-C se te quedan cortas."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "compare": {
+    "title": "¿416-C o MBZ-19?",
+    "text": "La 416-C hace más daño por segundo, 469 frente a 413. La MBZ-19 dispara casi igual de rápido y lleva 64 balas, así que perdona mucho más."
+  },
+  "gadgets": [
+    {
+      "title": "Cámara a prueba de balas",
+      "text": "Vigila sin que la rompan de frente"
+    },
+    {
+      "title": "Bloqueador de observación",
+      "text": "Tapa una zona a drones y cámaras"
+    }
+  ],
+  "play": [
+    "**Uno por entrada.** Cada proyectil gasta solo un aparato: juntarlos en una puerta deja las demás libres.",
+    "**Que no se vean.** Escóndelos de las ventanas y de los drones.",
+    "**Escucha cuando saltan.** Si uno dispara, el ataque está ahí.",
+    "**Recógelo y vuelve a ponerlo.** El descanso se reinicia. Hazlo solo si nadie te ve."
+  ],
+  "allies": [
+    {
+      "name": "Bandit",
+      "icon": "bandit",
+      "text": "Tus aparatos protegen su pared electrificada de las granadas PEM."
+    },
+    {
+      "name": "Kaid",
+      "icon": "kaid",
+      "text": "Lo mismo con sus electrogarras."
+    },
+    {
+      "name": "Denari",
+      "icon": "denari",
+      "text": "Paras las granadas que irían a por sus conectores."
+    }
+  ],
+  "counter": [
+    "**Lanza dos seguidas.** La primera gasta el aparato y la segunda pasa.",
+    "**Dispárale al aparato.** Si lo ves, cae con una bala.",
+    "**Entra por donde no haya.** Solo tiene 3, y el dron te dice dónde.",
+    "**Búscalo por el mapa.** Muchos Jäger se alejan del objetivo."
+  ],
+  "counters": [
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Los apaga a través de la pared."
+    },
+    {
+      "name": "Twitch",
+      "icon": "twitch",
+      "text": "Los destruye con su dron."
+    },
+    {
+      "name": "Kali",
+      "icon": "kali",
+      "text": "Su lanza los rompe desde el otro lado."
+    }
+  ],
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Es uno de los agentes originales de 2015. [Precio en renombre y si se desbloquea jugando: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "2015",
+      "text": "Sale con el juego."
+    },
+    {
+      "when": "Siege X",
+      "text": "La defensa activa empieza a parar las flechas de Capitão y las púas de Gridlock."
+    },
+    {
+      "when": "Y11S4",
+      "text": "Gana la MBZ-19 como tercera arma principal."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Marius Streicher"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Düsseldorf (Alemania), 9 de marzo"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Viperstrike"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "2015, agente original"
+    }
+  ],
+  "next": [
+    {
+      "name": "Vital Signal",
+      "text": "Todo lo que trae la Y11S4.",
+      "href": "/seasons/y11s4",
+      "highlight": true
+    },
+    {
+      "name": "Kaid",
+      "text": "Agradece mucho tus aparatos.",
+      "href": "/operators/kaid"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Jäger](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/jager) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/jager) y guía de [Siege Tactics](https://siegetactics.io/operators/jager). Revisado el 31 de diciembre de 2026."
+}

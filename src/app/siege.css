@@ -124,6 +124,9 @@
 .siege .bans > div { padding: 18px; }
 .siege .bans b { display: block; font-size: 17px; margin-bottom: 14px; }
 .siege .bans .display { font-size: clamp(1.9rem, 3.4vw, 2.5rem); }
+.siege .bans a { display: block; color: inherit; }
+.siege .bans a:hover { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 5px; }
+.siege .btn.all { margin-top: 24px; }
 .siege .bans .display + .display { margin-top: 10px; }
 .siege .year { margin-top: 22px; display: flex; flex-direction: column; gap: 6px; }
 .siege .year a { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 16px; padding: 14px 16px; background: var(--card); font-weight: 700; }
@@ -148,6 +151,10 @@
 .siege .pic { display: flex; align-items: center; justify-content: center; text-align: center; font-size: 17px; background: #363c40; color: var(--soft); }
 .siege .pic img { width: 100%; height: 100%; object-fit: cover; }
 .siege .op-panel .pic { aspect-ratio: 4 / 5; min-height: 100%; width: 100%; background: rgba(255,255,255,.33); color: var(--ink); font-weight: 500; }
+.siege .op-panel .art { overflow: hidden; background: repeating-linear-gradient(0deg, rgba(22,24,26,.2) 0 8px, transparent 8px 88px), rgba(255,255,255,.12); }
+.siege .op-panel .art img { width: 86%; height: auto; }
+.siege .op-title.xl h1 { font-size: clamp(3.4rem, 9vw, 6.6rem); }
+.siege .op-panel .art .mono.display { --s: min(300px, 70%) !important; width: 74%; height: auto; aspect-ratio: 1; font-size: 170px; }
 .siege .op-side { padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
 .siege .op-id { display: flex; align-items: center; gap: 18px; }
 .siege .op-id img { width: 96px; height: 96px; }
@@ -382,6 +389,9 @@ body:has(.siege) { background: #16181a; }
   .siege .crumbs { padding-top: 12px; }
   .siege .op-hero { margin-top: 24px; }
   .siege .op-panel .pic { aspect-ratio: 16 / 10; }
+  .siege .op-panel .art { position: relative; }
+  .siege .op-panel .art img { position: absolute; inset: 5%; width: 90%; height: 90%; object-fit: contain; }
+  .siege .op-panel .art .mono.display { width: 45%; font-size: 100px; }
   .siege .op-side { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 12px; padding: 18px; }
   .siege .op-id { grid-column: 1 / -1; }
   .siege .op-id img { width: 72px; height: 72px; }
