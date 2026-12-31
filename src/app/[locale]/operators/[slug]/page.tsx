@@ -4,7 +4,6 @@ import { SITE_NAME, SITE_URL, pageMetadata } from '@/lib/seo';
 import { DEFAULT_LOCALE, LOCALE_CODES } from '@/i18n/locales';
 import { getOperator, getOperatorSlugs, inline, operatorLocales, type Weapon } from '@/lib/operators';
 import { AdPlaceholder } from '@/components/AdPlaceholder';
-import { Trailer } from '@/components/siege/Trailer';
 import { GearList } from '@/components/siege/GearList';
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
@@ -230,7 +229,7 @@ export default async function OperatorPage({ params }: Params) {
                 <div className="skins">
                     {skins.map((s) => (
                         <div key={s.name}>
-                            {s.image ? <Picture src={s.image} text={s.name} /> : s.video && <Trailer id={s.video} title={s.name} label={t('trailer')} />}
+                            {s.image && <Picture src={s.image} text={s.name} />}
                             <div className="t"><h3 className="display">{s.name}</h3><Html text={s.text} /><small>{s.tag}</small></div>
                         </div>
                     ))}

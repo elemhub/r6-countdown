@@ -33,7 +33,7 @@ export type OperatorText = {
     play: string[]; allies: Ally[]; alliesNote?: string;
     counter: string[]; counters: Ally[]; countersNote?: string;
     get: Titled[];
-    skins?: { name: string; text: string; tag: string; image?: string; /** YouTube id, only from an official Ubisoft channel. */ video?: string }[]; skinsNote?: string;
+    skins?: { name: string; text: string; tag: string; image?: string; }[]; skinsNote?: string;
     changes: { when: string; text: string }[];
     facts: { k: string; v: string }[];
     next: { name: string; text: string; href?: string; highlight?: boolean }[];
