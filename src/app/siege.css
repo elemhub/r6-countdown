@@ -224,6 +224,11 @@
 .siege .skins { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; }
 .siege .skins > div { background: var(--card-2); }
 .siege .skins .pic { aspect-ratio: 4 / 3; }
+.siege .skins .trailer { aspect-ratio: 16 / 9; background: var(--side); }
+.siege .trailer iframe { width: 100%; height: 100%; border: 0; }
+.siege .trailer button { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 18px; font-weight: 700; color: var(--ink); background: none; border: 0; cursor: pointer; }
+.siege .trailer .tri { border: 11px solid transparent; border-left: 18px solid; border-right: 0; }
+.siege .skins .t p a { text-decoration: underline; text-underline-offset: 3px; }
 .siege .skins .t { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px; }
 .siege .skins .display { font-size: 36px; line-height: .95; font-weight: 900; }
 .siege .skins small { font-size: 16px; color: #bdbbb5; }
