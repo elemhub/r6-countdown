@@ -9,7 +9,7 @@ import type { Side } from '@/data/operators';
  *   content/operators/<slug>/data.json      facts shared by every language (stats, weapons, icons)
  *   content/operators/<slug>/<locale>.json  texts in one language
  * A page is only generated for the languages that have their file.
- * Allies and counters: the ones other sites recommend go first, our own picks after; the note says who recommends which.
+ * Allies and counters: the ones other sites recommend go first, our own picks after. The page does not say who recommends each one.
  * Texts may use inline Markdown (**bold**, [links](https://...)).
  */
 const DIR = path.join(process.cwd(), 'content', 'operators');
