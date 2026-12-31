@@ -1,8 +1,8 @@
 ### Noor, la respuesta a los escudos
 
-Operation Split Fire salió el **1 de septiembre de 2026**, tras un servidor de pruebas que abrió el 17 de agosto. Su agente nuevo, **Noor**, es un defensor egipcio diseñado expresamente para contrarrestar los ataques con muchos escudos. Su nombre real es Ahmed Noor, y su padre es Jamal Murrad, un antiguo agente de Rainbow de *Rogue Spear* y *Raven Shield*.
+Operation Split Fire salió el **1 de septiembre de 2026**, tras un servidor de pruebas que abrió el 17 de agosto. Su agente nuevo, **Noor**, es un defensor egipcio diseñado expresamente para contrarrestar los ataques con muchos escudos. Su nombre real es Ahmed Murad, y su padre es Gamal Murad, un antiguo agente de Rainbow de *Rogue Spear* y *Raven Shield*.
 
-El **lanzador Horus Lance** de Noor dispara un proyectil que atraviesa escudos y superficies destructibles antes de soltar llamas hacia los lados. Si impacta en un escudo provoca una **ruptura de guardia**, que abre una oportunidad para que Noor o un compañero disparen; quien lleva el escudo puede quitarse el proyectil de un golpe para apagar las llamas, pero eso también le deja expuesto. Funciona igualmente contra dispositivos como los paneles blindados de Castle y las barreras Kiba de Azami.
+El **disparalanzas Horus** de Noor dispara un proyectil que atraviesa escudos y superficies destructibles antes de soltar llamas hacia los lados. Si impacta en un escudo provoca una **ruptura de guardia**, que abre una oportunidad para que Noor o un compañero disparen; quien lleva el escudo puede quitarse el proyectil de un golpe para apagar las llamas, pero eso también le deja expuesto. Funciona igualmente contra dispositivos como los paneles blindados de Castle y las barreras Kiba de Azami.
 
 ### Villa: la primera actualización puntual de un mapa
 

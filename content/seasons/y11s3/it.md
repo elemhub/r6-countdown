@@ -1,6 +1,6 @@
 ### Noor, la risposta agli scudi
 
-Operation Split Fire è uscita il **1° settembre 2026**, dopo un server di prova aperto il 17 agosto. Il nuovo operatore, **Noor**, è un difensore egiziano progettato appositamente per contrastare gli attacchi pieni di scudi. Il suo vero nome è Ahmed Noor, e suo padre è Jamal Murrad, ex operatore di Rainbow in *Rogue Spear* e *Raven Shield*.
+Operation Split Fire è uscita il **1° settembre 2026**, dopo un server di prova aperto il 17 agosto. Il nuovo operatore, **Noor**, è un difensore egiziano progettato appositamente per contrastare gli attacchi pieni di scudi. Il suo vero nome è Ahmed Murad, e suo padre è Gamal Murad, ex operatore di Rainbow in *Rogue Spear* e *Raven Shield*.
 
 Il **lanciatore Horus Lance** di Noor spara un proiettile che perfora scudi e superfici distruttibili prima di sprigionare fiamme ai lati. Colpire uno scudo provoca una **rottura della guardia**, che apre una finestra di tiro per Noor o per un compagno; chi porta lo scudo può spazzare via il proiettile per spegnere le fiamme, ma così facendo si espone a sua volta. Funziona anche contro gadget come i pannelli corazzati di Castle e le barriere Kiba di Azami.
 

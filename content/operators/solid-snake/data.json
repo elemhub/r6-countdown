@@ -1,0 +1,39 @@
+{
+  "name": "Solid Snake",
+  "side": "attack",
+  "season": "y11s1",
+  "health": 1,
+  "speed": 3,
+  "difficulty": 2,
+  "primary": [
+    {
+      "id": "f2",
+      "name": "F2",
+      "kind": "ar",
+      "damage": 37,
+      "rpm": 980,
+      "mag": 25
+    },
+    {
+      "id": "pmr90a2",
+      "name": "PMR90A2",
+      "kind": "dmr",
+      "damage": 62,
+      "rpm": 450,
+      "mag": 20
+    }
+  ],
+  "secondary": [
+    {
+      "id": "tacit",
+      "name": "TACIT .45",
+      "kind": "pistol",
+      "damage": 52,
+      "mag": 8
+    }
+  ],
+  "compare": [
+    "f2",
+    "pmr90a2"
+  ]
+}

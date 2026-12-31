@@ -1,6 +1,6 @@
 ### Noor, la réponse aux boucliers
 
-Operation Split Fire est sortie le **1er septembre 2026**, après un serveur de test ouvert le 17 août. Son nouvel agent, **Noor**, est un défenseur égyptien conçu spécialement pour contrer les attaques riches en boucliers. Son vrai nom est Ahmed Noor, et son père est Jamal Murrad, ancien agent de Rainbow dans *Rogue Spear* et *Raven Shield*.
+Operation Split Fire est sortie le **1er septembre 2026**, après un serveur de test ouvert le 17 août. Son nouvel agent, **Noor**, est un défenseur égyptien conçu spécialement pour contrer les attaques riches en boucliers. Son vrai nom est Ahmed Murad, et son père est Gamal Murad, ancien agent de Rainbow dans *Rogue Spear* et *Raven Shield*.
 
 Le **lance-projectiles Horus Lance** de Noor tire un projectile qui transperce les boucliers et les surfaces destructibles avant de projeter des flammes de chaque côté. Toucher un bouclier provoque une **brise-garde**, qui ouvre une fenêtre de tir à Noor ou à un coéquipier ; le porteur peut balayer le projectile pour éteindre les flammes, mais il s'expose aussi en le faisant. Il fonctionne également contre des gadgets comme les panneaux blindés de Castle et les barrières Kiba d'Azami.
 

@@ -1,0 +1,47 @@
+{
+  "name": "Denari",
+  "side": "defence",
+  "icon": "denari",
+  "season": "y10s3",
+  "health": 1,
+  "speed": 3,
+  "difficulty": 3,
+  "primary": [
+    {
+      "id": "fmg9",
+      "name": "FMG-9",
+      "kind": "smg",
+      "damage": 34,
+      "rpm": 800,
+      "mag": 30
+    },
+    {
+      "id": "scorpion",
+      "name": "Scorpion EVO 3 A1",
+      "kind": "smg",
+      "damage": 23,
+      "rpm": 1080,
+      "mag": 40
+    }
+  ],
+  "secondary": [
+    {
+      "id": "glaive",
+      "name": "Glaive-12",
+      "kind": "slug",
+      "damage": 67,
+      "mag": 4
+    },
+    {
+      "id": "p226",
+      "name": "P226 Mk 25",
+      "kind": "pistol",
+      "damage": 50,
+      "mag": 15
+    }
+  ],
+  "compare": [
+    "fmg9",
+    "scorpion"
+  ]
+}

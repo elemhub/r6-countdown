@@ -1,0 +1,178 @@
+{
+  "metaTitle": "Noor en Rainbow Six Siege: equipamiento, consejos y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Noor: disparalanzas Horus, equipamiento recomendado, Commando 9 o ALDA 5.56, con quién combina y cómo jugar contra él.",
+  "updated": "2026-12-31",
+  "intro": "Defensor contra escudos. Clava lanzas que atraviesan paredes, suelos y escudos y luego echan fuego.",
+  "role": "Bloqueo de entrada",
+  "badge": "Nuevo en la Y11S3 Split Fire",
+  "verdict": {
+    "yes": "**Sí,** si te gusta defender una zona y esperar tu momento. Una lanza bien puesta corta una entrada o una colocación del desactivador.",
+    "no": "**No tanto,** si quieres moverte por todo el mapa. Son 5 lanzas para toda la ronda, y gastarlas pronto te deja sin nada al final."
+  },
+  "device": {
+    "name": "Disparalanzas Horus",
+    "text": [
+      "La lanza se clava, perfora y suelta llamas al otro lado. Funciona en paredes, suelos y techos, así que puedes atacar una sala desde la de al lado.",
+      "**Contra un escudo, rompe la guardia al 100 %.** Quien lo lleva puede arrancarse la lanza, pero al hacerlo recibe daño y queda expuesto."
+    ],
+    "numbers": [
+      {
+        "k": "Lanzas por ronda",
+        "v": "5"
+      },
+      {
+        "k": "Daño de un impacto directo",
+        "v": "80"
+      },
+      {
+        "k": "Tiempo que tarda en perforar",
+        "v": "1,5 s"
+      },
+      {
+        "k": "Tiempo en sacar el arma",
+        "v": "0,4 s"
+      }
+    ],
+    "note": "Valores desde el ajuste de la Y11S3.2, en octubre de 2026."
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "Commando 9",
+      "text": "Con apagallamas. El cañón extendido solo ahorra una bala contra atacantes con 125 PS."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "Bailiff 410",
+      "text": "Abre suelos y paredes para tener más ángulos de lanza."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Alambre de espino",
+      "text": "Frena a los atacantes dentro del fuego. La alternativa es el escudo desplegable."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "ALDA 5.56",
+      "text": "Si vas a quedarte quieto: 80 balas en el cargador."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [Immortal Boost](https://immortalboost.com/blog/r6/noor-operator-guide/) y [Gemi Strategy](https://www.r6s-gemi-strategy.com/en/operators/guide/noor).",
+  "compare": {
+    "title": "¿Commando 9 o ALDA 5.56?",
+    "text": "La ALDA hace algo más de daño por segundo, 525 frente a 494, y lleva el triple de balas. A cambio pesa más y te hace más lento. Para casi todo el mundo, la Commando 9."
+  },
+  "gadgets": [
+    {
+      "title": "Escudo desplegable",
+      "text": "Cubre, y también se le puede clavar una lanza"
+    },
+    {
+      "title": "Alambre de espino",
+      "text": "Frena y hace ruido al pisarlo"
+    }
+  ],
+  "play": [
+    "**Guarda lanzas para el final.** Cortar la colocación del desactivador vale más que asustar a un dron en el primer minuto.",
+    "**Escucha y dispara a través.** Si oyes que colocan, lanza desde la planta de arriba o desde la sala de al lado.",
+    "**En puertas y ventanas, el fuego sale por un solo lado.** Tenlo en cuenta al elegir dónde clavarla.",
+    "**Castiga las aperturas.** Lanzada a tiempo, también destruye las cargas para abrir paredes reforzadas."
+  ],
+  "allies": [
+    {
+      "name": "Castle",
+      "icon": "castle",
+      "text": "Clava la lanza en su panel blindado y la puerta pasa a echar fuego."
+    },
+    {
+      "name": "Azami",
+      "icon": "azami",
+      "text": "Sus barreras Kiba te dan superficies nuevas donde antes no había."
+    },
+    {
+      "name": "Melusi",
+      "icon": "melusi",
+      "text": "Ralentiza a quien entra, y así pasa más tiempo entre las llamas."
+    }
+  ],
+  "counter": [
+    "**No empujes con el escudo por una única entrada.** Es justo lo que está esperando.",
+    "**Hazle gastar las lanzas.** Solo tiene 5: amaga la entrada antes de ir en serio.",
+    "**Pasa el dron por la planta de arriba y la de abajo.** Puede atacarte sin estar en tu sala.",
+    "**Rompe antes los paneles y las barreras.** Si están limpios, tiene menos sitios donde clavar."
+  ],
+  "counters": [
+    {
+      "name": "Iana",
+      "icon": "iana",
+      "text": "Su holograma mira la sala donde vais a colocar y las de alrededor sin arriesgar a nadie."
+    },
+    {
+      "name": "Fuze",
+      "icon": "fuze",
+      "text": "Lo obliga a dejar el rincón desde el que protege la zona."
+    }
+  ],
+  "countersNote": "Ojo si lo llevas tú: el alambre electrificado por Bandit o Kaid destruye tus lanzas.",
+  "get": [
+    {
+      "title": "Al salir",
+      "text": "Se desbloqueaba al momento con el pase de batalla premium de Split Fire, que ya terminó."
+    },
+    {
+      "title": "Ahora",
+      "text": "En la tienda del juego. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y11S3",
+      "text": "Llega con Split Fire el 1 de septiembre de 2026."
+    },
+    {
+      "when": "Y11S3.2",
+      "text": "Gran mejora: el impacto pasa de 50 a 80 de daño y la ruptura de guardia, del 30 % al 100 %."
+    },
+    {
+      "when": "Nov. 2026",
+      "text": "La Commando 9 sube de 36 a 38 de daño."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Ahmed Murad"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Beni Suef (Egipto), 3 de abril"
+    },
+    {
+      "k": "Familia",
+      "v": "Hijo de Gamal Murad, antiguo miembro de Rainbow"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Septiembre de 2026"
+    }
+  ],
+  "next": [
+    {
+      "name": "Split Fire",
+      "text": "Todo lo que trajo la Y11S3.",
+      "href": "/seasons/y11s3",
+      "highlight": true
+    },
+    {
+      "name": "Denari",
+      "text": "El otro defensor de bloqueo de entrada.",
+      "href": "/operators/denari"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    }
+  ],
+  "sources": "Fuentes: [página de Noor](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/noor) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/noor) y valores de la lanza de [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-noor-guide-y11s3). Revisado el 31 de diciembre de 2026."
+}

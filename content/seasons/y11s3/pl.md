@@ -1,6 +1,6 @@
 ### Noor, odpowiedź na tarcze
 
-Operation Split Fire wystartowała **1 września 2026**, po serwerze testowym otwartym 17 sierpnia. Nowy agent, **Noor**, to egipski obrońca zaprojektowany specjalnie do kontrowania ataków opartych na tarczach. Naprawdę nazywa się Ahmed Noor, a jego ojcem jest Jamal Murrad, były agent Rainbow z *Rogue Spear* i *Raven Shield*.
+Operation Split Fire wystartowała **1 września 2026**, po serwerze testowym otwartym 17 sierpnia. Nowy agent, **Noor**, to egipski obrońca zaprojektowany specjalnie do kontrowania ataków opartych na tarczach. Naprawdę nazywa się Ahmed Murad, a jego ojcem jest Gamal Murad, były agent Rainbow z *Rogue Spear* i *Raven Shield*.
 
 **Wyrzutnia Horus Lance** Noora wystrzeliwuje pocisk, który przebija tarcze i zniszczalne powierzchnie, a potem rozsiewa płomienie na boki. Trafienie w tarczę powoduje **przełamanie gardy**, otwierając okno do strzału dla Noora lub kolegi z drużyny; posiadacz tarczy może strącić pocisk, by zgasić płomienie, ale tym samym też się odsłania. Działa także na gadżety, takie jak panele pancerne Castle'a i bariery Kiba Azami.
 

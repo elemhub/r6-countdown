@@ -1,6 +1,6 @@
 ### Noor, die Antwort auf Schilde
 
-Operation Split Fire startete am **1. September 2026** nach einem Testserver, der am 17. August öffnete. Der neue Operator **Noor** ist ein ägyptischer Verteidiger, der gezielt gegen schildlastige Angriffe entwickelt wurde. Sein richtiger Name ist Ahmed Noor, sein Vater ist Jamal Murrad, ein ehemaliger Rainbow-Operator aus *Rogue Spear* und *Raven Shield*.
+Operation Split Fire startete am **1. September 2026** nach einem Testserver, der am 17. August öffnete. Der neue Operator **Noor** ist ein ägyptischer Verteidiger, der gezielt gegen schildlastige Angriffe entwickelt wurde. Sein richtiger Name ist Ahmed Murad, sein Vater ist Gamal Murad, ein ehemaliger Rainbow-Operator aus *Rogue Spear* und *Raven Shield*.
 
 Noors **Horus-Lance-Werfer** verschießt ein Projektil, das Schilde und zerstörbare Oberflächen durchdringt und dann zu beiden Seiten Flammen speit. Ein Treffer auf einen Schild löst einen **Guard Break** aus und öffnet Noor oder einem Mitspieler ein Zeitfenster für den Schuss; der Schildträger kann das Projektil wegwischen, um die Flammen zu stoppen, gibt sich dabei aber ebenfalls eine Blöße. Es wirkt auch gegen Geräte wie Castles Panzerplatten und Azamis Kiba-Barrieren.
 

@@ -1,6 +1,6 @@
 ### Noor, the answer to shields
 
-Operation Split Fire launched on **September 1, 2026**, after a Test Server that opened on August 17. Its new operator, **Noor**, is an Egyptian Defender designed specifically to counter shield-heavy attacks. His real name is Ahmed Noor, and his father is Jamal Murrad, a former Rainbow operator from *Rogue Spear* and *Raven Shield*.
+Operation Split Fire launched on **September 1, 2026**, after a Test Server that opened on August 17. Its new operator, **Noor**, is an Egyptian Defender designed specifically to counter shield-heavy attacks. His real name is Ahmed Murad, and his father is Gamal Murad, a former Rainbow operator from *Rogue Spear* and *Raven Shield*.
 
 Noor's **Horus Lance Launcher** fires a projectile that pierces shields and destructible surfaces before spewing flames to either side. Hitting a shield causes a **guard break**, opening a window for Noor or a teammate to take the shot; the shield user can swipe the projectile away to stop the flames, but that also leaves them exposed. It works against devices such as Castle's Armor Panels and Azami's Kiba Barriers too.
 

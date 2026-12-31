@@ -1,0 +1,57 @@
+{
+  "name": "Dokkaebi",
+  "side": "attack",
+  "icon": "dokkaebi",
+  "season": "y11s2",
+  "health": 1,
+  "speed": 3,
+  "difficulty": 2,
+  "primary": [
+    {
+      "id": "xk23",
+      "name": "XK23",
+      "kind": "ar",
+      "damage": 49,
+      "rpm": 675,
+      "mag": 35
+    },
+    {
+      "id": "mk14",
+      "name": "Mk 14 EBR",
+      "kind": "dmr",
+      "damage": 56,
+      "mag": 20
+    },
+    {
+      "id": "bosg",
+      "name": "BOSG.12.2",
+      "kind": "slug",
+      "damage": 125,
+      "mag": 2
+    }
+  ],
+  "secondary": [
+    {
+      "id": "c75",
+      "name": "C75 Auto",
+      "kind": "mpistol",
+      "damage": 35,
+      "rpm": 1000,
+      "mag": 26
+    },
+    {
+      "id": "smg12",
+      "name": "SMG-12",
+      "kind": "mpistol",
+      "damage": 16,
+      "rpm": 1270,
+      "mag": 22
+    },
+    {
+      "id": "gonne6",
+      "name": "Gonne-6",
+      "kind": "handcannon"
+    }
+  ],
+  "gender": "f"
+}

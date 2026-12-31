@@ -1,6 +1,6 @@
 ### Noor, 방패에 대한 해답
 
-Operation Split Fire는 8월 17일에 열린 테스트 서버를 거쳐 **2026년 9월 1일** 출시되었습니다. 신규 오퍼레이터 **Noor**는 방패 위주의 공격에 맞서도록 설계된 이집트 출신 방어 오퍼레이터입니다. 본명은 Ahmed Noor이며, 아버지는 *Rogue Spear*와 *Raven Shield*로 알려진 전 Rainbow 오퍼레이터 Jamal Murrad입니다.
+Operation Split Fire는 8월 17일에 열린 테스트 서버를 거쳐 **2026년 9월 1일** 출시되었습니다. 신규 오퍼레이터 **Noor**는 방패 위주의 공격에 맞서도록 설계된 이집트 출신 방어 오퍼레이터입니다. 본명은 Ahmed Murad이며, 아버지는 *Rogue Spear*와 *Raven Shield*로 알려진 전 Rainbow 오퍼레이터 Gamal Murad입니다.
 
 Noor의 **Horus Lance 발사기**는 방패와 파괴 가능한 표면을 뚫는 탄을 쏜 뒤 양옆으로 불길을 뿜어냅니다. 방패에 맞으면 **가드 브레이크**가 일어나 Noor나 팀원에게 사격 기회가 생기고, 방패를 든 플레이어는 탄을 쳐내 불을 끌 수 있지만 그동안 몸이 드러납니다. Castle의 방탄 패널이나 Azami의 Kiba 방벽 같은 장비에도 효과가 있습니다.
 

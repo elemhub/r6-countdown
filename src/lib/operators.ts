@@ -14,26 +14,26 @@ import type { Side } from '@/data/operators';
  */
 const DIR = path.join(process.cwd(), 'content', 'operators');
 
-export type Weapon = { id: string; name: string; kind: 'smg' | 'shotgun' | 'pistol' | 'revolver' | 'handshotgun'; damage?: number; rpm?: number; mag: number };
+export type Weapon = { id: string; name: string; kind: 'smg' | 'shotgun' | 'pistol' | 'revolver' | 'handshotgun' | 'ar' | 'lmg' | 'dmr' | 'mpistol' | 'slug' | 'handcannon'; damage?: number; rpm?: number; mag?: number };
 export type OperatorData = {
-    name: string; side: Side; icon: string; season: string; image?: string;
+    name: string; side: Side; icon?: string; /** Grammatical gender for the headings; masculine if missing. */ gender?: 'f'; season: string; image?: string;
     health: number; speed: number; difficulty: number;
     primary: Weapon[]; secondary: Weapon[]; compare?: [string, string];
-    timings: { id: string; seconds: number }[];
+    timings?: { id: string; seconds: number }[];
 };
 type Titled = { title: string; text: string };
-type Ally = { name: string; icon: string; text: string };
+type Ally = { name: string; icon?: string; text: string };
 export type OperatorText = {
     metaTitle: string; metaDescription: string; updated: string; intro: string; role: string; badge: string;
     verdict: { yes: string; no: string };
-    device: { name: string; text: string[]; note?: string; timings: Record<string, string> };
+    device: { name: string; text: string[]; note?: string; timings?: Record<string, string>; numbers?: { k: string; v: string }[] };
     recommended: { slot: string; name: string; text: string }[]; recommendedSources: string;
     compare?: { title: string; text: string };
     gadgets: Titled[];
     play: string[]; allies: Ally[]; alliesNote?: string;
     counter: string[]; counters: Ally[]; countersNote?: string;
     get: Titled[];
-    skins: { name: string; text: string; tag: string; image?: string; placeholder: string }[]; skinsNote?: string;
+    skins?: { name: string; text: string; tag: string; image?: string; placeholder: string }[]; skinsNote?: string;
     changes: { when: string; text: string }[];
     facts: { k: string; v: string }[];
     next: { name: string; text: string; href?: string; highlight?: boolean }[];

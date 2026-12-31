@@ -1,0 +1,45 @@
+{
+  "name": "Noor",
+  "side": "defence",
+  "season": "y11s3",
+  "health": 2,
+  "speed": 2,
+  "difficulty": 2,
+  "primary": [
+    {
+      "id": "commando9",
+      "name": "Commando 9",
+      "kind": "ar",
+      "damage": 38,
+      "rpm": 780,
+      "mag": 25
+    },
+    {
+      "id": "alda",
+      "name": "ALDA 5.56",
+      "kind": "lmg",
+      "damage": 35,
+      "rpm": 900,
+      "mag": 80
+    }
+  ],
+  "secondary": [
+    {
+      "id": "1911",
+      "name": "1911 TACOPS",
+      "kind": "pistol",
+      "damage": 55,
+      "mag": 8
+    },
+    {
+      "id": "bailiff",
+      "name": "Bailiff 410",
+      "kind": "handshotgun",
+      "mag": 5
+    }
+  ],
+  "compare": [
+    "commando9",
+    "alda"
+  ]
+}

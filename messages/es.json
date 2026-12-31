@@ -392,18 +392,18 @@
         "pass_name": "Acaba el pase de batalla de {name}",
         "pass_when": "{date}{estimated, select, yes {, estimado} other {}}. Lo que no reclames se pierde.",
         "agents_title": "78 agentes, ficha a ficha",
-        "agents_text": "Estos son los últimos en llegar o en cambiar. Empezamos por Doc; el resto de fichas irá llegando.",
+        "agents_text": "Estos son los últimos en llegar o en cambiar, ya con su ficha. El resto irá llegando.",
         "filter": "Filtrar por bando",
         "all": "Todos",
         "attack": "Ataque",
         "defence": "Defensa",
         "featured": {
             "doc": {
-                "gadget": "Monitor E-HEAL",
+                "gadget": "Monitor E-Cura",
                 "what": "rehecho en la Y11S4"
             },
             "noor": {
-                "gadget": "Lanzador Horus Lance",
+                "gadget": "Disparalanzas Horus",
                 "what": "nuevo en la Y11S3"
             },
             "dokkaebi": {
@@ -411,15 +411,15 @@
                 "what": "rehecha en la Y11S2"
             },
             "solid-snake": {
-                "gadget": "Soliton Radar Mk. III",
+                "gadget": "Radar Soliton Mk. III",
                 "what": "nuevo en la Y11S1"
             },
             "thatcher": {
-                "gadget": "Disruptor E.G.S.",
+                "gadget": "Inhibidor E.G.S.",
                 "what": "rehecho en la Y10S4"
             },
             "denari": {
-                "gadget": "Trampas enlazadas entre sí",
+                "gadget": "Conector T.R.I.P.",
                 "what": "nuevo en la Y10S3"
             }
         },
@@ -439,7 +439,7 @@
         "patch_title": "Qué cambió en la Y11S4",
         "patch_text": "Parche del 1 de diciembre de 2026, resumido.",
         "patch": [
-            "<b>Doc</b> cura y reanima a distancia con el Monitor E-HEAL.",
+            "<b>Doc</b> cura y reanima a distancia con el Monitor E-Cura.",
             "<b>Clasificatoria</b> dividida en Solo/Dúo y Flex, cada una con su rango.",
             "<b>MBZ-19</b>, subfusil nuevo para Jäger, Warden y Thunderbird.",
             "<b>Bank</b> cambia su callejón; Yacht, Favela y Tower, modernizados."
@@ -466,11 +466,11 @@
         "difficulty": "Dificultad",
         "of3": "{n} de 3",
         "nav": {
-            "device": "Dispositivo",
+            "device": "Habilidad",
             "loadout": "Equipamiento",
-            "play": "Cómo jugarlo",
-            "counter": "Cómo pararlo",
-            "get": "Conseguirlo",
+            "play": "Cómo {g, select, f {jugarla} other {jugarlo}}",
+            "counter": "Cómo {g, select, f {pararla} other {pararlo}}",
+            "get": "{g, select, f {Conseguirla} other {Conseguirlo}}",
             "skins": "Skins",
             "changes": "Cambios"
         },
@@ -482,27 +482,34 @@
         "rpm": "Disparos por minuto",
         "mag": "Balas en el cargador",
         "gear": "Todo lo que puede llevar",
-        "show_gear": "Ver todas las armas y accesorios",
+        "show_gear": "Ver todas las armas y dispositivos",
         "hide_gear": "Ocultar la lista",
         "primary": "Arma principal",
         "secondary": "Arma secundaria",
-        "gadget": "Accesorio, uno a elegir",
+        "gadget": "Dispositivo, uno a elegir",
         "weapon": {
             "smg": "Subfusil, {damage} de daño, {mag} balas",
             "shotgun": "Escopeta, {damage} por perdigón, {mag} cartuchos",
             "pistol": "Pistola, {damage} de daño, {mag} balas",
             "revolver": "Revólver, {damage} de daño, {mag} balas",
-            "handshotgun": "Escopeta de mano, {mag} cartuchos"
+            "handshotgun": "Escopeta de mano, {mag} cartuchos",
+            "ar": "Fusil de asalto, {damage} de daño, {mag} balas",
+            "lmg": "Ametralladora ligera, {damage} de daño, {mag} balas",
+            "dmr": "Rifle de precisión, {damage} de daño, {mag} balas",
+            "mpistol": "Pistola ametralladora, {damage} de daño, {mag} balas",
+            "slug": "Escopeta de postas, {damage} de daño, {mag} cartuchos",
+            "handcannon": "Cañón de mano, un solo explosivo"
         },
-        "play": "Cómo jugarlo",
+        "play": "Cómo {g, select, f {jugarla} other {jugarlo}}",
         "allies": "Con quién combina",
-        "counter": "Cómo pararlo",
+        "counter": "Cómo {g, select, f {pararla} other {pararlo}}",
         "counters": "Quién le complica la vida",
-        "get": "Cómo conseguirlo",
+        "get": "Cómo {g, select, f {conseguirla} other {conseguirlo}}",
         "skins": "Skins destacadas",
         "changes": "Cómo ha cambiado",
         "facts": "Datos",
-        "next": "Sigue por aquí"
+        "next": "Sigue por aquí",
+        "numbers": "En números"
     },
     "SiegePages": {
         "toc": "En esta guía",

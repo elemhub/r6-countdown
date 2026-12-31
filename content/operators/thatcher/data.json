@@ -1,0 +1,55 @@
+{
+  "name": "Thatcher",
+  "side": "attack",
+  "icon": "thatcher",
+  "season": "y10s4",
+  "health": 3,
+  "speed": 1,
+  "difficulty": 2,
+  "primary": [
+    {
+      "id": "l85a2",
+      "name": "L85A2",
+      "kind": "ar",
+      "damage": 47,
+      "rpm": 670,
+      "mag": 30
+    },
+    {
+      "id": "ar33",
+      "name": "AR33",
+      "kind": "ar",
+      "damage": 41,
+      "rpm": 749,
+      "mag": 25
+    },
+    {
+      "id": "pmr90a2",
+      "name": "PMR90A2",
+      "kind": "dmr",
+      "damage": 62,
+      "rpm": 450,
+      "mag": 20
+    },
+    {
+      "id": "m590a1",
+      "name": "M590A1",
+      "kind": "shotgun",
+      "damage": 48,
+      "mag": 7
+    }
+  ],
+  "secondary": [
+    {
+      "id": "p226",
+      "name": "P226 Mk 25",
+      "kind": "pistol",
+      "damage": 50,
+      "mag": 15
+    }
+  ],
+  "compare": [
+    "l85a2",
+    "ar33"
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "metaTitle": "Doc en Rainbow Six Siege: equipamiento, consejos y rivales (Y11S4)",
-  "metaDescription": "Cómo jugar a Doc tras el rediseño de Vital Signal: Monitor E-HEAL, equipamiento recomendado, MP5 o P90, con quién combina, cómo pararlo y sus mejores skins.",
+  "metaDescription": "Cómo jugar a Doc tras el rediseño de Vital Signal: Monitor E-Cura, equipamiento recomendado, MP5 o P90, con quién combina, cómo pararlo y sus mejores skins.",
   "updated": "2026-12-31",
   "intro": "Defensor de apoyo. Cura y levanta a su equipo desde cualquier punto del mapa, sin tener que verlo.",
   "role": "Apoyo",
@@ -10,9 +10,9 @@
     "no": "**No tanto,** si te gusta moverte por el mapa. Con velocidad 1 llegas tarde a todo y sin ti se acaban las curas."
   },
   "device": {
-    "name": "Monitor E-HEAL",
+    "name": "Monitor E-Cura",
     "text": [
-      "Cada compañero empieza la ronda con un parche. Doc lo activa a distancia para curarlo poco a poco o para levantarlo si está abatido.",
+      "Cada compañero empieza la ronda con un parche (en inglés, el monitor se llama E-HEAL). Doc lo activa a distancia para curarlo poco a poco o para levantarlo si está abatido.",
       "**Solo funciona un parche a la vez.** Mientras cura a alguien, Doc también puede curarse o levantarse a sí mismo. Si lo eliminan, los parches dejan de funcionar."
     ],
     "note": "Ubisoft no ha publicado cuánta vida recupera un compañero por segundo.",
@@ -34,8 +34,8 @@
       "text": "Abre huecos para rotar sin gastar la principal."
     },
     {
-      "slot": "Accesorio",
-      "name": "Cámara antibalas",
+      "slot": "Dispositivo",
+      "name": "Cámara a prueba de balas",
       "text": "Vigilas otra entrada sin dejar la cobertura. La alternativa es el alambre de espino."
     },
     {
@@ -51,7 +51,7 @@
   },
   "gadgets": [
     {
-      "title": "Cámara antibalas",
+      "title": "Cámara a prueba de balas",
       "text": "Vigila sin que la rompan de frente"
     },
     {
@@ -150,7 +150,7 @@
   "changes": [
     {
       "when": "2015",
-      "text": "Sale con el juego. Cura disparando dardos con su pistola estimulante."
+      "text": "Sale con el juego. Cura disparando dardos con su pistola hipodérmica."
     },
     {
       "when": "Y7S3",
@@ -158,7 +158,7 @@
     },
     {
       "when": "Y11S4",
-      "text": "Cambia la pistola por el Monitor E-HEAL. Es el último agente rehecho antes del Año 12."
+      "text": "Cambia la pistola por el Monitor E-Cura. Es el último agente rehecho antes del Año 12."
     }
   ],
   "facts": [

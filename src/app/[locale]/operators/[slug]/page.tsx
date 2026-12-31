@@ -32,6 +32,10 @@ const Icon = ({ name, alt = '', size }: { name: string; alt?: string; size: numb
     // eslint-disable-next-line @next/next/no-img-element
     <img src={`/operators/${name}.svg`} alt={alt} width={size} height={size} />
 );
+/** Official icon, or the initials while there is no icon file. */
+const Badge = ({ icon, name, size, alt }: { icon?: string; name: string; size: number; alt?: string }) => (icon
+    ? <Icon name={icon} size={size} alt={alt} />
+    : <span className="mono display" style={{ '--s': `${size}px` } as React.CSSProperties} aria-hidden="true">{name.split(' ').pop()!.slice(0, 2)}</span>);
 const Picture = ({ src, text }: { src?: string; text: string }) => (
     // eslint-disable-next-line @next/next/no-img-element
     <div className="pic">{src ? <img src={src} alt={text} loading="lazy" /> : text}</div>
@@ -50,8 +54,11 @@ export default async function OperatorPage({ params }: Params) {
     const local = (href: string) => `${home}${href.replace(/^\/#/, '#')}`;
 
     const stats = [['health', data.health], ['speed', data.speed], ['difficulty', data.difficulty]] as const;
-    const longest = Math.max(...data.timings.map((x) => x.seconds));
-    const weapon = (w: Weapon) => t(`weapon.${w.kind}`, { damage: w.damage ?? 0, mag: w.mag });
+    const timings = data.timings ?? [];
+    const longest = Math.max(...timings.map((x) => x.seconds));
+    const skins = text.skins ?? [];
+    const g = data.gender ?? 'm';
+    const weapon = (w: Weapon) => t(`weapon.${w.kind}`, { damage: w.damage ?? 0, mag: w.mag ?? 0 });
     const duel = data.compare?.map((id) => data.primary.find((w) => w.id === id)!) ?? [];
     const metrics = duel.length === 2 ? (['damage', 'rpm', 'mag'] as const).map((k) => {
         const [a, b] = duel.map((w) => w[k] ?? 0);
@@ -80,7 +87,7 @@ export default async function OperatorPage({ params }: Params) {
 
     const Ops = ({ list }: { list: typeof text.allies }) => (
         <ul className="ops">
-            {list.map((o) => <li key={o.name}><Icon name={o.icon} size={64} /><div><div className="display">{o.name}</div><p>{o.text}</p></div></li>)}
+            {list.map((o) => <li key={o.name}><Badge icon={o.icon} name={o.name} size={64} /><div><div className="display">{o.name}</div><p>{o.text}</p></div></li>)}
         </ul>
     );
 
@@ -93,7 +100,7 @@ export default async function OperatorPage({ params }: Params) {
                     <a href={home}>{t('home')}</a><span aria-hidden="true">/</span><a href={`${home}#agentes`}>{t('operators')}</a><span aria-hidden="true">/</span><span>{data.name}</span>
                 </nav>
                 <div className="op-hero">
-                    <div className={`op-title${data.name.length > 5 ? ' long' : ''}`}>
+                    <div className={`op-title${data.name.length > 3 ? ' long' : ''}`}>
                         <h1>{data.name}</h1>
                         <p>{text.intro}</p>
                         <a className="badge" href={`${home}/seasons/${data.season}`}>{text.badge}</a>
@@ -102,7 +109,7 @@ export default async function OperatorPage({ params }: Params) {
                         <Picture src={data.image} text={t('image', { name: data.name })} />
                         <div className="op-side">
                             <div className="op-id">
-                                <Icon name={data.icon} alt={t('icon', { name: data.name })} size={112} />
+                                <Badge icon={data.icon} name={data.name} size={112} alt={t('icon', { name: data.name })} />
                                 <div className="display">{t(data.side)}<br />{text.role}</div>
                             </div>
                             {stats.map(([k, n]) => (
@@ -118,7 +125,7 @@ export default async function OperatorPage({ params }: Params) {
 
             <div className="wrap idx-bar">
                 <nav className="idx" aria-label={t('index')}>
-                    {(['device', 'loadout', 'play', 'counter', 'get', 'skins', 'changes'] as const).map((id) => <a key={id} href={`#${id}`}>{t(`nav.${id}`)}</a>)}
+                    {(['device', 'loadout', 'play', 'counter', 'get', 'skins', 'changes'] as const).filter((id) => id !== 'skins' || skins.length > 0).map((id) => <a key={id} href={`#${id}`}>{t(`nav.${id}`, { g })}</a>)}
                 </nav>
             </div>
 
@@ -138,10 +145,11 @@ export default async function OperatorPage({ params }: Params) {
                         {text.device.note && <p className="soft">{text.device.note}</p>}
                     </div>
                     <div>
-                        <strong>{t('timings')}</strong>
-                        {data.timings.map((x) => (
+                        <strong>{t(timings.length ? 'timings' : 'numbers')}</strong>
+                        {text.device.numbers && <div className="rows nums">{text.device.numbers.map((n) => <div key={n.k}><span>{n.k}</span><span className="display">{n.v}</span></div>)}</div>}
+                        {timings.map((x) => (
                             <div key={x.id}>
-                                <div className="time"><span>{text.device.timings[x.id]}</span><span className="display">{num.format(x.seconds)} s</span></div>
+                                <div className="time"><span>{text.device.timings?.[x.id]}</span><span className="display">{num.format(x.seconds)} s</span></div>
                                 <div className="bar" aria-hidden="true"><i style={{ width: `${(x.seconds / longest) * 100}%` }} /></div>
                             </div>
                         ))}
@@ -189,7 +197,7 @@ export default async function OperatorPage({ params }: Params) {
 
             <section className="zone"><div className="wrap with-ad">
                     <div className="play-col">
-                        <h2 id="play">{t('play')}</h2>
+                        <h2 id="play">{t('play', { g })}</h2>
                         <div className="copy">{text.play.map((p) => <Html key={p} text={p} />)}</div>
                         <h3>{t('allies')}</h3>
                         <Ops list={text.allies} />
@@ -200,7 +208,7 @@ export default async function OperatorPage({ params }: Params) {
 
             <section className="zone alt against"><div className="wrap">
                     <div className="play-col">
-                        <h2 id="counter">{t('counter')}</h2>
+                        <h2 id="counter">{t('counter', { g })}</h2>
                         <div className="copy">{text.counter.map((p) => <Html key={p} text={p} />)}</div>
                         <h3>{t('counters')}</h3>
                         <Ops list={text.counters} />
@@ -209,14 +217,14 @@ export default async function OperatorPage({ params }: Params) {
             </div></section>
 
             <section className="zone"><div className="wrap">
-                <h2 id="get">{t('get')}</h2>
+                <h2 id="get">{t('get', { g })}</h2>
                 <div className="get">{text.get.map((g) => <div key={g.title}><h3>{g.title}</h3><p>{g.text}</p></div>)}</div>
             </div></section>
 
-            <section className="zone alt"><div className="wrap">
+            {skins.length > 0 && <section className="zone alt"><div className="wrap">
                 <h2 id="skins">{t('skins')}</h2>
                 <div className="skins">
-                    {text.skins.map((s) => (
+                    {skins.map((s) => (
                         <div key={s.name}>
                             <Picture src={s.image} text={s.image ? s.name : s.placeholder} />
                             <div className="t"><h3 className="display">{s.name}</h3><p>{s.text}</p><small>{s.tag}</small></div>
@@ -224,9 +232,9 @@ export default async function OperatorPage({ params }: Params) {
                     ))}
                 </div>
                 {text.skinsNote && <p className="soft" style={{ marginTop: 18 }}>{text.skinsNote}</p>}
-            </div></section>
+            </div></section>}
 
-            <section className="zone"><div className="wrap two split">
+            <section className={`zone${skins.length ? '' : ' alt'}`}><div className="wrap two split">
                 <div>
                     <h2 id="changes" className="sm">{t('changes')}</h2>
                     <div className="rows chg">{text.changes.map((c) => <div key={c.when}><strong>{c.when}</strong><span>{c.text}</span></div>)}</div>
@@ -237,7 +245,7 @@ export default async function OperatorPage({ params }: Params) {
                 </div>
             </div></section>
 
-            <section className="zone alt"><div className="wrap">
+            <section className={`zone${skins.length ? ' alt' : ''}`}><div className="wrap">
                 <h2 className="sm">{t('next')}</h2>
                 <div className="next">
                     {text.next.map((n) => <a key={n.name} href={n.href ? local(n.href) : undefined} className={n.highlight ? `${data.side}-bg` : undefined}><span className="display">{n.name}</span><span>{n.text}</span></a>)}

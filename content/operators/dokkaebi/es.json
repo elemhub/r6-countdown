@@ -1,0 +1,182 @@
+{
+  "metaTitle": "Dokkaebi en Rainbow Six Siege: carga Jegeo, equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Dokkaebi tras su rediseño: carga Jegeo, XK23 y equipamiento recomendado, a quién llamar primero, con quién combina y cómo pararla.",
+  "updated": "2026-12-31",
+  "intro": "Atacante de inteligencia. Elige a un defensor, le hackea el móvil y le obliga a soltar el arma o a recibir daño.",
+  "role": "Inteligencia",
+  "badge": "Rehecha en la Y11S2 System Override",
+  "verdict": {
+    "yes": "**Sí,** si juegas hablando con tu equipo. Cada llamada deja a un defensor ocupado unos segundos, y alguien tiene que aprovecharlos.",
+    "no": "**No tanto,** si entras por tu cuenta. Sin un compañero listo para castigar, la llamada solo asusta."
+  },
+  "device": {
+    "name": "Carga Jegeo",
+    "text": [
+      "Ya no llama a todos a la vez: apunta a **un solo defensor que esté identificado**. Si no reinicia el móvil a tiempo, le explota, causa un pequeño incendio y pierde el acceso a las cámaras.",
+      "También puede hackear los móviles de los defensores abatidos, a distancia y a través de paredes, para ver sus cámaras."
+    ],
+    "numbers": [
+      {
+        "k": "Tiempo para reiniciar el móvil",
+        "v": "7 s"
+      },
+      {
+        "k": "Daño si explota",
+        "v": "40 PS"
+      },
+      {
+        "k": "Duración del fuego",
+        "v": "5 s"
+      },
+      {
+        "k": "Cargas, como máximo",
+        "v": "5"
+      },
+      {
+        "k": "Una carga nueva cada",
+        "v": "25 s"
+      }
+    ]
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "XK23",
+      "text": "Con cañón extendido: pasa de 49 a 54 de daño y derriba en dos tiros a un defensor de 100 PS."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "C75 Auto",
+      "text": "Pistola automática para distancias cortas."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Carga de demolición",
+      "text": "Abre paredes y suelos blandos mientras el defensor mira el móvil."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "Mk 14 EBR",
+      "text": "Con mira de aumento, si prefieres jugar desde lejos."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747) y [Alviran](https://alviran.net/blog/r6-dokkaebi-guide-2026/).",
+  "gadgets": [
+    {
+      "title": "Bote de humo",
+      "text": "Tapa la vista para cruzar o colocar"
+    },
+    {
+      "title": "Carga de demolición",
+      "text": "Abre paredes, trampillas y barricadas"
+    }
+  ],
+  "play": [
+    "**Llama cuando haya alguien listo para disparar.** El daño importa menos que los segundos que el defensor pierde.",
+    "**Primero, los que dependen de sus cámaras.** Echo, Maestro, Mozzie, Fenrir y Skopós son los que más sufren.",
+    "**Identifica antes de llamar.** Sin un objetivo marcado con dron o cámara no hay llamada.",
+    "**Guarda dos o tres cargas para la entrada final.** Se recargan solas, pero despacio."
+  ],
+  "allies": [
+    {
+      "name": "Thermite",
+      "icon": "thermite",
+      "text": "Lanza la llamada justo cuando abre la pared: el defensor no puede vigilarla y mirar el móvil."
+    },
+    {
+      "name": "Twitch",
+      "icon": "twitch",
+      "text": "Su dron encuentra e identifica a quien luego vas a llamar."
+    },
+    {
+      "name": "Zero",
+      "icon": "zero",
+      "text": "Sus cámaras Argus te marcan objetivos desde el otro lado de la pared."
+    }
+  ],
+  "counter": [
+    "**Reinicia el móvil a cubierto.** Tienes 7 segundos: primero muévete, luego cuelga.",
+    "**Apártate de tus compañeros.** Si explota, el fuego también les quema a ellos.",
+    "**Rompe drones.** Si no te identifica, no puede llamarte.",
+    "**Cubre a quien recibe la llamada.** El empujón viene en ese momento."
+  ],
+  "counters": [
+    {
+      "name": "Vigil",
+      "icon": "vigil",
+      "text": "No aparece en drones ni cámaras, así que cuesta mucho identificarlo."
+    },
+    {
+      "name": "Mute",
+      "icon": "mute",
+      "text": "Corta los drones que ella necesita para marcar a alguien."
+    },
+    {
+      "name": "Mozzie",
+      "icon": "mozzie",
+      "text": "Se queda con los drones. Eso sí, si lo llaman, tiene mucho que perder."
+    }
+  ],
+  "countersNote": "Cuando la llamada ya ha empezado, los inhibidores de Mute no la detienen.",
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Está en el juego desde 2017. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y2S4",
+      "text": "Llega con White Noise. Su Bomba lógica hace sonar todos los móviles a la vez."
+    },
+    {
+      "when": "Y7S4",
+      "text": "Pasa a velocidad 3 y salud 1."
+    },
+    {
+      "when": "Y11S2",
+      "text": "Cambia la Bomba lógica por la carga Jegeo, gana la XK23 y pierde las granadas aturdidoras."
+    },
+    {
+      "when": "Y11S3",
+      "text": "Gana la carga de demolición y pierde las granadas de impacto PEM. La SMG-12 baja de 28 a 16 de daño."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Grace Nam"
+    },
+    {
+      "k": "Nacida en",
+      "v": "Seúl, 2 de febrero"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Viperstrike"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Diciembre de 2017"
+    }
+  ],
+  "next": [
+    {
+      "name": "System Override",
+      "text": "Todo lo que trajo la Y11S2.",
+      "href": "/seasons/y11s2",
+      "highlight": true
+    },
+    {
+      "name": "Solid Snake",
+      "text": "El otro atacante de inteligencia reciente.",
+      "href": "/operators/solid-snake"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    }
+  ],
+  "sources": "Fuentes: [página de Dokkaebi](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/dokkaebi) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/dokkaebi) y valores de la carga de [Alviran](https://alviran.net/blog/r6-dokkaebi-guide-2026/). Revisado el 31 de diciembre de 2026."
+}

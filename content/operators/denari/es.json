@@ -1,0 +1,179 @@
+{
+  "metaTitle": "Denari en Rainbow Six Siege: conector T.R.I.P., equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Denari: redes de láseres con el conector T.R.I.P., FMG-9 o Scorpion, equipamiento recomendado, con quién combina y cómo pararlo.",
+  "updated": "2026-12-31",
+  "intro": "Defensor de bloqueo. Une aparatos con láseres y convierte una sala en un sitio caro de cruzar.",
+  "role": "Bloqueo de entrada",
+  "badge": "Llegó en la Y10S3 High Stakes",
+  "verdict": {
+    "yes": "**Sí,** si te gusta preparar la sala y pensar los ángulos. Tus compañeros cruzan los láseres sin problema; los atacantes, no.",
+    "no": "**No tanto,** si vas con prisas en la preparación. Una red mal puesta se limpia en segundos y te quedas con salud 1."
+  },
+  "device": {
+    "name": "Conector T.R.I.P.",
+    "text": [
+      "Aparatos que se lanzan y se pegan. **Cuando dos se ven entre sí, se unen con un láser.** Cada uno se conecta con todos los que tenga a la vista.",
+      "El atacante que cruza un láser recibe daño y va más lento. Los láseres también destruyen drones, granadas y tus propios conectores si los pones demasiado cerca."
+    ],
+    "numbers": [
+      {
+        "k": "Conectores, como máximo",
+        "v": "7"
+      },
+      {
+        "k": "Daño por láser",
+        "v": "20 PS"
+      },
+      {
+        "k": "Distancia entre dos conectores",
+        "v": "20 m"
+      },
+      {
+        "k": "Efecto en quien lo cruza, hasta",
+        "v": "8 s"
+      }
+    ],
+    "note": "Daño, distancia y duración son los del estreno, en septiembre de 2025."
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "FMG-9",
+      "text": "Con cañón extendido o apagallamas. Con el primero, tres balas bastan contra un atacante de 110 PS."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "Glaive-12",
+      "text": "Abre agujeros pequeños para que los conectores se vean entre salas."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Escudo desplegable",
+      "text": "Protege los conectores importantes. Con muchos drones, bloqueador de observación."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "Scorpion EVO 3 A1",
+      "text": "Más cadencia y más balas, pero cuesta controlarla."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747), [Siege.gg](https://siege.gg/news/rainbow-six-siege-x-operator-guide-denari) y [Alviran](https://alviran.net/blog/r6-denari-guide-2026/).",
+  "compare": {
+    "title": "¿FMG-9 o Scorpion?",
+    "text": "La FMG-9 hace algo más de daño por segundo, 453 frente a 414, y es más estable. La Scorpion lleva 10 balas más y dispara más rápido."
+  },
+  "gadgets": [
+    {
+      "title": "Bloqueador de observación",
+      "text": "Tapa una zona a drones y cámaras"
+    },
+    {
+      "title": "Escudo desplegable",
+      "text": "Cubre una puerta o un rincón"
+    }
+  ],
+  "play": [
+    "**Usa la Glaive-12 en la preparación.** Un agujero pequeño en la pared une dos salas con láseres.",
+    "**No amontones conectores.** Uno demasiado cerca de un láser se destruye.",
+    "**Guarda alguno para el final.** Una red nueva a mitad de ronda sorprende más que la primera.",
+    "**Dispara mientras limpian.** El atacante que rompe conectores no te está mirando a ti."
+  ],
+  "allies": [
+    {
+      "name": "Smoke",
+      "icon": "smoke",
+      "text": "Su gas castiga a quien va lento por los láseres."
+    },
+    {
+      "name": "Mute",
+      "icon": "mute",
+      "text": "Corta los drones y tus conectores siguen escondidos."
+    },
+    {
+      "name": "Jäger",
+      "icon": "jager",
+      "text": "Sus defensas paran las granadas que irían a por ellos."
+    }
+  ],
+  "counter": [
+    "**Pasa el dron antes de entrar.** Los láseres se ven, y así sabes qué romper.",
+    "**Rompe los conectores, no esquives los láseres.** Sin uno de los dos extremos no hay láser.",
+    "**No cruces en fila.** Cada láser que tocas suma daño.",
+    "**Busca otra entrada.** No puede cubrirlo todo con 7 conectores."
+  ],
+  "counters": [
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Apaga la red a través de la pared."
+    },
+    {
+      "name": "IQ",
+      "icon": "iq",
+      "text": "Ve dónde ha escondido los conectores."
+    },
+    {
+      "name": "Twitch",
+      "icon": "twitch",
+      "text": "Su dron los rompe sin que nadie se arriesgue."
+    }
+  ],
+  "countersNote": "Las granadas de impacto PEM y los explosivos también limpian la red.",
+  "get": [
+    {
+      "title": "Al salir",
+      "text": "Se desbloqueaba al momento con el pase de batalla premium de High Stakes, que ya terminó."
+    },
+    {
+      "title": "Ahora",
+      "text": "En la tienda del juego. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y10S3",
+      "text": "Llega con High Stakes el 2 de septiembre de 2025 y estrena la Glaive-12."
+    },
+    {
+      "when": "Oct. 2025",
+      "text": "La Glaive-12 sube de 63 a 67 de daño."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Leon Winzenried"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Lugano (Suiza), 30 de noviembre"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Nighthaven"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Septiembre de 2025"
+    }
+  ],
+  "next": [
+    {
+      "name": "High Stakes",
+      "text": "Todo lo que trajo la Y10S3.",
+      "href": "/seasons/y10s3",
+      "highlight": true
+    },
+    {
+      "name": "Noor",
+      "text": "El otro defensor de bloqueo de entrada.",
+      "href": "/operators/noor"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    }
+  ],
+  "sources": "Fuentes: [página de Denari](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/denari) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/denari) y valores del conector de [Strafe](https://www.strafe.com/news/read/denari-operator-guide-tips-and-tricks-for-siege-xs-latest-defender/) y [Xbox Wire](https://news.xbox.com/en-us/2025/09/02/rainbow-six-siege-new-operator-denari/). Revisado el 31 de diciembre de 2026."
+}

@@ -1,0 +1,187 @@
+{
+  "metaTitle": "Solid Snake en Rainbow Six Siege: radar, equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Solid Snake en Siege: Radar Soliton Mk. III, F2 o PMR90A2, equipamiento recomendado, con quién combina y qué defensores lo engañan.",
+  "updated": "2026-12-31",
+  "intro": "Atacante de inteligencia. Lleva un radar que muestra a los enemigos cercanos y recoge los dispositivos de los caídos.",
+  "role": "Inteligencia",
+  "badge": "Llegó en la Y11S1 Silent Hunt",
+  "verdict": {
+    "yes": "**Sí,** si te gusta entrar con información y contársela a tu equipo. Pocos atacantes saben tanto de la sala de al lado.",
+    "no": "**No tanto,** si vas siempre con el arma por delante. Con el radar en la mano no puedes usar la principal, y solo tienes salud 1."
+  },
+  "device": {
+    "name": "Radar Soliton Mk. III",
+    "text": [
+      "Un minimapa de mano con lo que hay a tu alrededor. **El modo de precisión marca dónde están los enemigos, pero les avisa** de que los has detectado.",
+      "Además, puede recoger los dispositivos secundarios de los agentes caídos: granadas, humo, cargas o PEM, según lo que pida la ronda."
+    ],
+    "numbers": [
+      {
+        "k": "Usos del modo de precisión",
+        "v": "3"
+      },
+      {
+        "k": "Dispositivos entre los que elegir",
+        "v": "5"
+      },
+      {
+        "k": "Arma principal con el radar",
+        "v": "No"
+      }
+    ],
+    "note": "Los usos del modo de precisión bajaron de 4 a 3 en la Y11S3.2."
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "F2",
+      "text": "Con apagallamas. El cañón extendido la sube de 37 a 41 de daño, pero no ahorra ni una bala."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "TACIT .45",
+      "text": "La única que tiene, y lleva silenciador."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Granada frag",
+      "text": "Aprovecha lo que acabas de ver en el radar. El resto lo recoges por el camino."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "PMR90A2",
+      "text": "Si juegas a media y larga distancia."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [Breach Pro](https://breachpro.co.uk/op-solid-snake) y [Gemi Strategy](https://www.r6s-gemi-strategy.com/en/operators/guide/snake).",
+  "compare": {
+    "title": "¿F2 o PMR90A2?",
+    "text": "De cerca gana la F2: 604 de daño por segundo frente a 465. La PMR90A2 derriba en dos tiros a un defensor de 100 PS, pero hay que acertarlos."
+  },
+  "gadgets": [
+    {
+      "title": "Granada frag",
+      "text": "Explosivo para echar a alguien de un rincón"
+    },
+    {
+      "title": "Granada aturdidora",
+      "text": "Ciega y ensordece"
+    },
+    {
+      "title": "Granada de impacto PEM",
+      "text": "Apaga aparatos electrónicos al golpear"
+    },
+    {
+      "title": "Bote de humo",
+      "text": "Tapa la vista para cruzar o colocar"
+    },
+    {
+      "title": "Carga de demolición",
+      "text": "Abre paredes, trampillas y barricadas"
+    }
+  ],
+  "play": [
+    "**Mira el radar a cubierto.** Mientras lo usas no puedes responder con el fusil.",
+    "**Guarda el modo de precisión para entrar.** Al usarlo, el defensor sabe que lo has visto.",
+    "**Canta lo que ves.** Un compañero puede disparar a través de la pared mientras tú sigues mirando.",
+    "**Recoge antes de la entrada final.** Un humo o unas PEM ajenos pueden decidir la ronda."
+  ],
+  "allies": [
+    {
+      "name": "IQ",
+      "icon": "iq",
+      "text": "Encuentra las cámaras y aparatos electrónicos que tu radar no enseña."
+    },
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Los apaga antes de que entres."
+    },
+    {
+      "name": "Buck",
+      "icon": "buck",
+      "text": "Tú marcas dónde están y él les dispara a través del suelo."
+    }
+  ],
+  "counter": [
+    "**Muévete en cuanto te avise.** Si sabes que te ha detectado, cambia de sitio.",
+    "**Castígalo mientras mira.** Con el radar en la mano tarda en responder.",
+    "**No dejes dispositivos fáciles de recoger.** Cada caído le da una herramienta más.",
+    "**Aprovecha su salud 1.** Aguanta menos que casi todo su equipo."
+  ],
+  "counters": [
+    {
+      "name": "Alibi",
+      "icon": "alibi",
+      "text": "Sus hologramas salen en el radar como si fueran agentes."
+    },
+    {
+      "name": "Valkyrie",
+      "icon": "valkyrie",
+      "text": "Sus cámaras no aparecen en el radar, así que te ve sin que lo sepas."
+    },
+    {
+      "name": "Maestro",
+      "icon": "maestro",
+      "text": "Tampoco aparecen sus Evil Eyes, y además disparan."
+    }
+  ],
+  "countersNote": "El radar solo muestra las cámaras del mapa, no las que ponen los defensores.",
+  "get": [
+    {
+      "title": "Al salir",
+      "text": "Se desbloqueaba al momento con el pase de batalla premium de Silent Hunt, que ya terminó."
+    },
+    {
+      "title": "Ahora",
+      "text": "En la tienda del juego. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y11S1",
+      "text": "Llega con Silent Hunt el 3 de marzo de 2026, como colaboración permanente con Metal Gear Solid."
+    },
+    {
+      "when": "Y11S3.2",
+      "text": "El modo de precisión pasa de 4 a 3 usos."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Confidencial, según su ficha oficial"
+    },
+    {
+      "k": "Viene de",
+      "v": "Metal Gear Solid, de Konami"
+    },
+    {
+      "k": "Quién lo llama",
+      "v": "Sam Fisher, Zero"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Marzo de 2026"
+    }
+  ],
+  "next": [
+    {
+      "name": "Silent Hunt",
+      "text": "Todo lo que trajo la Y11S1.",
+      "href": "/seasons/y11s1",
+      "highlight": true
+    },
+    {
+      "name": "Dokkaebi",
+      "text": "La otra atacante de inteligencia reciente.",
+      "href": "/operators/dokkaebi"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    }
+  ],
+  "sources": "Fuentes: [página de Solid Snake](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/solid-snake) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/solid-snake) y usos del radar de [Siegedex](https://siegedex.com/loadouts?operator=solid-snake). Revisado el 31 de diciembre de 2026."
+}

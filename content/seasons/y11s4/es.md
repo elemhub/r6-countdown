@@ -2,9 +2,9 @@
 
 Operation Vital Signal salió el **1 de diciembre de 2026** y cierra el Año 11. Se presentó durante el R6 Osaka Major y se probó en un servidor de pruebas en PC desde el 16 de noviembre. Esta temporada **no hay agente nuevo**: en su lugar, **Doc** recibe el último remaster de un agente antes de que Siege pase a cuatro agentes nuevos al año en el Año 12.
 
-### Remaster de Doc: el monitor E-HEAL
+### Remaster de Doc: el monitor E-Cura
 
-La pistola de estimulantes de Doc desaparece. En su lugar, el **monitor E-HEAL** le permite curar y reanimar a sus compañeros **a cualquier distancia y sin línea de visión**. Ahora todos los compañeros empiezan la ronda con un **parche curativo**, y Doc puede activar uno cada vez cuando hace falta, mientras ve la salud de sus aliados en todo el mapa. Thunderbird, la otra gran sanitaria de la defensa, también recibe cambios de equilibrio en su estación Kona.
+La pistola hipodérmica de Doc desaparece. En su lugar, el **monitor E-Cura** le permite curar y reanimar a sus compañeros **a cualquier distancia y sin línea de visión**. Ahora todos los compañeros empiezan la ronda con un **parche curativo**, y Doc puede activar uno cada vez cuando hace falta, mientras ve la salud de sus aliados en todo el mapa. Thunderbird, la otra gran sanitaria de la defensa, también recibe cambios de equilibrio en su estación Kona.
 
 ### Arma nueva: MBZ-19
 

@@ -1,6 +1,6 @@
 ### Noor, kalkanlara verilen cevap
 
-Operation Split Fire, 17 Ağustos'ta açılan bir test sunucusunun ardından **1 Eylül 2026**'da çıktı. Yeni operatör **Noor**, kalkan ağırlıklı saldırılara karşı özel olarak tasarlanmış Mısırlı bir savunmacı. Gerçek adı Ahmed Noor; babası ise *Rogue Spear* ve *Raven Shield*'dan tanınan eski Rainbow operatörü Jamal Murrad.
+Operation Split Fire, 17 Ağustos'ta açılan bir test sunucusunun ardından **1 Eylül 2026**'da çıktı. Yeni operatör **Noor**, kalkan ağırlıklı saldırılara karşı özel olarak tasarlanmış Mısırlı bir savunmacı. Gerçek adı Ahmed Murad; babası ise *Rogue Spear* ve *Raven Shield*'dan tanınan eski Rainbow operatörü Gamal Murad.
 
 Noor'un **Horus Lance Fırlatıcısı**, kalkanları ve yıkılabilir yüzeyleri delen, ardından iki yana alev püskürten bir mermi atıyor. Bir kalkana isabet etmek **gard kırılmasına** yol açıyor ve Noor ya da bir takım arkadaşı için atış fırsatı yaratıyor; kalkan taşıyan oyuncu alevleri durdurmak için mermiyi süpürebilir ama bunu yaparken kendini açığa çıkarır. Castle'ın zırh panelleri ve Azami'nin Kiba bariyerleri gibi cihazlara karşı da işe yarıyor.
 

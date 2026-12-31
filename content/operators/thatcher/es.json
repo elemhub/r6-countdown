@@ -1,0 +1,179 @@
+{
+  "metaTitle": "Thatcher en Rainbow Six Siege: inhibidor E.G.S., equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Thatcher tras su rediseño: inhibidor E.G.S., L85A2 o AR33, equipamiento recomendado, con quién combina y qué defensas no puede apagar.",
+  "updated": "2026-12-31",
+  "intro": "Atacante de apoyo. Ve los aparatos electrónicos a través de las paredes y los apaga para que su equipo entre.",
+  "role": "Apoyo",
+  "badge": "Rehecho en la Y10S4 Tenfold Pursuit",
+  "verdict": {
+    "yes": "**Sí,** si te gusta preparar la entrada de otros. Con él, abrir una pared electrificada deja de ser un problema.",
+    "no": "**No tanto,** si quieres ir rápido. Tiene velocidad 1 y su trabajo se hace al lado de quien abre."
+  },
+  "device": {
+    "name": "Inhibidor E.G.S.",
+    "text": [
+      "Sustituye a sus granadas PEM de siempre. Un visor le enseña los aparatos electrónicos que tiene delante, aunque haya una pared, y un disparo los apaga.",
+      "**La onda va en línea recta,** no en círculo como las granadas: hay que apuntar bien al aparato. Atraviesa también las paredes reforzadas."
+    ],
+    "numbers": [
+      {
+        "k": "Cargas",
+        "v": "6"
+      },
+      {
+        "k": "Alcance del visor",
+        "v": "10 m"
+      },
+      {
+        "k": "Ancho de la onda",
+        "v": "3,5 m"
+      },
+      {
+        "k": "Largo de la onda",
+        "v": "10 m"
+      }
+    ],
+    "note": "Valores de la Y10S4, cuando se estrenó."
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "L85A2",
+      "text": "Con mira de aumento y empuñadura vertical. En el cañón, compensador o apagallamas, según cómo se te vaya."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "P226 Mk 25",
+      "text": "La única que tiene. Con freno de boca."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Carga de demolición",
+      "text": "Abre suelos y paredes blandas. Lleva Claymore si nadie cubre la espalda."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "PMR90A2",
+      "text": "Con mira de aumento, para jugar desde lejos."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747) y [Alviran](https://alviran.net/blog/r6-thatcher-guide-2026/).",
+  "compare": {
+    "title": "¿L85A2 o AR33?",
+    "text": "Hacen casi el mismo daño por segundo: 525 la L85A2 y 512 la AR33. La L85A2 pega más en cada tiro y lleva 5 balas más."
+  },
+  "gadgets": [
+    {
+      "title": "Carga de demolición",
+      "text": "Abre paredes, trampillas y barricadas"
+    },
+    {
+      "title": "Claymore",
+      "text": "Mina con láseres para cubrirte la espalda"
+    }
+  ],
+  "play": [
+    "**Ve con quien abre la pared.** Primero apagas tú, después abre él.",
+    "**Mira antes de disparar.** El visor te dice si merece la pena gastar una de las 6 cargas.",
+    "**Dispara desde un sitio seguro.** Atraviesa paredes, así que no hace falta asomarse.",
+    "**Avisa cuando apagues.** Tu equipo tiene que entrar justo después."
+  ],
+  "allies": [
+    {
+      "name": "Thermite",
+      "icon": "thermite",
+      "text": "La pareja de siempre: tú quitas la electricidad y él abre la pared."
+    },
+    {
+      "name": "Ace",
+      "icon": "ace",
+      "text": "Sus cargas S.E.L.M.A. se pierden si la pared está electrificada. Límpiala antes."
+    },
+    {
+      "name": "IQ",
+      "icon": "iq",
+      "text": "Te marca dónde están los aparatos y no malgastas cargas."
+    }
+  ],
+  "counter": [
+    "**No lo juntes todo en la misma pared.** Su onda es estrecha: si repartes, gasta más cargas.",
+    "**Ve a por él pronto.** Con velocidad 1 y pegado a la pared, es fácil de encontrar.",
+    "**Aguanta el momento.** Después de apagar viene la entrada: ten a alguien mirando.",
+    "**Mezcla defensas.** Lo que no lleva electrónica no se entera."
+  ],
+  "counters": [
+    {
+      "name": "Castle",
+      "icon": "castle",
+      "text": "Sus paneles blindados no son electrónicos: hay que romperlos."
+    },
+    {
+      "name": "Azami",
+      "icon": "azami",
+      "text": "Lo mismo con sus barreras Kiba."
+    },
+    {
+      "name": "Frost",
+      "icon": "frost",
+      "text": "Sus trampas son mecánicas y no salen en el visor."
+    }
+  ],
+  "countersNote": "Ningún aparato defensor puede parar la onda en el aire, como sí pasaba con sus antiguas granadas.",
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Es uno de los agentes originales de 2015. [Precio en renombre y si se desbloquea jugando: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "2015",
+      "text": "Sale con el juego, con granadas PEM que apagan todo en un radio."
+    },
+    {
+      "when": "Y7S4",
+      "text": "Pasa a velocidad 1 y salud 3."
+    },
+    {
+      "when": "Y10S4",
+      "text": "Cambia las granadas por el inhibidor E.G.S. y gana la PMR90A2: es el primer agente con cuatro armas principales."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Mike Baker"
+    },
+    {
+      "k": "Nacido en",
+      "v": "Bideford (Inglaterra), 22 de junio"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Viperstrike"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "2015, agente original"
+    }
+  ],
+  "next": [
+    {
+      "name": "Tenfold Pursuit",
+      "text": "Todo lo que trajo la Y10S4.",
+      "href": "/seasons/y10s4",
+      "highlight": true
+    },
+    {
+      "name": "Doc",
+      "text": "Otro agente original, rehecho esta temporada.",
+      "href": "/operators/doc"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    }
+  ],
+  "sources": "Fuentes: [página de Thatcher](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/thatcher) de Ubisoft; números de armas de [R6 Forge](https://r6forge.com/operators/thatcher) y valores del inhibidor de las [notas de diseño de la Y10S4](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/1XzWbYPWo59u7NgZVDjaIm/y10s4-designers-notes). Revisado el 31 de diciembre de 2026."
+}
