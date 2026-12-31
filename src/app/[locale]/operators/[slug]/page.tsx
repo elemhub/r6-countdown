@@ -83,12 +83,6 @@ export default async function OperatorPage({ params }: Params) {
             {list.map((o) => <li key={o.name}><Icon name={o.icon} size={64} /><div><div className="display">{o.name}</div><p>{o.text}</p></div></li>)}
         </ul>
     );
-    const Ours = ({ list }: { list?: typeof text.allies }) => list?.length ? (
-        <>
-            <h4>{t('ours')}</h4>
-            <ul className="ours">{list.map((o) => <li key={o.name}><Icon name={o.icon} size={40} /><p><strong>{o.name}.</strong> {o.text}</p></li>)}</ul>
-        </>
-    ) : null;
 
     return (
         <main className="siege op flex-grow" style={{ '--side': `var(--${data.side})` } as React.CSSProperties}>
@@ -128,13 +122,15 @@ export default async function OperatorPage({ params }: Params) {
                 </nav>
             </div>
 
-            <section className="wrap verdict">
-                <h2>{t('verdict')}</h2>
-                <Html text={text.verdict.yes} />
-                <Html text={text.verdict.no} />
+            <section className="wrap verdict-sec">
+                <div className="verdict">
+                    <h2>{t('verdict')}</h2>
+                    <Html text={text.verdict.yes} />
+                    <Html text={text.verdict.no} />
+                </div>
             </section>
 
-            <section className="wrap sec">
+            <section className="zone plain"><div className="wrap">
                 <h2 id="device">{text.device.name}</h2>
                 <div className="device">
                     <div className="copy">
@@ -151,9 +147,9 @@ export default async function OperatorPage({ params }: Params) {
                         ))}
                     </div>
                 </div>
-            </section>
+            </div></section>
 
-            <section className="band">
+            <section className="zone alt">
                 <div className="wrap">
                     <h2 id="loadout">{t('loadout')}</h2>
                     <div className="rec-box">
@@ -191,34 +187,33 @@ export default async function OperatorPage({ params }: Params) {
                 </div>
             </section>
 
-            <section className="wrap sec with-ad">
-                <div className="play-col">
-                    <div>
+            <section className="zone"><div className="wrap with-ad">
+                    <div className="play-col">
                         <h2 id="play">{t('play')}</h2>
                         <div className="copy">{text.play.map((p) => <Html key={p} text={p} />)}</div>
                         <h3>{t('allies')}</h3>
                         <Ops list={text.allies} />
                         {text.alliesNote && <Html className="cite" text={text.alliesNote} />}
-                        <Ours list={text.ourAllies} />
                     </div>
-                    <div>
+                    <aside className="ad-side"><AdPlaceholder slot="sidebar-right" className="h-[600px] w-full" format="vertical" /></aside>
+            </div></section>
+
+            <section className="zone alt against"><div className="wrap">
+                    <div className="play-col">
                         <h2 id="counter">{t('counter')}</h2>
                         <div className="copy">{text.counter.map((p) => <Html key={p} text={p} />)}</div>
                         <h3>{t('counters')}</h3>
                         <Ops list={text.counters} />
                         {text.countersNote && <Html className="cite" text={text.countersNote} />}
-                        <Ours list={text.ourCounters} />
                     </div>
-                </div>
-                <aside className="ad-side"><AdPlaceholder slot="sidebar-right" className="h-[600px] w-full" format="vertical" /></aside>
-            </section>
+            </div></section>
 
-            <section className="wrap sec">
+            <section className="zone"><div className="wrap">
                 <h2 id="get">{t('get')}</h2>
                 <div className="get">{text.get.map((g) => <div key={g.title}><h3>{g.title}</h3><p>{g.text}</p></div>)}</div>
-            </section>
+            </div></section>
 
-            <section className="wrap sec">
+            <section className="zone alt"><div className="wrap">
                 <h2 id="skins">{t('skins')}</h2>
                 <div className="skins">
                     {text.skins.map((s) => (
@@ -229,9 +224,9 @@ export default async function OperatorPage({ params }: Params) {
                     ))}
                 </div>
                 {text.skinsNote && <p className="soft" style={{ marginTop: 18 }}>{text.skinsNote}</p>}
-            </section>
+            </div></section>
 
-            <section className="wrap sec two">
+            <section className="zone"><div className="wrap two split">
                 <div>
                     <h2 id="changes" className="sm">{t('changes')}</h2>
                     <div className="rows chg">{text.changes.map((c) => <div key={c.when}><strong>{c.when}</strong><span>{c.text}</span></div>)}</div>
@@ -240,15 +235,15 @@ export default async function OperatorPage({ params }: Params) {
                     <h2 className="sm">{t('facts')}</h2>
                     <dl className="rows facts">{text.facts.map((f) => <div key={f.k}><dt>{f.k}</dt><dd>{f.v}</dd></div>)}</dl>
                 </div>
-            </section>
+            </div></section>
 
-            <section className="wrap sec last">
+            <section className="zone alt"><div className="wrap">
                 <h2 className="sm">{t('next')}</h2>
                 <div className="next">
                     {text.next.map((n) => <a key={n.name} href={n.href ? local(n.href) : undefined} className={n.highlight ? `${data.side}-bg` : undefined}><span className="display">{n.name}</span><span>{n.text}</span></a>)}
                 </div>
                 <Html className="sources" text={text.sources} />
-            </section>
+            </div></section>
         </main>
     );
 }

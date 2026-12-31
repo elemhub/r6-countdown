@@ -30,19 +30,19 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
         <main className="siege flex-grow">
             <SeasonHero initialNow={now} />
 
-            <section id="fechas" className="wrap sec with-ad">
+            <section id="fechas" className="zone"><div className="wrap with-ad">
                 <div>
                     <h2>{t('dates_title')}</h2>
                     <NextDates initialNow={now} />
                 </div>
                 <aside className="ad-side"><AdPlaceholder slot="sidebar-right" className="h-[600px] w-full" format="vertical" /></aside>
-            </section>
+            </div></section>
 
-            <section id="agentes" className="band">
+            <section id="agentes" className="zone alt">
                 <div className="wrap"><FeaturedAgents pages={pages} /></div>
             </section>
 
-            <section id="jugar" className="wrap sec">
+            <section id="jugar" className="zone"><div className="wrap">
                 <h2>{t('play_title')}</h2>
                 <div className="plays">
                     <RandomAgent />
@@ -63,9 +63,9 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
                         <span className="soon">{t('soon')}</span>
                     </div>
                 </div>
-            </section>
+            </div></section>
 
-            <section className="wrap sec two">
+            <section className="zone alt"><div className="wrap two split">
                 <div id="meta">
                     <h2 className="sm">{t('bans_title')}</h2>
                     <p className="soft" style={{ marginTop: 10 }}>{t('bans_text')}</p>
@@ -80,11 +80,11 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
                     <ul className="rows">{patch.map((p) => <li key={p} dangerouslySetInnerHTML={{ __html: p }} />)}</ul>
                     <Link className="link" href="/updates">{t('patch_all')}</Link>
                 </div>
-            </section>
+            </div></section>
 
-            <div className="wrap sec"><AdPlaceholder slot="top-banner" className="w-full" /></div>
-
-            <section className="wrap sec two">
+            <section className="zone">
+                <div className="wrap ad-row"><AdPlaceholder slot="top-banner" className="w-full" /></div>
+                <div className="wrap two split">
                 <div id="temporadas">
                     <h2 className="sm">{t('year_title', { year })}</h2>
                     <div className="year">
@@ -102,9 +102,10 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
                     <div className="rows">{getGuides(locale).map((g) => <Link key={g.slug} href={`/guides/${g.slug}`}>{g.doc.title}</Link>)}</div>
                     <Link className="link" href="/guides">{t('guides_all')}</Link>
                 </div>
+                </div>
             </section>
 
-            <section className="wrap sec last">
+            <section className="zone alt"><div className="wrap">
                 <h2>{faqTitle}</h2>
                 <div className="rows faq">
                     {faqs.map((f, i) => (
@@ -114,7 +115,7 @@ export async function SiegeHome({ locale, now, faqTitle, faqs }: Props) {
                         </details>
                     ))}
                 </div>
-            </section>
+            </div></section>
         </main>
     );
 }

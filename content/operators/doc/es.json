@@ -75,16 +75,14 @@
       "name": "Thunderbird",
       "icon": "thunderbird",
       "text": "Ella cura a los del objetivo y tú guardas el parche para los que están lejos."
-    }
-  ],
-  "alliesNote": "También con cualquiera que juegue lejos del objetivo: el monitor llega a todo el mapa. Según la [presentación de la temporada](https://www.altchar.com/guides/rainbow-six-siege-operation-vital-signal-release-date-doc-remaster-ranked-changes-and-everything-we-know-alQGt5p0gJYv) y [GamingCy](https://gamingcy.com/blog/r6-doc-rework-guide).",
-  "ourAllies": [
+    },
     {
       "name": "Vigil",
       "icon": "vigil",
       "text": "Juega lejos del equipo, donde antes no llegaba ninguna cura."
     }
   ],
+  "alliesNote": "A Rook lo recomienda la [presentación de la temporada](https://www.altchar.com/guides/rainbow-six-siege-operation-vital-signal-release-date-doc-remaster-ranked-changes-and-everything-we-know-alQGt5p0gJYv); a Thunderbird, [GamingCy](https://gamingcy.com/blog/r6-doc-rework-guide).",
   "counter": [
     "**Búscalo con el dron y ve a por él primero.** Sin Doc no hay curas para nadie.",
     "**Remata a la cabeza.** Con el parche activo, un abatido ya no cae al primer tiro, salvo que le des ahí.",
@@ -96,10 +94,7 @@
       "name": "Thatcher",
       "icon": "thatcher",
       "text": "Su pulso electromagnético apaga el monitor y corta una reanimación a medias."
-    }
-  ],
-  "countersNote": "Las granadas PEM de otros atacantes hacen lo mismo. Según [Strafe](https://www.strafe.com/news/read/everything-new-in-r6s-y11s4-operation-vital-signal/) y [SpiritGamer](https://spiritgamer.fr/rainbow-six-siege-vital-signal-doc/).",
-  "ourCounters": [
+    },
     {
       "name": "Fuze",
       "icon": "fuze",
@@ -111,6 +106,7 @@
       "text": "Su fuego lo echa de la esquina donde se está curando."
     }
   ],
+  "countersNote": "Las granadas PEM de otros atacantes hacen lo mismo que Thatcher, según [Strafe](https://www.strafe.com/news/read/everything-new-in-r6s-y11s4-operation-vital-signal/) y [SpiritGamer](https://spiritgamer.fr/rainbow-six-siege-vital-signal-doc/).",
   "get": [
     {
       "title": "Jugando",

@@ -5,11 +5,12 @@ export const ATTACKERS = 'Sledge,Thatcher,Ash,Thermite,Twitch,Montagne,Glaz,Fuze
 export const DEFENDERS = 'Smoke,Mute,Castle,Pulse,Doc,Rook,Kapkan,Tachanka,Jäger,Bandit,Frost,Valkyrie,Caveira,Echo,Mira,Lesion,Ela,Vigil,Maestro,Alibi,Clash,Kaid,Mozzie,Warden,Goyo,Wamai,Oryx,Melusi,Aruni,Thunderbird,Thorn,Azami,Solis,Fenrir,Tubarão,Skopós,Sentry,Denari,Noor'.split(',');
 
 /** Latest operators to arrive or change. Texts: messages -> SiegeHome.featured.<id>. */
-export const FEATURED: { id: string; name: string; mono: string; side: Side }[] = [
-    { id: 'doc', name: 'Doc', mono: 'DO', side: 'defence' },
+/** `icon` is a file in public/operators; without it the card shows the initials (`mono`). */
+export const FEATURED: { id: string; name: string; mono: string; side: Side; icon?: string }[] = [
+    { id: 'doc', name: 'Doc', mono: 'DO', side: 'defence', icon: 'doc' },
     { id: 'noor', name: 'Noor', mono: 'NO', side: 'defence' },
-    { id: 'dokkaebi', name: 'Dokkaebi', mono: 'DK', side: 'attack' },
+    { id: 'dokkaebi', name: 'Dokkaebi', mono: 'DK', side: 'attack', icon: 'dokkaebi' },
     { id: 'solid-snake', name: 'Solid Snake', mono: 'SN', side: 'attack' },
-    { id: 'thatcher', name: 'Thatcher', mono: 'TH', side: 'attack' },
-    { id: 'denari', name: 'Denari', mono: 'DE', side: 'defence' },
+    { id: 'thatcher', name: 'Thatcher', mono: 'TH', side: 'attack', icon: 'thatcher' },
+    { id: 'denari', name: 'Denari', mono: 'DE', side: 'defence', icon: 'denari' },
 ];

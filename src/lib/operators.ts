@@ -9,6 +9,7 @@ import type { Side } from '@/data/operators';
  *   content/operators/<slug>/data.json      facts shared by every language (stats, weapons, icons)
  *   content/operators/<slug>/<locale>.json  texts in one language
  * A page is only generated for the languages that have their file.
+ * Allies and counters: the ones other sites recommend go first, our own picks after; the note says who recommends which.
  * Texts may use inline Markdown (**bold**, [links](https://...)).
  */
 const DIR = path.join(process.cwd(), 'content', 'operators');
@@ -29,8 +30,8 @@ export type OperatorText = {
     recommended: { slot: string; name: string; text: string }[]; recommendedSources: string;
     compare?: { title: string; text: string };
     gadgets: Titled[];
-    play: string[]; allies: Ally[]; alliesNote?: string; ourAllies?: Ally[];
-    counter: string[]; counters: Ally[]; countersNote?: string; ourCounters?: Ally[];
+    play: string[]; allies: Ally[]; alliesNote?: string;
+    counter: string[]; counters: Ally[]; countersNote?: string;
     get: Titled[];
     skins: { name: string; text: string; tag: string; image?: string; placeholder: string }[]; skinsNote?: string;
     changes: { when: string; text: string }[];

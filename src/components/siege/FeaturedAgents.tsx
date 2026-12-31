@@ -25,7 +25,10 @@ export function FeaturedAgents({ pages }: { pages: string[] }) {
                 {FEATURED.filter((a) => filter === 'all' || a.side === filter).map((a) => {
                     const body = (
                         <>
-                            <span className={`ag-m display ${a.side}-bg`} aria-hidden="true">{a.mono}</span>
+                            <span className={`ag-m display ${a.side}-bg`} aria-hidden="true">
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
+                                {a.icon ? <img src={`/operators/${a.icon}.svg`} alt="" width={84} height={84} /> : a.mono}
+                            </span>
                             <span className="ag-t">
                                 <b className="display">{a.name}</b>
                                 <span>{t(`featured.${a.id}.gadget`)}</span>
