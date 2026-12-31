@@ -20,3 +20,7 @@ export type LocaleCode = (typeof LOCALES)[number]['code'];
 export const LOCALE_CODES = LOCALES.map((l) => l.code) as LocaleCode[];
 
 export const DEFAULT_LOCALE: LocaleCode = 'en';
+
+/** Languages already on the 2027 design (header, footer, home and operator pages). The rest keep the previous one. */
+export const NEW_DESIGN_LOCALES: LocaleCode[] = ['es'];
+export const hasNewDesign = (locale: string) => (NEW_DESIGN_LOCALES as string[]).includes(locale);

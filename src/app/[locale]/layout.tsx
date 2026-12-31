@@ -4,11 +4,16 @@ import { GoogleTagManager } from '@next/third-parties/google';
 
 import Header from "@/components/Header";
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Sofia_Sans, Sofia_Sans_Extra_Condensed } from "next/font/google";
 import { notFound } from "next/navigation";
 import { routing, Link } from '../../i18n/routing';
 
+import SiegeHeader from "@/components/siege/SiegeHeader";
+import SiegeFooter from "@/components/siege/SiegeFooter";
+import { hasNewDesign } from "@/i18n/locales";
+
 import "../globals.css";
+import "../siege.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,6 +25,22 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: 'swap',
+});
+
+// 2027 design (see siege.css). Not preloaded: only some languages use it for now.
+const siegeText = Sofia_Sans({
+  variable: "--font-siege-text",
+  subsets: ["latin", "latin-ext", "cyrillic"],
+  display: 'swap',
+  preload: false,
+});
+
+const siegeDisplay = Sofia_Sans_Extra_Condensed({
+  variable: "--font-siege-display",
+  subsets: ["latin", "latin-ext", "cyrillic"],
+  weight: "900",
+  display: 'swap',
+  preload: false,
 });
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
@@ -59,16 +80,18 @@ export default async function LocaleLayout({
   // Providing all messages to the client
   // side is the easiest way to get started
   const messages = await getMessages();
+  const newDesign = hasNewDesign(locale);
 
   return (
     <html lang={locale}>
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${siegeText.variable} ${siegeDisplay.variable} antialiased min-h-screen flex flex-col`}>
         <GoogleTagManager gtmId="GTM-P6XC5D6L" />
         <NextIntlClientProvider messages={messages}>
           <GoogleAdSense pId={process.env.NEXT_PUBLIC_ADSENSE_ID || ""} />
-          <Header />
+          {newDesign ? <SiegeHeader /> : <Header />}
           {children}
 
+          {newDesign ? <SiegeFooter locale={locale} /> : (
           <footer className="w-full max-w-[1600px] mx-auto p-6 md:py-12 flex flex-col items-center gap-6 mt-12 border-t border-white/5">
             <div className="flex flex-wrap justify-center gap-6 text-sm text-gray-400">
               <Link href="/about" className="hover:text-r6-orange transition-colors">
@@ -88,6 +111,7 @@ export default async function LocaleLayout({
               Rainbow Six Siege is a registered trademark of Ubisoft. This site is a fan-made tool and is not affiliated with Ubisoft.
             </p>
           </footer>
+          )}
 
         </NextIntlClientProvider>
       </body>

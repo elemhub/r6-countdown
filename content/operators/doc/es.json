@@ -1,0 +1,210 @@
+{
+  "metaTitle": "Doc en Rainbow Six Siege: equipamiento, consejos y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Doc tras el rediseño de Vital Signal: Monitor E-HEAL, equipamiento recomendado, MP5 o P90, con quién combina, cómo pararlo y sus mejores skins.",
+  "updated": "2026-12-31",
+  "intro": "Defensor de apoyo. Cura y levanta a su equipo desde cualquier punto del mapa, sin tener que verlo.",
+  "role": "Apoyo",
+  "badge": "Rehecho en la Y11S4 Vital Signal",
+  "verdict": {
+    "yes": "**Sí,** si juegas en equipo y prefieres aguantar en el objetivo. Es de dificultad 1 y ayudas aunque no ganes todos los duelos.",
+    "no": "**No tanto,** si te gusta moverte por el mapa. Con velocidad 1 llegas tarde a todo y sin ti se acaban las curas."
+  },
+  "device": {
+    "name": "Monitor E-HEAL",
+    "text": [
+      "Cada compañero empieza la ronda con un parche. Doc lo activa a distancia para curarlo poco a poco o para levantarlo si está abatido.",
+      "**Solo funciona un parche a la vez.** Mientras cura a alguien, Doc también puede curarse o levantarse a sí mismo. Si lo eliminan, los parches dejan de funcionar."
+    ],
+    "note": "Ubisoft no ha publicado cuánta vida recupera un compañero por segundo.",
+    "timings": {
+      "ally": "Levantar a un compañero",
+      "selfRevive": "Levantarse a sí mismo, con 100 PS",
+      "selfHeal": "Curarse de 0 a 100 PS"
+    }
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "MP5",
+      "text": "Mira holográfica, cañón extendido y empuñadura vertical. El cañón sube el daño de 27 a 30."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "Bailiff 410",
+      "text": "Abre huecos para rotar sin gastar la principal."
+    },
+    {
+      "slot": "Accesorio",
+      "name": "Cámara antibalas",
+      "text": "Vigilas otra entrada sin dejar la cobertura. La alternativa es el alambre de espino."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "P90",
+      "text": "Si prefieres más balas y más cadencia."
+    }
+  ],
+  "recommendedSources": "Comparado en [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747), [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3), [GamingCy](https://gamingcy.com/blog/r6-doc-rework-guide) y [Strafe](https://www.strafe.com/articles/read/r6-doc-guide/).",
+  "compare": {
+    "title": "¿MP5 o P90?",
+    "text": "Hacen casi el mismo daño por segundo: 360 la MP5 y 356 la P90. Elige por lo demás: la P90 lleva 20 balas más y la MP5 pega más fuerte en cada tiro."
+  },
+  "gadgets": [
+    {
+      "title": "Cámara antibalas",
+      "text": "Vigila sin que la rompan de frente"
+    },
+    {
+      "title": "Alambre de espino",
+      "text": "Frena y hace ruido al pisarlo"
+    }
+  ],
+  "play": [
+    "**Quédate dentro del objetivo.** Tu equipo depende de que sigas vivo, y con velocidad 1 no llegarás a tiempo si sales a buscar pelea.",
+    "**Adelántate.** Activa el parche antes de que tu compañero aguante la puerta, no cuando ya está en el suelo.",
+    "**Elige bien a quién.** Con un solo parche activo, ayuda a quien defiende la pelea que decide la ronda.",
+    "**Cúrate a cubierto.** Cinco segundos son una eternidad delante de una ventana."
+  ],
+  "allies": [
+    {
+      "name": "Rook",
+      "icon": "rook",
+      "text": "Con sus placas, quien no cae de un tiro a la cabeza queda abatido. Y ahí entras tú."
+    },
+    {
+      "name": "Thunderbird",
+      "icon": "thunderbird",
+      "text": "Ella cura a los del objetivo y tú guardas el parche para los que están lejos."
+    }
+  ],
+  "alliesNote": "También con cualquiera que juegue lejos del objetivo: el monitor llega a todo el mapa. Según la [presentación de la temporada](https://www.altchar.com/guides/rainbow-six-siege-operation-vital-signal-release-date-doc-remaster-ranked-changes-and-everything-we-know-alQGt5p0gJYv) y [GamingCy](https://gamingcy.com/blog/r6-doc-rework-guide).",
+  "ourAllies": [
+    {
+      "name": "Vigil",
+      "icon": "vigil",
+      "text": "Juega lejos del equipo, donde antes no llegaba ninguna cura."
+    }
+  ],
+  "counter": [
+    "**Búscalo con el dron y ve a por él primero.** Sin Doc no hay curas para nadie.",
+    "**Remata a la cabeza.** Con el parche activo, un abatido ya no cae al primer tiro, salvo que le des ahí.",
+    "**Atacad por dos sitios.** Solo puede atender a uno.",
+    "**Entra cuando se cure.** Tarda 5 segundos en curarse del todo y 4 en levantarse."
+  ],
+  "counters": [
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Su pulso electromagnético apaga el monitor y corta una reanimación a medias."
+    }
+  ],
+  "countersNote": "Las granadas PEM de otros atacantes hacen lo mismo. Según [Strafe](https://www.strafe.com/news/read/everything-new-in-r6s-y11s4-operation-vital-signal/) y [SpiritGamer](https://spiritgamer.fr/rainbow-six-siege-vital-signal-doc/).",
+  "ourCounters": [
+    {
+      "name": "Fuze",
+      "icon": "fuze",
+      "text": "Doc se queda quieto en el objetivo, justo donde caen sus granadas."
+    },
+    {
+      "name": "Capitão",
+      "icon": "capitao",
+      "text": "Su fuego lo echa de la esquina donde se está curando."
+    }
+  ],
+  "get": [
+    {
+      "title": "Jugando",
+      "text": "Al empezar vas desbloqueando agentes gratis según juegas. [Misión o nivel en que sale Doc: por comprobar en el juego]"
+    },
+    {
+      "title": "En la tienda",
+      "text": "Con renombre, la moneda que ganas en cada partida. [1.000 de renombre: por comprobar]"
+    },
+    {
+      "title": "Con la demo de Extraction",
+      "text": "Descargar la demo gratuita de Rainbow Six Extraction ha dado 18 agentes, Doc entre ellos. [Por comprobar que siga activo]"
+    }
+  ],
+  "skins": [
+    {
+      "name": "Rick Sanchez",
+      "text": "Colaboración con Rick y Morty: uniforme y casco de Rick, y la escopeta SG-CQB convertida en Graviton Blaster. Morty es Fuze.",
+      "tag": "Lote de marzo de 2022",
+      "placeholder": "Imagen de Rick"
+    },
+    {
+      "name": "Trench Medic",
+      "text": "Su set Élite: médico de trinchera de la Primera Guerra Mundial, con aspecto para cinco armas y animación de victoria propia.",
+      "tag": "Set Élite",
+      "placeholder": "Imagen de Trench Medic"
+    },
+    {
+      "name": "Evil Genius",
+      "text": "Doc como científico loco, para el evento de Halloween. [Contenido y precio: por comprobar]",
+      "tag": "Lote del evento Doktor’s Curse",
+      "placeholder": "Imagen de Evil Genius"
+    },
+    {
+      "name": "Vital Signal",
+      "text": "El pase de batalla premium de esta temporada trae un lote para Doc. Además, estrena uniforme base con el rediseño.",
+      "tag": "Hasta el 2 de marzo de 2027 (est.)",
+      "placeholder": "Imagen del lote de Vital Signal"
+    }
+  ],
+  "skinsNote": "Doc también ha salido de Siege: en julio de 2026 llegó a Delta Force como skin de Stinger.",
+  "changes": [
+    {
+      "when": "2015",
+      "text": "Sale con el juego. Cura disparando dardos con su pistola estimulante."
+    },
+    {
+      "when": "Y7S3",
+      "text": "Gana la Bailiff 410, que abre huecos en paredes y trampillas."
+    },
+    {
+      "when": "Y11S4",
+      "text": "Cambia la pistola por el Monitor E-HEAL. Es el último agente rehecho antes del Año 12."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Gustave Kateb"
+    },
+    {
+      "k": "Nacido en",
+      "v": "París, 16 de septiembre"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Wolfguard"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "2015, agente original"
+    },
+    {
+      "k": "Baneos en la Y11S3",
+      "v": "Fuera de los 10 primeros"
+    }
+  ],
+  "next": [
+    {
+      "name": "Vital Signal",
+      "text": "Todo lo que trae la Y11S4.",
+      "href": "/seasons/y11s4",
+      "highlight": true
+    },
+    {
+      "name": "Más agentes",
+      "text": "Los últimos en llegar o en cambiar.",
+      "href": "/#agentes"
+    },
+    {
+      "name": "Guías",
+      "text": "Temporadas, clasificatoria y pase de batalla.",
+      "href": "/guides"
+    }
+  ],
+  "sources": "Fuentes: [página de Doc](https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/operators/doc) y [notas de diseño de la Y11S4](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2cTl5xJwzbwVnmhlz18dbd/y11s4-designers-notes) de Ubisoft; números de armas de [Siege Radar](https://siegeradar.com/operators/doc). Revisado el 31 de diciembre de 2026."
+}

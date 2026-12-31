@@ -341,5 +341,168 @@
         "back": "Todas las guías",
         "back_countdown": "Cuenta atrás en directo",
         "all_guides": "Ver todas las guías"
+    },
+    "SiegeNav": {
+        "calendar": "Calendario",
+        "operators": "Agentes",
+        "meta": "Meta",
+        "patches": "Parches",
+        "random": "Agente al azar",
+        "seasons": "Temporadas",
+        "guides": "Guías",
+        "main": "Principal",
+        "menu": "Menú",
+        "close": "Cerrar",
+        "language": "Idioma",
+        "footer": "Pie",
+        "about": "Sobre nosotros",
+        "contact": "Contacto",
+        "privacy": "Privacidad",
+        "terms": "Términos",
+        "legal": "Web hecha por fans, sin relación con Ubisoft. Rainbow Six Siege es una marca registrada de Ubisoft Entertainment."
+    },
+    "SiegeHome": {
+        "title": "Rainbow Six Siege: {name} termina en",
+        "days": "{n, plural, one {día} other {días}}",
+        "h": "h",
+        "min": "min",
+        "s": "s",
+        "end": "{estimated, select, yes {Fin estimado} other {Termina}}: <b>{date}</b>, sobre las {time} en España. Ese día llega la {next}. {estimated, select, yes {Ubisoft todavía no ha confirmado la fecha.} other {Ubisoft ya ha confirmado el día.}}",
+        "see_calendar": "Ver el calendario",
+        "whats_new": "Qué trae {name}",
+        "wall_label": "Barricada de {total} tablas, una por día de temporada: {broken} rotas.",
+        "wall_text": "Cada tabla es un día de la temporada. Van {broken} rotas de {total}.",
+        "today": "Hoy",
+        "event_day": "Día con evento",
+        "dates_title": "Próximas fechas",
+        "events": {
+            "winter-rewards": {
+                "name": "Acaban las recompensas de invierno",
+                "when": "15 de enero. Entra cada día para llevártelas."
+            },
+            "six-invitational": {
+                "name": "Six Invitational 2027",
+                "when": "Del 1 al 14 de febrero, en São Paulo. Aquí suele anunciarse el nuevo año."
+            },
+            "mid-season": {
+                "name": "Actualización de mitad de temporada",
+                "when": "Abre la Legend Division. Fecha por anunciar."
+            }
+        },
+        "pass_name": "Acaba el pase de batalla de {name}",
+        "pass_when": "{date}{estimated, select, yes {, estimado} other {}}. Lo que no reclames se pierde.",
+        "agents_title": "78 agentes, ficha a ficha",
+        "agents_text": "Estos son los últimos en llegar o en cambiar. Empezamos por Doc; el resto de fichas irá llegando.",
+        "filter": "Filtrar por bando",
+        "all": "Todos",
+        "attack": "Ataque",
+        "defence": "Defensa",
+        "featured": {
+            "doc": {
+                "gadget": "Monitor E-HEAL",
+                "what": "rehecho en la Y11S4"
+            },
+            "noor": {
+                "gadget": "Lanzador Horus Lance",
+                "what": "nuevo en la Y11S3"
+            },
+            "dokkaebi": {
+                "gadget": "Carga Jegeo",
+                "what": "rehecha en la Y11S2"
+            },
+            "solid-snake": {
+                "gadget": "Soliton Radar Mk. III",
+                "what": "nuevo en la Y11S1"
+            },
+            "thatcher": {
+                "gadget": "Disruptor E.G.S.",
+                "what": "rehecho en la Y10S4"
+            },
+            "denari": {
+                "gadget": "Trampas enlazadas entre sí",
+                "what": "nuevo en la Y10S3"
+            }
+        },
+        "play_title": "Mientras buscas partida",
+        "random_title": "Agente al azar",
+        "side": "Bando",
+        "roll": "Tirar otra vez",
+        "game_title": "Adivina el agente de hoy",
+        "game_text": "Uno nuevo cada día. Cada intento te dice en qué aciertas. Así se ve una partida:",
+        "game_guess": "Intento",
+        "game_side": "Bando",
+        "game_unit": "Unidad",
+        "game_year": "Año",
+        "soon": "Muy pronto",
+        "bans_title": "Los más baneados",
+        "bans_text": "Clasificatoria en PC, Platino o superior. Datos de Ubisoft de mitad de la Y11S3; los de la Y11S4 llegarán con sus notas de diseño.",
+        "patch_title": "Qué cambió en la Y11S4",
+        "patch_text": "Parche del 1 de diciembre de 2026, resumido.",
+        "patch": [
+            "<b>Doc</b> cura y reanima a distancia con el Monitor E-HEAL.",
+            "<b>Clasificatoria</b> dividida en Solo/Dúo y Flex, cada una con su rango.",
+            "<b>MBZ-19</b>, subfusil nuevo para Jäger, Warden y Thunderbird.",
+            "<b>Bank</b> cambia su callejón; Yacht, Favela y Tower, modernizados."
+        ],
+        "patch_all": "Todos los parches",
+        "year_title": "El Año {year}",
+        "tba": "{code}, por anunciar",
+        "est": "est.",
+        "year_all": "Historial de temporadas",
+        "guides_title": "Guías",
+        "guides_all": "Todas las guías"
+    },
+    "SiegeOperator": {
+        "home": "Inicio",
+        "operators": "Agentes",
+        "breadcrumb": "Ruta",
+        "index": "En esta ficha",
+        "attack": "Ataque",
+        "defence": "Defensa",
+        "icon": "Icono de {name}",
+        "image": "Imagen de {name}",
+        "health": "Salud",
+        "speed": "Velocidad",
+        "difficulty": "Dificultad",
+        "of3": "{n} de 3",
+        "nav": {
+            "device": "Dispositivo",
+            "loadout": "Equipamiento",
+            "play": "Cómo jugarlo",
+            "counter": "Cómo pararlo",
+            "get": "Conseguirlo",
+            "skins": "Skins",
+            "changes": "Cambios"
+        },
+        "verdict": "¿Te conviene?",
+        "timings": "Cuánto tarda",
+        "loadout": "Equipamiento",
+        "recommended": "Lo que más recomiendan las guías",
+        "damage": "Daño por bala",
+        "rpm": "Disparos por minuto",
+        "mag": "Balas en el cargador",
+        "gear": "Todo lo que puede llevar",
+        "show_gear": "Ver todas las armas y accesorios",
+        "hide_gear": "Ocultar la lista",
+        "primary": "Arma principal",
+        "secondary": "Arma secundaria",
+        "gadget": "Accesorio, uno a elegir",
+        "weapon": {
+            "smg": "Subfusil, {damage} de daño, {mag} balas",
+            "shotgun": "Escopeta, {damage} por perdigón, {mag} cartuchos",
+            "pistol": "Pistola, {damage} de daño, {mag} balas",
+            "revolver": "Revólver, {damage} de daño, {mag} balas",
+            "handshotgun": "Escopeta de mano, {mag} cartuchos"
+        },
+        "play": "Cómo jugarlo",
+        "allies": "Con quién combina",
+        "ours": "Sugerencia nuestra",
+        "counter": "Cómo pararlo",
+        "counters": "Quién le complica la vida",
+        "get": "Cómo conseguirlo",
+        "skins": "Skins destacadas",
+        "changes": "Cómo ha cambiado",
+        "facts": "Datos",
+        "next": "Sigue por aquí"
     }
 }

@@ -1,0 +1,16 @@
+{
+  "name": "Doc", "side": "defence", "icon": "doc", "season": "y11s4",
+  "health": 3, "speed": 1, "difficulty": 1,
+  "primary": [
+    { "id": "mp5", "name": "MP5", "kind": "smg", "damage": 27, "rpm": 800, "mag": 30 },
+    { "id": "p90", "name": "P90", "kind": "smg", "damage": 22, "rpm": 970, "mag": 50 },
+    { "id": "sg-cqb", "name": "SG-CQB", "kind": "shotgun", "damage": 44, "mag": 6 }
+  ],
+  "secondary": [
+    { "id": "p9", "name": "P9", "kind": "pistol", "damage": 45, "mag": 16 },
+    { "id": "lfp586", "name": "LFP586", "kind": "revolver", "damage": 78, "mag": 6 },
+    { "id": "bailiff", "name": "Bailiff 410", "kind": "handshotgun", "mag": 5 }
+  ],
+  "compare": ["mp5", "p90"],
+  "timings": [{ "id": "ally", "seconds": 2.1 }, { "id": "selfRevive", "seconds": 4 }, { "id": "selfHeal", "seconds": 5 }]
+}

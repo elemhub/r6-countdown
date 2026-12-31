@@ -7,6 +7,8 @@ import { setRequestLocale, getTranslations } from 'next-intl/server';
 import NextImage from 'next/image';
 import { Link, routing } from '@/i18n/routing';
 import { getGuides } from '@/lib/content';
+import { hasNewDesign } from '@/i18n/locales';
+import { SiegeHome } from '@/components/siege/SiegeHome';
 import { SITE_URL, SITE_NAME, pageMetadata, plainText, formatSeasonDate } from '@/lib/seo';
 
 // Season dates live in src/data/seasons.ts (the only place to edit each season).
@@ -105,6 +107,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
       },
     ]
   };
+
+  if (hasNewDesign(locale)) {
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <SiegeHome locale={locale} now={now} faqTitle={tFAQ('title')} faqs={faqs} />
+      </>
+    );
+  }
 
   return (
     <main className="flex-grow relative flex flex-col min-h-screen">

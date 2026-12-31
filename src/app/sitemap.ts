@@ -3,6 +3,7 @@ import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/lib/seo';
 import { getSeasonPages, seasonSlug } from '@/data/seasons';
 import { GUIDE_SLUGS } from '@/lib/content';
+import { getOperatorSlugs, operatorLocales } from '@/lib/operators';
 
 export const dynamic = 'force-static';
 
@@ -24,7 +25,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
         })),
     ];
 
-    return routes.flatMap(({ path, priority, changeFrequency }) =>
+    // Operator pages only exist in the languages that have their texts.
+    const operators: MetadataRoute.Sitemap = getOperatorSlugs().flatMap((slug) => {
+        const locales = operatorLocales(slug);
+        const url = (l: string) => `${SITE_URL}/${l}/operators/${slug}`;
+        return locales.map((locale) => ({
+            url: url(locale),
+            lastModified: new Date(),
+            changeFrequency: 'monthly' as const,
+            priority: 0.8,
+            alternates: { languages: Object.fromEntries(locales.map((l) => [l, url(l)])) },
+        }));
+    });
+
+    return operators.concat(routes.flatMap(({ path, priority, changeFrequency }) =>
         routing.locales.map((locale) => ({
             url: `${SITE_URL}/${locale}${path}`,
             lastModified: new Date(),
@@ -34,5 +48,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
                 languages: Object.fromEntries(routing.locales.map((l) => [l, `${SITE_URL}/${l}${path}`])),
             },
         }))
-    );
+    ));
 }
