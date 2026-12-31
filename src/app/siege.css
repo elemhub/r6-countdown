@@ -46,6 +46,7 @@
 
 /* Header and footer */
 .siege .top { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.siege .top > :last-child { display: flex; align-items: center; gap: 12px; }
 .siege .brand { font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1; white-space: nowrap; }
 .siege .nav-wide { display: flex; align-items: center; gap: 26px; font-size: 17px; font-weight: 500; }
 .siege .lang { height: 44px; background: var(--ink); color: var(--bone); border: 1px solid #5a5f63; padding: 0 10px; font-size: 16px; }
