@@ -112,7 +112,7 @@ export default async function OperatorPage({ params }: Params) {
                             : <div className="pic art" aria-hidden="true"><Badge icon={data.icon} name={data.name} size={300} /></div>}
                         <div className="op-side">
                             <div className="op-id">
-                                {data.image && <Badge icon={data.icon} name={data.name} size={112} alt={t('icon', { name: data.name })} />}
+                                {data.image && data.icon && <Badge icon={data.icon} name={data.name} size={112} alt={t('icon', { name: data.name })} />}
                                 <div className="display">{t(data.side)}<br />{text.role}</div>
                             </div>
                             {stats.map(([k, n]) => (
