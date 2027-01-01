@@ -14,7 +14,7 @@ import type { Side } from '@/data/operators';
  */
 const DIR = path.join(process.cwd(), 'content', 'operators');
 
-export type Weapon = { id: string; name: string; kind: 'smg' | 'shotgun' | 'pistol' | 'revolver' | 'handshotgun' | 'ar' | 'lmg' | 'dmr' | 'mpistol' | 'slug' | 'handcannon'; damage?: number; rpm?: number; mag?: number };
+export type Weapon = { id: string; name: string; kind: 'smg' | 'shotgun' | 'pistol' | 'revolver' | 'handshotgun' | 'ar' | 'lmg' | 'dmr' | 'mpistol' | 'slug' | 'handcannon' | 'shield'; damage?: number; rpm?: number; mag?: number };
 export type OperatorData = {
     name: string; side: Side; icon?: string; /** Grammatical gender for the headings; masculine if missing. */ gender?: 'f'; season?: string; image?: string;
     health: number; speed: number; difficulty: number;

@@ -1,0 +1,42 @@
+{
+  "name": "Clash",
+  "side": "defence",
+  "icon": "clash",
+  "gender": "f",
+  "season": "y10s2",
+  "health": 3,
+  "speed": 1,
+  "difficulty": 3,
+  "primary": [
+    {
+      "id": "cce",
+      "name": "Escudo ADE MK2",
+      "kind": "shield"
+    }
+  ],
+  "secondary": [
+    {
+      "id": "spsmg9",
+      "name": "SPSMG9",
+      "kind": "mpistol",
+      "damage": 35,
+      "rpm": 980,
+      "mag": 20
+    },
+    {
+      "id": "p10c",
+      "name": "P-10C",
+      "kind": "pistol",
+      "damage": 40,
+      "mag": 15
+    },
+    {
+      "id": "supershorty",
+      "name": "Super Shorty",
+      "kind": "shotgun",
+      "damage": 35,
+      "mag": 3
+    }
+  ],
+  "image": "/operators/img/clash.webp"
+}

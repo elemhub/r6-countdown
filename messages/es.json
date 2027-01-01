@@ -499,7 +499,8 @@
             "dmr": "Rifle de precisión, {damage} de daño, {mag} balas",
             "mpistol": "Pistola ametralladora, {damage} de daño, {mag} balas",
             "slug": "Escopeta de postas, {damage} de daño, {mag} cartuchos",
-            "handcannon": "Cañón de mano, un solo explosivo"
+            "handcannon": "Cañón de mano, un solo explosivo",
+            "shield": "Escudo de cuerpo entero"
         },
         "play": "Cómo {g, select, f {jugarla} other {jugarlo}}",
         "allies": "Con quién combina",

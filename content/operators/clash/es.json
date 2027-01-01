@@ -1,0 +1,174 @@
+{
+  "metaTitle": "Clash en Rainbow Six Siege: escudo ADE MK2, equipamiento y rivales (Y11S4)",
+  "metaDescription": "Cómo jugar a Clash tras su rediseño: escudo ADE MK2 anclado al suelo, SPSMG9, equipamiento recomendado, con quién combina y qué atacantes la frenan.",
+  "updated": "2027-01-01",
+  "intro": "Defensora con escudo. Cierra un pasillo, frena con electricidad a quien entra y puede dejar el escudo en el suelo para disparar.",
+  "role": "Control",
+  "badge": "Rehecha en la Y10S2 Daybreak",
+  "verdict": {
+    "yes": "**Sí,** si juegas cerca de tu equipo y te gusta ganar tiempo. Tú frenas al que entra y otro lo remata.",
+    "no": "**No tanto,** si vas por tu cuenta o estás empezando. Es de dificultad 3 y con el escudo en la mano no puedes disparar."
+  },
+  "device": {
+    "name": "Escudo ADE MK2",
+    "text": [
+      "Un escudo de cuerpo entero con una descarga eléctrica que frena a los atacantes que tiene delante. **Frena más a quien avanza hacia ti** que a quien se aleja.",
+      "**Desde la Y10S2 puedes anclarlo en el suelo** y recogerlo después. Mientras está puesto, sacas el arma y activas la descarga con un mando a distancia."
+    ],
+    "numbers": [
+      {
+        "k": "Batería de la descarga",
+        "v": "10 s"
+      },
+      {
+        "k": "Batería antes de la Y10S2",
+        "v": "5 s"
+      },
+      {
+        "k": "Daño de la descarga",
+        "v": "Ninguno"
+      }
+    ],
+    "note": "Valores de la Y10S2, cuando se rehízo. Al correr, agacharse o saltar, el escudo se pliega solo."
+  },
+  "recommended": [
+    {
+      "slot": "Principal",
+      "name": "Escudo ADE MK2",
+      "text": "No hay otra opción: el escudo ocupa el sitio del arma principal."
+    },
+    {
+      "slot": "Secundaria",
+      "name": "SPSMG9",
+      "text": "Con mira holográfica, apagallamas y láser. Dispara muy rápido y solo lleva 20 balas."
+    },
+    {
+      "slot": "Dispositivo",
+      "name": "Alambre de espino",
+      "text": "Alarga el frenazo en el pasillo que cierras."
+    },
+    {
+      "slot": "La alternativa",
+      "name": "Granada de impacto",
+      "text": "Para abrirte un hueco y moverte entre salas."
+    }
+  ],
+  "recommendedSources": "Comparado en [TimeSaver](https://timesaver.gg/blog/rainbow-six-siege-best-loadout-every-operator-y11s3) y [Playhub](https://playhub.com/blog/r6/best-loadout-for-every-operator-877747).",
+  "gadgets": [
+    {
+      "title": "Alambre de espino",
+      "text": "Frena a quien lo pisa y hace ruido"
+    },
+    {
+      "title": "Granada de impacto",
+      "text": "Estalla al tocar y abre paredes blandas"
+    }
+  ],
+  "play": [
+    "**Ancla el escudo y apártate.** Busca un ángulo al lado y espera con el arma en la mano.",
+    "**Guarda la descarga.** Son 10 segundos de batería: actívala cuando entren, no antes.",
+    "**Avisa cuando frenes a alguien.** La descarga no hace daño, así que tiene que rematar un arma.",
+    "**Ten una salida.** Un escudo en el suelo también te puede cerrar el paso a ti."
+  ],
+  "allies": [
+    {
+      "name": "Jäger",
+      "icon": "jager",
+      "text": "Sus aparatos paran las granadas que romperían tu escudo anclado."
+    },
+    {
+      "name": "Wamai",
+      "icon": "wamai",
+      "text": "Atrae los proyectiles y los aleja del pasillo que defiendes."
+    },
+    {
+      "name": "Smoke",
+      "icon": "smoke",
+      "text": "Quien va frenado tarda más en salir de su gas."
+    }
+  ],
+  "counter": [
+    "**Golpea el escudo.** Con ella detrás, un golpe cuerpo a cuerpo la deja expuesta. Si está anclado, puedes tirarlo.",
+    "**Usa explosivos.** Destruyen el escudo cuando está en el suelo.",
+    "**Entra por otro lado.** Solo cubre lo que tiene delante.",
+    "**Retrocede si te frena.** La descarga pesa menos cuando te alejas de ella."
+  ],
+  "counters": [
+    {
+      "name": "Sledge",
+      "icon": "sledge",
+      "text": "Su martillo empuja hacia atrás a quien lleva un escudo, y su granada de impacto PEM apaga la descarga."
+    },
+    {
+      "name": "Brava",
+      "icon": "brava",
+      "text": "Su dron rompe la batería del escudo anclado. El escudo sigue en pie, pero ya no frena."
+    },
+    {
+      "name": "Thatcher",
+      "icon": "thatcher",
+      "text": "Apaga la descarga y tu equipo entra sin el frenazo."
+    }
+  ],
+  "get": [
+    {
+      "title": "En la tienda",
+      "text": "Llegó con la Y3S3 Grim Sky. [Precio en renombre y en Créditos R6: por comprobar en el juego]"
+    }
+  ],
+  "changes": [
+    {
+      "when": "Y3S3",
+      "text": "Sale en Grim Sky, junto a Maverick. Es la primera defensora con escudo."
+    },
+    {
+      "when": "Y8S2",
+      "text": "Gana el escudo desplegable como dispositivo."
+    },
+    {
+      "when": "Y10S2",
+      "text": "Estrena el escudo ADE MK2: se ancla en el suelo, la batería dura el doble y la descarga deja de hacer daño. Pierde el escudo desplegable."
+    },
+    {
+      "when": "Y11S3",
+      "text": "La SPSMG9 pasa de 33 a 35 de daño."
+    }
+  ],
+  "facts": [
+    {
+      "k": "Nombre real",
+      "v": "Morowa Evans"
+    },
+    {
+      "k": "Nacida en",
+      "v": "Londres (Inglaterra), 7 de junio"
+    },
+    {
+      "k": "Escuadra",
+      "v": "Wolfguard"
+    },
+    {
+      "k": "En el juego desde",
+      "v": "Y3S3 Grim Sky"
+    }
+  ],
+  "next": [
+    {
+      "name": "Daybreak",
+      "text": "Todo lo que trajo la Y10S2.",
+      "href": "/seasons/y10s2",
+      "highlight": true
+    },
+    {
+      "name": "Jäger",
+      "text": "El que protege tu escudo de las granadas.",
+      "href": "/operators/jager"
+    },
+    {
+      "name": "Más agentes",
+      "text": "Todas las fichas.",
+      "href": "/operators"
+    }
+  ],
+  "sources": "Fuentes: [página de Clash](https://www.ubisoft.com/es-es/game/rainbow-six/siege/game-info/operators/clash) y [notas de diseño de la Y10S2](https://www.ubisoft.com/en-gb/game/rainbow-six/siege/news-updates/8dJbwMqIt5Y8lZgwJRjWZ/y10s2-designers-notes) de Ubisoft; armas e historial de [R6 Forge](https://r6forge.com/operators/clash). Imagen: Ubisoft, kit para creadores de la Y10S2. Revisado el 1 de enero de 2027."
+}
